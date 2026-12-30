@@ -71,10 +71,24 @@ def minimax_loss(x, x_hat, series, priors, lam=3.0):
     return total_loss, metrics
 
 
+
 @torch.no_grad()
 def anomaly_score(x, x_hat, series, priors):
-    reconstruction_error = (x - x_hat).square().mean(dim=-1)
-    discrepancy = association_discrepancy(series, priors)
-    weights = torch.softmax(-discrepancy, dim=-1)
+
+    reconstruction_error = (
+        (x - x_hat).square().mean(dim=-1)
+    )
+
+    discrepancy = association_discrepancy(
+        series,
+        priors
+    )
+
+    weights = torch.softmax(
+        -discrepancy,
+        dim=-1
+    )
+
     scores = weights * reconstruction_error
+
     return scores
