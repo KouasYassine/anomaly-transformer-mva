@@ -1,0 +1,272 @@
+Device: cuda Mode: full
+machine-1-1 42
+plain 1/10 MSE=0.63580
+plain 2/10 MSE=0.37110
+plain 3/10 MSE=0.27527
+plain 4/10 MSE=0.22422
+plain 5/10 MSE=0.19124
+plain 6/10 MSE=0.16616
+plain 7/10 MSE=0.14425
+plain 8/10 MSE=0.12784
+plain 9/10 MSE=0.11457
+plain 10/10 MSE=0.10412
+minimax 1/10 MSE=0.67802
+minimax 2/10 MSE=0.39645
+minimax 3/10 MSE=0.31924
+minimax 4/10 MSE=0.28177
+minimax 5/10 MSE=0.26423
+minimax 6/10 MSE=0.26776
+minimax 7/10 MSE=0.28723
+minimax 8/10 MSE=0.26868
+minimax 9/10 MSE=0.24795
+minimax 10/10 MSE=0.23430
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5481 0.9054 0.3786 0.3846
+minimax_mse 0.5482 0.8997 0.3810 0.3886
+ negative_D 0.1513 0.6794 0.0028 0.6709
+   score_x1 0.3650 0.8393 0.2854 0.8316
+   score_x5 0.1898 0.7161 0.0605 0.9428
+  score_x10 0.1651 0.6872 0.0392 0.9528
+  score_x50 0.1489 0.6624 0.0245 0.9615
+ score_x150 0.1241 0.6036 0.0225 0.9624
+machine-2-1 42
+plain 1/10 MSE=0.77825
+plain 2/10 MSE=0.55727
+plain 3/10 MSE=0.45675
+plain 4/10 MSE=0.39658
+plain 5/10 MSE=0.35195
+plain 6/10 MSE=0.31383
+plain 7/10 MSE=0.28410
+plain 8/10 MSE=0.25992
+plain 9/10 MSE=0.24019
+plain 10/10 MSE=0.22353
+minimax 1/10 MSE=0.82991
+minimax 2/10 MSE=0.59463
+minimax 3/10 MSE=0.51756
+minimax 4/10 MSE=0.46374
+minimax 5/10 MSE=0.42475
+minimax 6/10 MSE=0.40777
+minimax 7/10 MSE=0.41321
+minimax 8/10 MSE=0.42523
+minimax 9/10 MSE=0.42641
+minimax 10/10 MSE=0.40966
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.2375 0.7469 0.2285 0.9611
+minimax_mse 0.2009 0.7158 0.2007 0.9544
+ negative_D 0.0509 0.5080 0.0049 0.1528
+   score_x1 0.0980 0.6678 0.0578 0.8928
+   score_x5 0.0680 0.5623 0.0406 0.9205
+  score_x10 0.0636 0.5489 0.0347 0.9169
+  score_x50 0.0597 0.5384 0.0287 0.9166
+ score_x150 0.0550 0.5066 0.0257 0.9169
+machine-3-1 42
+plain 1/10 MSE=0.59083
+plain 2/10 MSE=0.34976
+plain 3/10 MSE=0.24883
+plain 4/10 MSE=0.19933
+plain 5/10 MSE=0.16096
+plain 6/10 MSE=0.13331
+plain 7/10 MSE=0.11333
+plain 8/10 MSE=0.09973
+plain 9/10 MSE=0.08954
+plain 10/10 MSE=0.08192
+minimax 1/10 MSE=0.63659
+minimax 2/10 MSE=0.38518
+minimax 3/10 MSE=0.29957
+minimax 4/10 MSE=0.26687
+minimax 5/10 MSE=0.28494
+minimax 6/10 MSE=0.31256
+minimax 7/10 MSE=0.29205
+minimax 8/10 MSE=0.26637
+minimax 9/10 MSE=0.24101
+minimax 10/10 MSE=0.21429
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5981 0.8959 0.0530 0.0634
+minimax_mse 0.6104 0.8924 0.0707 0.0884
+ negative_D 0.0295 0.7586 0.0000 0.0000
+   score_x1 0.4064 0.8859 0.3012 0.5138
+   score_x5 0.2278 0.8613 0.2252 0.6479
+  score_x10 0.0589 0.8451 0.0317 0.6785
+  score_x50 0.0461 0.8291 0.0113 0.7043
+ score_x150 0.0370 0.7363 0.0115 0.7113
+machine-1-1 43
+plain 1/10 MSE=0.64128
+plain 2/10 MSE=0.39845
+plain 3/10 MSE=0.29584
+plain 4/10 MSE=0.24333
+plain 5/10 MSE=0.20251
+plain 6/10 MSE=0.17447
+plain 7/10 MSE=0.15222
+plain 8/10 MSE=0.13385
+plain 9/10 MSE=0.11971
+plain 10/10 MSE=0.10643
+minimax 1/10 MSE=0.69468
+minimax 2/10 MSE=0.43704
+minimax 3/10 MSE=0.34511
+minimax 4/10 MSE=0.30429
+minimax 5/10 MSE=0.28263
+minimax 6/10 MSE=0.27036
+minimax 7/10 MSE=0.27588
+minimax 8/10 MSE=0.27329
+minimax 9/10 MSE=0.24796
+minimax 10/10 MSE=0.22581
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5527 0.9099 0.3790 0.3838
+minimax_mse 0.5528 0.9075 0.3797 0.3842
+ negative_D 0.1645 0.6178 0.0097 0.8526
+   score_x1 0.3891 0.8195 0.3751 0.7640
+   score_x5 0.1795 0.6240 0.1069 0.9286
+  score_x10 0.1418 0.5892 0.0541 0.9470
+  score_x50 0.1188 0.5593 0.0277 0.9591
+ score_x150 0.1126 0.5431 0.0224 0.9602
+machine-2-1 43
+plain 1/10 MSE=0.83530
+plain 2/10 MSE=0.58692
+plain 3/10 MSE=0.48463
+plain 4/10 MSE=0.41603
+plain 5/10 MSE=0.37175
+plain 6/10 MSE=0.32875
+plain 7/10 MSE=0.29808
+plain 8/10 MSE=0.27125
+plain 9/10 MSE=0.24990
+plain 10/10 MSE=0.23258
+minimax 1/10 MSE=0.89417
+minimax 2/10 MSE=0.62622
+minimax 3/10 MSE=0.54579
+minimax 4/10 MSE=0.48732
+minimax 5/10 MSE=0.44857
+minimax 6/10 MSE=0.42231
+minimax 7/10 MSE=0.41971
+minimax 8/10 MSE=0.43105
+minimax 9/10 MSE=0.43280
+minimax 10/10 MSE=0.41778
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.2248 0.7331 0.2132 0.9639
+minimax_mse 0.1962 0.7127 0.1993 0.9540
+ negative_D 0.0468 0.4536 0.0157 0.6112
+   score_x1 0.0956 0.6321 0.0607 0.9015
+   score_x5 0.0608 0.5459 0.0285 0.8996
+  score_x10 0.0577 0.5330 0.0257 0.9034
+  score_x50 0.0559 0.5230 0.0227 0.9022
+ score_x150 0.0547 0.5206 0.0255 0.9358
+machine-3-1 43
+plain 1/10 MSE=0.74072
+plain 2/10 MSE=0.39137
+plain 3/10 MSE=0.28535
+plain 4/10 MSE=0.22693
+plain 5/10 MSE=0.18684
+plain 6/10 MSE=0.15652
+plain 7/10 MSE=0.13219
+plain 8/10 MSE=0.11448
+plain 9/10 MSE=0.10168
+plain 10/10 MSE=0.09222
+minimax 1/10 MSE=0.78867
+minimax 2/10 MSE=0.43502
+minimax 3/10 MSE=0.34199
+minimax 4/10 MSE=0.29986
+minimax 5/10 MSE=0.31562
+minimax 6/10 MSE=0.33741
+minimax 7/10 MSE=0.29519
+minimax 8/10 MSE=0.26935
+minimax 9/10 MSE=0.24332
+minimax 10/10 MSE=0.21909
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5941 0.8942 0.0519 0.0629
+minimax_mse 0.6110 0.9000 0.0678 0.0848
+ negative_D 0.0360 0.7959 0.0063 0.0644
+   score_x1 0.4045 0.9016 0.2554 0.4418
+   score_x5 0.3066 0.8829 0.2643 0.6061
+  score_x10 0.1333 0.8704 0.1234 0.6368
+  score_x50 0.0611 0.8551 0.0214 0.6667
+ score_x150 0.0529 0.8043 0.0180 0.6691
+machine-1-1 44
+plain 1/10 MSE=0.61823
+plain 2/10 MSE=0.38662
+plain 3/10 MSE=0.28929
+plain 4/10 MSE=0.23869
+plain 5/10 MSE=0.19588
+plain 6/10 MSE=0.16995
+plain 7/10 MSE=0.14793
+plain 8/10 MSE=0.13153
+plain 9/10 MSE=0.11523
+plain 10/10 MSE=0.10818
+minimax 1/10 MSE=0.66716
+minimax 2/10 MSE=0.41550
+minimax 3/10 MSE=0.33253
+minimax 4/10 MSE=0.29657
+minimax 5/10 MSE=0.27003
+minimax 6/10 MSE=0.25422
+minimax 7/10 MSE=0.25679
+minimax 8/10 MSE=0.26353
+minimax 9/10 MSE=0.24733
+minimax 10/10 MSE=0.21576
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5582 0.9109 0.3789 0.3845
+minimax_mse 0.5545 0.9078 0.3857 0.3935
+ negative_D 0.1754 0.6853 0.0043 0.6703
+   score_x1 0.3862 0.8004 0.4004 0.8017
+   score_x5 0.2125 0.6510 0.1147 0.9438
+  score_x10 0.1739 0.6252 0.0573 0.9535
+  score_x50 0.1474 0.6005 0.0265 0.9612
+ score_x150 0.1407 0.5921 0.0212 0.9620
+machine-2-1 44
+plain 1/10 MSE=0.80885
+plain 2/10 MSE=0.57898
+plain 3/10 MSE=0.47285
+plain 4/10 MSE=0.41257
+plain 5/10 MSE=0.36405
+plain 6/10 MSE=0.32573
+plain 7/10 MSE=0.29401
+plain 8/10 MSE=0.26813
+plain 9/10 MSE=0.24832
+plain 10/10 MSE=0.23110
+minimax 1/10 MSE=0.86569
+minimax 2/10 MSE=0.61976
+minimax 3/10 MSE=0.53475
+minimax 4/10 MSE=0.47981
+minimax 5/10 MSE=0.44063
+minimax 6/10 MSE=0.41899
+minimax 7/10 MSE=0.41954
+minimax 8/10 MSE=0.43022
+minimax 9/10 MSE=0.43032
+minimax 10/10 MSE=0.41526
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.2237 0.7232 0.2156 0.9635
+minimax_mse 0.1864 0.6880 0.1959 0.9587
+ negative_D 0.0511 0.5186 0.0016 0.5321
+   score_x1 0.1155 0.6994 0.0503 0.9025
+   score_x5 0.0829 0.6588 0.0211 0.9024
+  score_x10 0.0791 0.6495 0.0209 0.8956
+  score_x50 0.0765 0.6416 0.0194 0.8956
+ score_x150 0.0704 0.6237 0.0194 0.8968
+machine-3-1 44
+plain 1/10 MSE=0.64585
+plain 2/10 MSE=0.37020
+plain 3/10 MSE=0.25969
+plain 4/10 MSE=0.20233
+plain 5/10 MSE=0.16388
+plain 6/10 MSE=0.13568
+plain 7/10 MSE=0.11521
+plain 8/10 MSE=0.10166
+plain 9/10 MSE=0.09222
+plain 10/10 MSE=0.08449
+minimax 1/10 MSE=0.70386
+minimax 2/10 MSE=0.40699
+minimax 3/10 MSE=0.31608
+minimax 4/10 MSE=0.26748
+minimax 5/10 MSE=0.26435
+minimax 6/10 MSE=0.30435
+minimax 7/10 MSE=0.27377
+minimax 8/10 MSE=0.24119
+minimax 9/10 MSE=0.21363
+minimax 10/10 MSE=0.19627
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5939 0.8882 0.0536 0.0651
+minimax_mse 0.6092 0.8951 0.0677 0.0844
+ negative_D 0.0265 0.7682 0.0000 0.0000
+   score_x1 0.3943 0.8839 0.2758 0.5055
+   score_x5 0.1539 0.8708 0.2507 0.6890
+  score_x10 0.0692 0.8586 0.0483 0.6729
+  score_x50 0.0492 0.8454 0.0252 0.6874
+ score_x150 0.0386 0.7460 0.0146 0.6899
+Results: /home/infres/ofeki-25/projects/times_series_project/results/temperature_smd/SMD_full.zip

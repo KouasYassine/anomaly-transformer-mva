@@ -66,12 +66,13 @@ def evaluate(cal, test, y, quantile=0.995):
     return pd.DataFrame(rows)
 
 
-def plot_results(folder, table, scores, y, machine, seed):
+def plot_results(folder, table, scores, y, machine, seed, dataset="SMD"):
     """Save reproducible plots without requiring a graphical desktop."""
     import matplotlib.pyplot as plt
 
     fig, axes = plt.subplots(2, 2, figsize=(12, 7), layout="constrained")
-    fig.suptitle(f"SMD  /  {machine}  /  seed {seed}", fontsize=15)
+    title = f"{dataset}  /  {machine}" if dataset != machine else dataset
+    fig.suptitle(f"{title}  /  seed {seed}", fontsize=15)
     for method, color in [("plain", "#1a739c"), ("minimax", "#cb582d")]:
         hist = pd.read_csv(folder / f"{method}_history.csv")
         axes[0, 0].plot(hist.epoch, hist.mse, "o-", color=color, label=method)

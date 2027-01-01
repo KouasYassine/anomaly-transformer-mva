@@ -1,0 +1,92 @@
+Dataset: PSM Device: cuda Mode: full
+PSM 42
+plain 1/10 MSE=0.40156
+plain 2/10 MSE=0.15089
+plain 3/10 MSE=0.09911
+plain 4/10 MSE=0.07289
+plain 5/10 MSE=0.05620
+plain 6/10 MSE=0.04607
+plain 7/10 MSE=0.03897
+plain 8/10 MSE=0.03538
+plain 9/10 MSE=0.02991
+plain 10/10 MSE=0.02713
+minimax 1/10 MSE=0.42855
+minimax 2/10 MSE=0.24102
+minimax 3/10 MSE=0.21955
+minimax 4/10 MSE=0.17060
+minimax 5/10 MSE=0.14087
+minimax 6/10 MSE=0.11764
+minimax 7/10 MSE=0.09828
+minimax 8/10 MSE=0.10781
+minimax 9/10 MSE=0.07800
+minimax 10/10 MSE=0.06749
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5535 0.7238 0.0242 0.8751
+minimax_mse 0.5589 0.7252 0.0340 0.8753
+ negative_D 0.2942 0.5259 0.0207 0.9580
+   score_x1 0.4280 0.6496 0.0192 0.9371
+   score_x5 0.2839 0.4909 0.0203 0.9813
+  score_x10 0.2718 0.4741 0.0214 0.9784
+  score_x50 0.2639 0.4620 0.0215 0.9785
+ score_x150 0.2644 0.4611 0.0206 0.9781
+PSM 43
+plain 1/10 MSE=0.35460
+plain 2/10 MSE=0.13847
+plain 3/10 MSE=0.08944
+plain 4/10 MSE=0.06475
+plain 5/10 MSE=0.05119
+plain 6/10 MSE=0.04172
+plain 7/10 MSE=0.03884
+plain 8/10 MSE=0.03100
+plain 9/10 MSE=0.02736
+plain 10/10 MSE=0.02496
+minimax 1/10 MSE=0.38446
+minimax 2/10 MSE=0.25374
+minimax 3/10 MSE=0.22635
+minimax 4/10 MSE=0.17011
+minimax 5/10 MSE=0.13462
+minimax 6/10 MSE=0.11271
+minimax 7/10 MSE=0.12147
+minimax 8/10 MSE=0.09399
+minimax 9/10 MSE=0.07928
+minimax 10/10 MSE=0.07335
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5484 0.7070 0.0215 0.8750
+minimax_mse 0.5627 0.7383 0.0319 0.8750
+ negative_D 0.2956 0.5247 0.0157 0.9677
+   score_x1 0.4096 0.6381 0.0202 0.9522
+   score_x5 0.2803 0.4807 0.0237 0.9799
+  score_x10 0.2688 0.4624 0.0232 0.9808
+  score_x50 0.2607 0.4491 0.0205 0.9782
+ score_x150 0.2612 0.4485 0.0203 0.9781
+PSM 44
+plain 1/10 MSE=0.39225
+plain 2/10 MSE=0.14502
+plain 3/10 MSE=0.09415
+plain 4/10 MSE=0.06985
+plain 5/10 MSE=0.05491
+plain 6/10 MSE=0.04742
+plain 7/10 MSE=0.03815
+plain 8/10 MSE=0.03290
+plain 9/10 MSE=0.02957
+plain 10/10 MSE=0.02649
+minimax 1/10 MSE=0.42612
+minimax 2/10 MSE=0.24894
+minimax 3/10 MSE=0.22690
+minimax 4/10 MSE=0.17322
+minimax 5/10 MSE=0.14218
+minimax 6/10 MSE=0.13794
+minimax 7/10 MSE=0.10880
+minimax 8/10 MSE=0.09051
+minimax 9/10 MSE=0.08174
+minimax 10/10 MSE=0.06921
+      score     AP  AUROC     F1  F1_PA
+  plain_mse 0.5642 0.7513 0.0221 0.8751
+minimax_mse 0.5688 0.7532 0.0307 0.8753
+ negative_D 0.2941 0.5162 0.0205 0.9576
+   score_x1 0.3865 0.6215 0.0291 0.9600
+   score_x5 0.2818 0.4846 0.0226 0.9821
+  score_x10 0.2721 0.4712 0.0222 0.9810
+  score_x50 0.2649 0.4607 0.0206 0.9790
+ score_x150 0.2682 0.4657 0.0197 0.9783
+Results: /home/infres/ofeki-25/projects/times_series_project/results/temperature_benchmarks/PSM/PSM_full.zip

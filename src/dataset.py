@@ -3,6 +3,7 @@ import re
 from urllib.request import urlretrieve
 
 import numpy as np
+import pandas as pd
 import torch
 
 from sklearn.preprocessing import StandardScaler
@@ -56,8 +57,37 @@ def load_smd(machine="machine-1-1", root="data"):
     test = read("test")
     y = read("test_label")
 
-    # Check dimensions
-    if train.shape[1] != test.shape[1]:
+    return split_and_scale(train, test, y)
+
+
+def load_benchmark(dataset, root="data"):
+    """Load a staged THUML benchmark using its official train/test files."""
+    folder = Path(root) / dataset
+    if dataset in ("MSL", "SMAP"):
+        train = np.load(folder / f"{dataset}_train.npy")
+        test = np.load(folder / f"{dataset}_test.npy")
+        labels = np.load(folder / f"{dataset}_test_label.npy")
+    elif dataset == "PSM":
+        # Match the released PSM loader's zero fill and omit the timestamp.
+        train = pd.read_csv(folder / "train.csv").iloc[:, 1:].fillna(0).to_numpy()
+        test = pd.read_csv(folder / "test.csv").iloc[:, 1:].fillna(0).to_numpy()
+        labels = pd.read_csv(folder / "test_label.csv").iloc[:, -1].to_numpy()
+    elif dataset == "SWaT":
+        train_frame = pd.read_csv(folder / "swat_train2.csv")
+        test_frame = pd.read_csv(folder / "swat2.csv")
+        if not train_frame.columns.equals(test_frame.columns):
+            raise ValueError("SWaT training and test columns are misaligned")
+        # The published CSVs place the binary label in the final column.
+        train = train_frame.iloc[:, :-1].to_numpy()
+        test = test_frame.iloc[:, :-1].to_numpy()
+        labels = test_frame.iloc[:, -1].to_numpy()
+    else:
+        raise ValueError(f"Unknown benchmark {dataset}")
+    return split_and_scale(train.astype(np.float32), test.astype(np.float32), labels.reshape(-1))
+
+
+def split_and_scale(train, test, y):
+    if train.ndim != 2 or test.ndim != 2 or train.shape[1] != test.shape[1]:
         raise ValueError("Inconsistent feature dimensions")
 
     if y.shape != (len(test),):

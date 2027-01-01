@@ -9,3 +9,6 @@ checkpoints/
 *.ckpt
 .vscode/
 .env
+notebook_paper_verification.md
+times series paper.pdf
+

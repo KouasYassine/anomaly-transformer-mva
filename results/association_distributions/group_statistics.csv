@@ -1,0 +1,1681 @@
+dataset,machine,seed,score,grouping,group,count,mean,median
+MSL,MSL,42,plain_mse,calibration_prediction,Unflagged,11547,0.02202150784432888,0.001964001217857003
+MSL,MSL,42,plain_mse,calibration_prediction,Flagged,117,29.80173110961914,5.2619948387146
+MSL,MSL,42,plain_mse,test_prediction,Unflagged,72713,0.025764561060653668,0.0018567537
+MSL,MSL,42,plain_mse,test_prediction,Flagged,1016,123.83839834212598,9.298271
+MSL,MSL,42,plain_mse,test_ground_truth,Normal,65963,0.7700689387754565,0.0017993477
+MSL,MSL,42,plain_mse,test_ground_truth,Anomaly,7766,9.901773607463026,0.0029933221999999997
+MSL,MSL,42,plain_mse,test_ground_truth_and_prediction,True negative,65239,0.024876307263223534,0.0017691886
+MSL,MSL,42,plain_mse,test_ground_truth_and_prediction,False positive,724,67.91871823052486,8.2940875
+MSL,MSL,42,plain_mse,test_ground_truth_and_prediction,False negative,7474,0.033517944722754885,0.0027730223500000003
+MSL,MSL,42,plain_mse,test_ground_truth_and_prediction,True positive,292,262.4885640982876,327.75647000000004
+MSL,MSL,42,minimax_mse,calibration_prediction,Unflagged,11547,0.1345882833733441,0.040438562631607056
+MSL,MSL,42,minimax_mse,calibration_prediction,Flagged,117,36.25089760723277,9.458108901977539
+MSL,MSL,42,minimax_mse,test_prediction,Unflagged,72736,0.11360402323516465,0.036357101052999496
+MSL,MSL,42,minimax_mse,test_prediction,Flagged,993,133.0570166905721,19.03123664855957
+MSL,MSL,42,minimax_mse,test_ground_truth,Normal,65963,0.9318803518638455,0.03567586466670036
+MSL,MSL,42,minimax_mse,test_ground_truth,Anomaly,7766,10.162129301799665,0.049629027023911476
+MSL,MSL,42,minimax_mse,test_ground_truth_and_prediction,True negative,65252,0.11296339208980494,0.035253776237368584
+MSL,MSL,42,minimax_mse,test_ground_truth_and_prediction,False positive,711,76.08795554057791,14.428257942199707
+MSL,MSL,42,minimax_mse,test_ground_truth_and_prediction,False negative,7484,0.11918960093385687,0.047744641080498695
+MSL,MSL,42,minimax_mse,test_ground_truth_and_prediction,True positive,282,276.6917772496,326.8183135986328
+MSL,MSL,42,D,calibration_prediction,Unflagged,11547,15.266748862358629,15.922840118408203
+MSL,MSL,42,D,calibration_prediction,Flagged,117,7.681865247905764,7.751702308654785
+MSL,MSL,42,D,test_prediction,Unflagged,72920,15.264063186574885,15.899506568908691
+MSL,MSL,42,D,test_prediction,Flagged,809,7.683012697104323,7.878196716308594
+MSL,MSL,42,D,test_ground_truth,Normal,65963,15.191019362417883,15.892043113708496
+MSL,MSL,42,D,test_ground_truth,Anomaly,7766,15.094750789830957,15.871222972869873
+MSL,MSL,42,D,test_ground_truth_and_prediction,True negative,65215,15.27703121914725,15.901659965515137
+MSL,MSL,42,D,test_ground_truth_and_prediction,False positive,748,7.6920043402177125,7.885754823684692
+MSL,MSL,42,D,test_ground_truth_and_prediction,False negative,7705,15.154301960850443,15.878517150878906
+MSL,MSL,42,D,test_ground_truth_and_prediction,True positive,61,7.572754515976202,7.725282192230225
+MSL,MSL,42,score_x1,calibration_prediction,Unflagged,11547,0.0007643806040466401,1.815434956623675e-05
+MSL,MSL,42,score_x1,calibration_prediction,Flagged,117,1.9531040874698653,0.16970256043803522
+MSL,MSL,42,score_x1,test_prediction,Unflagged,72751,0.0007806478406809224,1.2957523172891209e-05
+MSL,MSL,42,score_x1,test_prediction,Flagged,978,6.079382583152735,1.0728335592315068
+MSL,MSL,42,score_x1,test_ground_truth,Normal,65963,0.06666670079844307,1.2058612450361282e-05
+MSL,MSL,42,score_x1,test_ground_truth,Anomaly,7766,0.20665638586312812,2.5198437277527052e-05
+MSL,MSL,42,score_x1,test_ground_truth_and_prediction,True negative,65268,0.0007721170600737832,1.1701510261693926e-05
+MSL,MSL,42,score_x1,test_ground_truth_and_prediction,False positive,695,6.25487920646159,0.4012855269401561
+MSL,MSL,42,score_x1,test_ground_truth_and_prediction,False negative,7483,0.0008550547615237345,2.369756553420242e-05
+MSL,MSL,42,score_x1,test_ground_truth_and_prediction,True positive,283,5.648392642517917,2.000739115843176
+MSL,MSL,42,score_x5,calibration_prediction,Unflagged,11547,0.00014800949580685152,2.2670290613974853e-17
+MSL,MSL,42,score_x5,calibration_prediction,Flagged,117,1.082887071357394,0.09883399810330268
+MSL,MSL,42,score_x5,test_prediction,Unflagged,72832,0.00016663706267928968,9.466837319895204e-18
+MSL,MSL,42,score_x5,test_prediction,Flagged,897,7.504649075498431,0.13286243970297962
+MSL,MSL,42,score_x5,test_ground_truth,Normal,65963,0.07787683913712966,7.358785687233265e-18
+MSL,MSL,42,score_x5,test_ground_truth,Anomaly,7766,0.20690404214121388,2.273986738126343e-16
+MSL,MSL,42,score_x5,test_ground_truth_and_prediction,True negative,65217,0.00016425737067367555,6.609911004592413e-18
+MSL,MSL,42,score_x5,test_ground_truth_and_prediction,False positive,746,6.871685746728228,0.12796467916407284
+MSL,MSL,42,score_x5,test_ground_truth_and_prediction,False negative,7615,0.00018701741376663525,1.878038457582127e-16
+MSL,MSL,42,score_x5,test_ground_truth_and_prediction,True positive,151,10.63173942823069,0.15061547270385664
+MSL,MSL,42,score_x10,calibration_prediction,Unflagged,11547,7.083728609321223e-05,1.1878657162976196e-32
+MSL,MSL,42,score_x10,calibration_prediction,Flagged,117,0.7354487923643442,0.0861513167389227
+MSL,MSL,42,score_x10,test_prediction,Unflagged,72946,7.775042593506514e-05,2.9530324070841838e-33
+MSL,MSL,42,score_x10,test_prediction,Flagged,783,8.395305720040213,0.1139541507916382
+MSL,MSL,42,score_x10,test_ground_truth,Normal,65963,0.07711914083618736,1.64892731282183e-33
+MSL,MSL,42,score_x10,test_ground_truth,Anomaly,7766,0.19214345536754038,1.2447838921367476e-30
+MSL,MSL,42,score_x10,test_ground_truth_and_prediction,True negative,65275,8.00970911034848e-05,1.2134764347800375e-33
+MSL,MSL,42,score_x10,test_ground_truth_and_prediction,False positive,688,7.3863103915053,0.1128266940901709
+MSL,MSL,42,score_x10,test_ground_truth_and_prediction,False negative,7671,5.7781899162989265e-05,9.71087950781514e-31
+MSL,MSL,42,score_x10,test_ground_truth_and_prediction,True positive,95,15.702556099324628,0.11885916911295764
+MSL,MSL,42,score_x50,calibration_prediction,Unflagged,11547,7.657711938192266e-06,6.1162947155185995e-155
+MSL,MSL,42,score_x50,calibration_prediction,Flagged,117,0.5953798475036925,0.06798779345974477
+MSL,MSL,42,score_x50,test_prediction,Unflagged,72950,7.111020520366854e-06,6.309875344500191e-158
+MSL,MSL,42,score_x50,test_prediction,Flagged,779,8.389494983846113,0.0903765931725502
+MSL,MSL,42,score_x50,test_ground_truth,Normal,65963,0.07728144828981433,1.9304116520097275e-159
+MSL,MSL,42,score_x50,test_ground_truth,Anomaly,7766,0.18519433013418243,3.0420178079295192e-145
+MSL,MSL,42,score_x50,test_ground_truth_and_prediction,True negative,65268,7.0058606900773295e-06,4.872984562258384e-160
+MSL,MSL,42,score_x50,test_ground_truth_and_prediction,False positive,695,7.3341854892453275,0.08827924254646957
+MSL,MSL,42,score_x50,test_ground_truth_and_prediction,False negative,7682,8.004482093308362e-06,1.3450612063560943e-145
+MSL,MSL,42,score_x50,test_ground_truth_and_prediction,True positive,84,17.12092473084072,0.11378108129275186
+MSL,MSL,42,score_x150,calibration_prediction,Unflagged,11547,2.558545839994649e-06,0.0
+MSL,MSL,42,score_x150,calibration_prediction,Flagged,117,0.5902709763870347,0.06798907369375183
+MSL,MSL,42,score_x150,test_prediction,Unflagged,72985,4.0145500235162955e-06,0.0
+MSL,MSL,42,score_x150,test_prediction,Flagged,744,8.810069982143983,0.09466757997870445
+MSL,MSL,42,score_x150,test_ground_truth,Normal,65963,0.07757342715986823,0.0
+MSL,MSL,42,score_x150,test_ground_truth,Anomaly,7766,0.18516727953929968,0.0
+MSL,MSL,42,score_x150,test_ground_truth_and_prediction,True negative,65298,3.934151170120132e-06,0.0
+MSL,MSL,42,score_x150,test_ground_truth_and_prediction,False positive,665,7.6943144113432815,0.09159799665212631
+MSL,MSL,42,score_x150,test_ground_truth_and_prediction,False negative,7687,4.697506226074207e-06,0.0
+MSL,MSL,42,score_x150,test_ground_truth_and_prediction,True positive,79,18.202189660403057,0.11217735707759857
+MSL,MSL,43,plain_mse,calibration_prediction,Unflagged,11547,0.01778010092675686,0.0019058662001043558
+MSL,MSL,43,plain_mse,calibration_prediction,Flagged,117,29.042186737060547,4.873956203460693
+MSL,MSL,43,plain_mse,test_prediction,Unflagged,72628,0.023247379683455555,0.00189668565
+MSL,MSL,43,plain_mse,test_prediction,Flagged,1101,114.53126442406904,8.229175
+MSL,MSL,43,plain_mse,test_ground_truth,Normal,65963,0.7671581156543599,0.0018537098
+MSL,MSL,43,plain_mse,test_ground_truth,Anomaly,7766,9.938614735982679,0.00281568285
+MSL,MSL,43,plain_mse,test_ground_truth_and_prediction,True negative,65168,0.02270912200786475,0.0018227124500000001
+MSL,MSL,43,plain_mse,test_ground_truth_and_prediction,False positive,795,61.79137449044025,5.149002
+MSL,MSL,43,plain_mse,test_ground_truth_and_prediction,False negative,7460,0.02794941402700804,0.0026100002
+MSL,MSL,43,plain_mse,test_ground_truth_and_prediction,True positive,306,251.55156670261437,329.59764
+MSL,MSL,43,minimax_mse,calibration_prediction,Unflagged,11547,0.11901432960393393,0.030928120017051697
+MSL,MSL,43,minimax_mse,calibration_prediction,Flagged,117,36.39411227519695,10.076545715332031
+MSL,MSL,43,minimax_mse,test_prediction,Unflagged,72757,0.10341629607713153,0.03221907839179039
+MSL,MSL,43,minimax_mse,test_prediction,Flagged,972,135.7613928605009,18.713919639587402
+MSL,MSL,43,minimax_mse,test_ground_truth,Normal,65963,0.9254306856438989,0.032169319689273834
+MSL,MSL,43,minimax_mse,test_ground_truth,Anomaly,7766,10.10045699162532,0.03851068764925003
+MSL,MSL,43,minimax_mse,test_ground_truth_and_prediction,True negative,65272,0.10324049383547736,0.03166883811354637
+MSL,MSL,43,minimax_mse,test_ground_truth_and_prediction,False positive,691,78.58968278364576,15.210107803344727
+MSL,MSL,43,minimax_mse,test_ground_truth_and_prediction,False negative,7485,0.10494935738872152,0.036897771060466766
+MSL,MSL,43,minimax_mse,test_ground_truth_and_prediction,True positive,281,276.3509005583902,324.2116394042969
+MSL,MSL,43,D,calibration_prediction,Unflagged,11547,15.58307156431073,15.866793632507324
+MSL,MSL,43,D,calibration_prediction,Flagged,117,9.624996258662296,9.619497299194336
+MSL,MSL,43,D,test_prediction,Unflagged,72828,15.576942145467596,15.82153844833374
+MSL,MSL,43,D,test_prediction,Flagged,901,9.655171599689785,9.895650863647461
+MSL,MSL,43,D,test_ground_truth,Normal,65963,15.510964800542595,15.798492431640625
+MSL,MSL,43,D,test_ground_truth,Anomaly,7766,15.450306598408886,15.881292343139648
+MSL,MSL,43,D,test_ground_truth_and_prediction,True negative,65298,15.571782801665297,15.808270931243896
+MSL,MSL,43,D,test_ground_truth_and_prediction,False positive,665,9.539094368497231,9.673543930053711
+MSL,MSL,43,D,test_ground_truth_and_prediction,False negative,7530,15.62168249495001,15.901455879211426
+MSL,MSL,43,D,test_ground_truth_and_prediction,True positive,236,9.982253628262018,10.396359920501709
+MSL,MSL,43,score_x1,calibration_prediction,Unflagged,11547,0.0010738802538746376,0.00016570723623731304
+MSL,MSL,43,score_x1,calibration_prediction,Flagged,117,1.4694258887155238,0.2469795445620785
+MSL,MSL,43,score_x1,test_prediction,Unflagged,72756,0.0008787051755351159,0.00016235333931215862
+MSL,MSL,43,score_x1,test_prediction,Flagged,973,5.68587686280957,0.41996193236835005
+MSL,MSL,43,score_x1,test_ground_truth,Normal,65963,0.056299434081629886,0.00016177954081476187
+MSL,MSL,43,score_x1,test_ground_truth,Anomaly,7766,0.24241690586381565,0.00019850572588682
+MSL,MSL,43,score_x1,test_ground_truth_and_prediction,True negative,65270,0.0008688542059916849,0.00015870717035753893
+MSL,MSL,43,score_x1,test_ground_truth_and_prediction,False positive,693,5.27701220245523,0.20845388754574165
+MSL,MSL,43,score_x1,test_ground_truth_and_prediction,False negative,7486,0.0009645952078754525,0.00018886268162077348
+MSL,MSL,43,score_x1,test_ground_truth_and_prediction,True positive,280,6.697816897186559,2.6139262291250853
+MSL,MSL,43,score_x5,calibration_prediction,Unflagged,11547,0.0004509179963451251,4.789820167895311e-07
+MSL,MSL,43,score_x5,calibration_prediction,Flagged,117,0.7133359094058754,0.10525381344223729
+MSL,MSL,43,score_x5,test_prediction,Unflagged,73012,0.00042693565867776693,5.46965017547661e-07
+MSL,MSL,43,score_x5,test_prediction,Flagged,717,8.210761412020055,0.18426426052048203
+MSL,MSL,43,score_x5,test_ground_truth,Normal,65963,0.06432306077877228,6.14246680686531e-07
+MSL,MSL,43,score_x5,test_ground_truth,Anomaly,7766,0.21572821279675555,4.5918581506627925e-07
+MSL,MSL,43,score_x5,test_ground_truth_and_prediction,True negative,65386,0.0004132500689419573,5.692978710251171e-07
+MSL,MSL,43,score_x5,test_ground_truth_and_prediction,False positive,577,7.306622684822041,0.1693232375017317
+MSL,MSL,43,score_x5,test_ground_truth_and_prediction,False negative,7626,0.0005442771182195508,3.9907794722782604e-07
+MSL,MSL,43,score_x5,test_ground_truth_and_prediction,True positive,140,11.937104594829012,0.3448362155604382
+MSL,MSL,43,score_x10,calibration_prediction,Unflagged,11547,0.00021181434030039098,3.091473798651512e-11
+MSL,MSL,43,score_x10,calibration_prediction,Flagged,117,0.5314111478475516,0.094136262649697
+MSL,MSL,43,score_x10,test_prediction,Unflagged,72966,0.0001876403832783336,2.7434802633365402e-11
+MSL,MSL,43,score_x10,test_prediction,Flagged,763,7.680976950425227,0.10426624234957874
+MSL,MSL,43,score_x10,test_ground_truth,Normal,65963,0.06488001849327389,3.4513057379347335e-11
+MSL,MSL,43,score_x10,test_ground_truth,Anomaly,7766,0.205330430274132,2.43498609708878e-11
+MSL,MSL,43,score_x10,test_ground_truth_and_prediction,True negative,65320,0.0001877117385233171,2.8787376495959406e-11
+MSL,MSL,43,score_x10,test_ground_truth_and_prediction,False positive,643,6.636733015725478,0.10048615889276723
+MSL,MSL,43,score_x10,test_ground_truth_and_prediction,False negative,7646,0.00018703079334865484,1.8857261568085455e-11
+MSL,MSL,43,score_x10,test_ground_truth_and_prediction,True positive,120,13.276384033858044,0.13752206358108504
+MSL,MSL,43,score_x50,calibration_prediction,Unflagged,11547,2.8064967664824752e-05,6.154849668750023e-46
+MSL,MSL,43,score_x50,calibration_prediction,Flagged,117,0.35628037884845487,0.07158742144691016
+MSL,MSL,43,score_x50,test_prediction,Unflagged,72936,1.7386958988414676e-05,5.186290872124272e-47
+MSL,MSL,43,score_x50,test_prediction,Flagged,793,7.209576674387692,0.07390422591939065
+MSL,MSL,43,score_x50,test_ground_truth,Normal,65963,0.06400967128402726,1.7713600570651617e-46
+MSL,MSL,43,score_x50,test_ground_truth,Anomaly,7766,0.19265934729872877,3.124123530132604e-47
+MSL,MSL,43,score_x50,test_ground_truth_and_prediction,True negative,65258,1.7145241239393986e-05,6.35146156762756e-47
+MSL,MSL,43,score_x50,test_ground_truth_and_prediction,False positive,705,5.9874483443340285,0.07317893200710944
+MSL,MSL,43,score_x50,test_ground_truth_and_prediction,False negative,7678,1.9441402445772385e-05,1.0811553335477123e-47
+MSL,MSL,43,score_x50,test_ground_truth_and_prediction,True positive,88,17.00049113674942,0.08287315926399724
+MSL,MSL,43,score_x150,calibration_prediction,Unflagged,11547,9.222775445194343e-06,2.8346725295278964e-133
+MSL,MSL,43,score_x150,calibration_prediction,Flagged,117,0.3526649238633154,0.06734943242914482
+MSL,MSL,43,score_x150,test_prediction,Unflagged,72963,5.42793908091161e-06,1.5507203062583151e-136
+MSL,MSL,43,score_x150,test_prediction,Flagged,766,7.423815317653837,0.07578063411483857
+MSL,MSL,43,score_x150,test_ground_truth,Normal,65963,0.06353820286034603,4.008739634739412e-135
+MSL,MSL,43,score_x150,test_ground_truth,Anomaly,7766,0.19261757619945838,2.240475683112412e-138
+MSL,MSL,43,score_x150,test_ground_truth_and_prediction,True negative,65282,5.5702023385065726e-06,3.312083804390776e-136
+MSL,MSL,43,score_x150,test_ground_truth_and_prediction,False positive,681,6.153901382273045,0.07402732223069892
+MSL,MSL,43,score_x150,test_ground_truth_and_prediction,False negative,7681,4.21882178077957e-06,4.225160960439621e-140
+MSL,MSL,43,score_x150,test_ground_truth_and_prediction,True positive,85,17.598066964645835,0.08809421137360442
+MSL,MSL,44,plain_mse,calibration_prediction,Unflagged,11547,0.019420474767684937,0.001631144667044282
+MSL,MSL,44,plain_mse,calibration_prediction,Flagged,117,28.855018615722656,4.785317420959473
+MSL,MSL,44,plain_mse,test_prediction,Unflagged,72676,0.023430564563544084,0.0016607055
+MSL,MSL,44,plain_mse,test_prediction,Flagged,1053,119.1853936,8.20858
+MSL,MSL,44,plain_mse,test_ground_truth,Normal,65963,0.7642441578926622,0.0016075704
+MSL,MSL,44,plain_mse,test_ground_truth,Anomaly,7766,9.888388074162558,0.0025424402
+MSL,MSL,44,plain_mse,test_ground_truth_and_prediction,True negative,65211,0.02313349466153992,0.0015826542
+MSL,MSL,44,plain_mse,test_ground_truth_and_prediction,False positive,752,65.03095620571808,5.5988492
+MSL,MSL,44,plain_mse,test_ground_truth_and_prediction,False negative,7465,0.026025638291553917,0.002393993
+MSL,MSL,44,plain_mse,test_ground_truth_and_prediction,True positive,301,254.481529548505,327.8483
+MSL,MSL,44,minimax_mse,calibration_prediction,Unflagged,11547,0.12964261632347826,0.04144034534692764
+MSL,MSL,44,minimax_mse,calibration_prediction,Flagged,117,36.34326387063051,9.625343322753906
+MSL,MSL,44,minimax_mse,test_prediction,Unflagged,72748,0.11046349350942308,0.03766462579369545
+MSL,MSL,44,minimax_mse,test_prediction,Flagged,981,134.70463874848002,18.520299911499023
+MSL,MSL,44,minimax_mse,test_ground_truth,Normal,65963,0.9309968476143134,0.037396401166915894
+MSL,MSL,44,minimax_mse,test_ground_truth,Anomaly,7766,10.142918333620843,0.04585513100028038
+MSL,MSL,44,minimax_mse,test_ground_truth_and_prediction,True negative,65266,0.1100608257429803,0.03696534037590027
+MSL,MSL,44,minimax_mse,test_ground_truth_and_prediction,False positive,697,77.80217389704679,13.529273986816406
+MSL,MSL,44,minimax_mse,test_ground_truth_and_prediction,False negative,7482,0.11397599209865779,0.044130876660346985
+MSL,MSL,44,minimax_mse,test_ground_truth_and_prediction,True positive,284,274.35611058456794,324.9688415527344
+MSL,MSL,44,D,calibration_prediction,Unflagged,11547,15.413953461667269,15.738395690917969
+MSL,MSL,44,D,calibration_prediction,Flagged,117,8.721914515536056,8.807376861572266
+MSL,MSL,44,D,test_prediction,Unflagged,72819,15.407624565305452,15.751502990722656
+MSL,MSL,44,D,test_prediction,Flagged,910,8.726168155670166,8.9276704788208
+MSL,MSL,44,D,test_ground_truth,Normal,65963,15.338742056705902,15.751886367797852
+MSL,MSL,44,D,test_ground_truth,Anomaly,7766,15.209784181837012,15.66118335723877
+MSL,MSL,44,D,test_ground_truth_and_prediction,True negative,65150,15.421207409314897,15.763760089874268
+MSL,MSL,44,D,test_ground_truth_and_prediction,False positive,813,8.730356174201543,8.906183242797852
+MSL,MSL,44,D,test_ground_truth_and_prediction,False negative,7669,15.29223503769882,15.672930717468262
+MSL,MSL,44,D,test_ground_truth_and_prediction,True positive,97,8.691066515814398,9.054210662841797
+MSL,MSL,44,score_x1,calibration_prediction,Unflagged,11547,0.0007121622919873586,0.00014642150819970222
+MSL,MSL,44,score_x1,calibration_prediction,Flagged,117,2.9024982620614934,0.17353301804174032
+MSL,MSL,44,score_x1,test_prediction,Unflagged,72765,0.0007420464972137374,0.00012364894792546975
+MSL,MSL,44,score_x1,test_prediction,Flagged,964,6.691911447798132,0.399919194069574
+MSL,MSL,44,score_x1,test_ground_truth,Normal,65963,0.07359482433829784,0.00012023498231595701
+MSL,MSL,44,score_x1,test_ground_truth,Anomaly,7766,0.21252411166881485,0.00017924102717737056
+MSL,MSL,44,score_x1,test_ground_truth_and_prediction,True negative,65289,0.0007278188998754485,0.0001182269471820219
+MSL,MSL,44,score_x1,test_ground_truth_and_prediction,False positive,674,7.132072447586309,0.250681174888021
+MSL,MSL,44,score_x1,test_ground_truth_and_prediction,False negative,7476,0.000866298182957391,0.0001692592969456518
+MSL,MSL,44,score_x1,test_ground_truth_and_prediction,True positive,290,5.668916572428367,1.9025397562118331
+MSL,MSL,44,score_x5,calibration_prediction,Unflagged,11547,0.00015771487742730146,9.012263542924984e-09
+MSL,MSL,44,score_x5,calibration_prediction,Flagged,117,5.242261040942732,0.07945615963965441
+MSL,MSL,44,score_x5,test_prediction,Unflagged,72852,0.0001404685086947297,2.109638685427629e-09
+MSL,MSL,44,score_x5,test_prediction,Flagged,877,8.455861073271485,0.06854160313427357
+MSL,MSL,44,score_x5,test_ground_truth,Normal,65963,0.08213773053922967,2.0405929487675125e-09
+MSL,MSL,44,score_x5,test_ground_truth,Anomaly,7766,0.258559419713535,1.102345389983636e-08
+MSL,MSL,44,score_x5,test_ground_truth_and_prediction,True negative,65213,0.00013720807072299676,1.6924231293500392e-09
+MSL,MSL,44,score_x5,test_ground_truth_and_prediction,False positive,750,7.2121378261908635,0.06526341534267359
+MSL,MSL,44,score_x5,test_ground_truth_and_prediction,False negative,7639,0.00016830237981014018,9.431703531721342e-09
+MSL,MSL,44,score_x5,test_ground_truth_and_prediction,True positive,127,15.800683398550735,0.09100888619533115
+MSL,MSL,44,score_x10,calibration_prediction,Unflagged,11547,8.419327325329183e-05,1.321803719612609e-14
+MSL,MSL,44,score_x10,calibration_prediction,Flagged,117,5.553718953369532,0.06053822515327163
+MSL,MSL,44,score_x10,test_prediction,Unflagged,72921,6.0071707293189994e-05,1.9964783225191221e-16
+MSL,MSL,44,score_x10,test_prediction,Flagged,808,9.347207578420273,0.05572570871853079
+MSL,MSL,44,score_x10,test_ground_truth,Normal,65963,0.08352655796340636,1.940637972222542e-16
+MSL,MSL,44,score_x10,test_ground_truth,Anomaly,7766,0.263618577052657,4.587163367598684e-15
+MSL,MSL,44,score_x10,test_ground_truth_and_prediction,True negative,65250,6.0536883430436665e-05,1.2958188119721649e-16
+MSL,MSL,44,score_x10,test_ground_truth_and_prediction,False positive,713,7.721896649784483,0.05393799632375657
+MSL,MSL,44,score_x10,test_ground_truth_and_prediction,False negative,7671,5.611489032599581e-05,3.2871399826101167e-15
+MSL,MSL,44,score_x10,test_ground_truth_and_prediction,True positive,95,21.545593811234145,0.0821910482730066
+MSL,MSL,44,score_x50,calibration_prediction,Unflagged,11547,1.86995397020191e-05,1.1724057915777822e-63
+MSL,MSL,44,score_x50,calibration_prediction,Flagged,117,5.742629746412636,0.04792578145861615
+MSL,MSL,44,score_x50,test_prediction,Unflagged,72967,1.0170354451548654e-05,3.207447384185014e-73
+MSL,MSL,44,score_x50,test_prediction,Flagged,762,10.10853779046386,0.05011030842211377
+MSL,MSL,44,score_x50,test_ground_truth,Normal,65963,0.08573742391890328,2.9430728512670334e-73
+MSL,MSL,44,score_x50,test_ground_truth,Anomaly,7766,0.2637072112572893,3.3187147359181406e-67
+MSL,MSL,44,score_x50,test_ground_truth_and_prediction,True negative,65283,9.887386603506406e-06,2.392902252096987e-74
+MSL,MSL,44,score_x50,test_ground_truth_and_prediction,False positive,680,8.315959140739679,0.04902449809014797
+MSL,MSL,44,score_x50,test_ground_truth_and_prediction,False negative,7684,1.2574439566559323e-05,3.353896479928665e-68
+MSL,MSL,44,score_x50,test_ground_truth_and_prediction,True positive,82,24.973824154030236,0.06107848137617111
+MSL,MSL,44,score_x150,calibration_prediction,Unflagged,11547,7.336482577158577e-06,1.1916611345910233e-186
+MSL,MSL,44,score_x150,calibration_prediction,Flagged,117,5.7443281380744,0.04872293025255203
+MSL,MSL,44,score_x150,test_prediction,Unflagged,72992,5.355505863707129e-06,3.4739184907762603e-215
+MSL,MSL,44,score_x150,test_prediction,Flagged,737,10.55080803756074,0.051735810935497284
+MSL,MSL,44,score_x150,test_ground_truth,Normal,65963,0.086842488354159,2.34163147938415e-215
+MSL,MSL,44,score_x150,test_ground_truth,Anomaly,7766,0.2637065894232396,4.5371832508555284e-198
+MSL,MSL,44,score_x150,test_ground_truth_and_prediction,True negative,65309,5.435216781326058e-06,1.1825844796173368e-218
+MSL,MSL,44,score_x150,test_ground_truth_and_prediction,False positive,654,8.758464970539173,0.050849078223109245
+MSL,MSL,44,score_x150,test_ground_truth_and_prediction,False negative,7683,4.677926751540715e-06,2.0366005953348772e-201
+MSL,MSL,44,score_x150,test_ground_truth_and_prediction,True positive,83,24.673607625899354,0.05686453357338905
+SMAP,SMAP,42,plain_mse,calibration_prediction,Unflagged,26766,0.002270058961585164,0.0006178184412419796
+SMAP,SMAP,42,plain_mse,calibration_prediction,Flagged,271,6.437429904937744,0.1176968663930893
+SMAP,SMAP,42,plain_mse,test_prediction,Unflagged,420916,0.0017844412185784812,0.000468028025
+SMAP,SMAP,42,plain_mse,test_prediction,Flagged,6701,23.71789889840397,0.14870131
+SMAP,SMAP,42,plain_mse,test_ground_truth,Normal,372921,0.12529252291239282,0.0004803991
+SMAP,SMAP,42,plain_mse,test_ground_truth,Anomaly,54696,2.0652429325938226,0.000444966675
+SMAP,SMAP,42,plain_mse,test_ground_truth_and_prediction,True negative,367835,0.0018450218892369136,0.00047540374
+SMAP,SMAP,42,plain_mse,test_ground_truth_and_prediction,False positive,5086,9.05339152779886,0.13740721
+SMAP,SMAP,42,plain_mse,test_ground_truth_and_prediction,False negative,53081,0.001364635808136998,0.00043829225
+SMAP,SMAP,42,plain_mse,test_ground_truth_and_prediction,True positive,1615,69.89974687790712,0.16077095
+SMAP,SMAP,42,minimax_mse,calibration_prediction,Unflagged,26766,0.017060565248499953,0.00680341781117022
+SMAP,SMAP,42,minimax_mse,calibration_prediction,Flagged,271,8.896685799549427,0.6671724319458008
+SMAP,SMAP,42,minimax_mse,test_prediction,Unflagged,421736,0.016396958796448074,0.006510530365630984
+SMAP,SMAP,42,minimax_mse,test_prediction,Flagged,5881,29.707967382104922,0.6239458918571472
+SMAP,SMAP,42,minimax_mse,test_ground_truth,Normal,372921,0.1707546953798591,0.006978838238865137
+SMAP,SMAP,42,minimax_mse,test_ground_truth,Anomaly,54696,2.1564599282102064,0.004596190992742777
+SMAP,SMAP,42,minimax_mse,test_ground_truth_and_prediction,True negative,368161,0.01677606036207562,0.006868753116577864
+SMAP,SMAP,42,minimax_mse,test_ground_truth_and_prediction,False positive,4760,12.08019340268704,0.6596146821975708
+SMAP,SMAP,42,minimax_mse,test_ground_truth_and_prediction,False negative,53575,0.013791818124436823,0.004474002402275801
+SMAP,SMAP,42,minimax_mse,test_ground_truth_and_prediction,True positive,1121,104.55917535893732,0.5403674244880676
+SMAP,SMAP,42,D,calibration_prediction,Unflagged,26766,15.193054641957936,15.743205070495605
+SMAP,SMAP,42,D,calibration_prediction,Flagged,271,8.057818479643537,7.940282344818115
+SMAP,SMAP,42,D,test_prediction,Unflagged,423968,15.207197715904732,15.7524995803833
+SMAP,SMAP,42,D,test_prediction,Flagged,3649,8.048571198239461,8.09201431274414
+SMAP,SMAP,42,D,test_ground_truth,Normal,372921,15.168108755353805,15.755300521850586
+SMAP,SMAP,42,D,test_ground_truth,Anomaly,54696,14.996126816655279,15.735671520233154
+SMAP,SMAP,42,D,test_ground_truth_and_prediction,True negative,369792,15.228349558183812,15.7562837600708
+SMAP,SMAP,42,D,test_ground_truth_and_prediction,False positive,3129,8.04872014553793,8.09201431274414
+SMAP,SMAP,42,D,test_ground_truth_and_prediction,False negative,54176,15.062820462876358,15.736546993255615
+SMAP,SMAP,42,D,test_ground_truth_and_prediction,True positive,520,8.047674936514634,8.097015380859375
+SMAP,SMAP,42,score_x1,calibration_prediction,Unflagged,26766,0.00027172853911580956,1.7504726952069938e-06
+SMAP,SMAP,42,score_x1,calibration_prediction,Flagged,271,1.066017511497784,0.024303142138674325
+SMAP,SMAP,42,score_x1,test_prediction,Unflagged,424045,0.00026235680041419325,1.7732654897381372e-06
+SMAP,SMAP,42,score_x1,test_prediction,Flagged,3572,5.227472532570397,0.037702231807668296
+SMAP,SMAP,42,score_x1,test_ground_truth,Normal,372921,0.026839708814293206,1.8791953301327e-06
+SMAP,SMAP,42,score_x1,test_ground_truth,Anomaly,54696,0.1604265746130988,1.1916855514872694e-06
+SMAP,SMAP,42,score_x1,test_ground_truth_and_prediction,True negative,369719,0.00026957476966067283,1.8426131451331562e-06
+SMAP,SMAP,42,score_x1,test_ground_truth_and_prediction,False positive,3202,3.094760817136436,0.03641543614205325
+SMAP,SMAP,42,score_x1,test_ground_truth_and_prediction,False negative,54326,0.00021323445803965492,1.1632273041520904e-06
+SMAP,SMAP,42,score_x1,test_ground_truth_and_prediction,True positive,370,23.684074999650246,0.06347805529931486
+SMAP,SMAP,42,score_x5,calibration_prediction,Unflagged,26766,7.321198695396819e-05,6.577191236901668e-19
+SMAP,SMAP,42,score_x5,calibration_prediction,Flagged,271,1.1507783755397005,0.04986335021084754
+SMAP,SMAP,42,score_x5,test_prediction,Unflagged,423607,7.96755414905412e-05,1.237784962652787e-18
+SMAP,SMAP,42,score_x5,test_prediction,Flagged,4010,7.526538882712108,0.04084275356879814
+SMAP,SMAP,42,score_x5,test_ground_truth,Normal,372921,0.03924064295424862,1.790267407575244e-18
+SMAP,SMAP,42,score_x5,test_ground_truth,Anomaly,54696,0.2848748030137192,2.3969374805484714e-19
+SMAP,SMAP,42,score_x5,test_ground_truth_and_prediction,True negative,369333,7.885581047078234e-05,1.5776631457149993e-18
+SMAP,SMAP,42,score_x5,test_ground_truth_and_prediction,False positive,3588,4.070383433136217,0.04098185892763667
+SMAP,SMAP,42,score_x5,test_ground_truth_and_prediction,False negative,54274,8.525378736739945e-05,2.25381642411178e-19
+SMAP,SMAP,42,score_x5,test_ground_truth_and_prediction,True positive,422,36.91205014593082,0.038977067414833644
+SMAP,SMAP,42,score_x10,calibration_prediction,Unflagged,26766,3.393415129257897e-05,5.266598701374736e-35
+SMAP,SMAP,42,score_x10,calibration_prediction,Flagged,271,1.0896714755979746,0.04899417919620518
+SMAP,SMAP,42,score_x10,test_prediction,Unflagged,423689,4.334385639025742e-05,2.0413972370366464e-34
+SMAP,SMAP,42,score_x10,test_prediction,Flagged,3928,8.588938971039026,0.03910827066300675
+SMAP,SMAP,42,score_x10,test_ground_truth,Normal,372921,0.03939667737010899,4.014554173345925e-34
+SMAP,SMAP,42,score_x10,test_ground_truth,Anomaly,54696,0.34854227497208223,1.1573228475691138e-35
+SMAP,SMAP,42,score_x10,test_ground_truth_and_prediction,True negative,369437,4.216200725440315e-05,3.3479235974006553e-34
+SMAP,SMAP,42,score_x10,test_ground_truth_and_prediction,False positive,3484,4.212477645253839,0.03976897355248645
+SMAP,SMAP,42,score_x10,test_ground_truth_and_prediction,False negative,54252,5.139183248703912e-05,1.0792143538902412e-35
+SMAP,SMAP,42,score_x10,test_ground_truth_and_prediction,True positive,444,42.93036072562369,0.03478221933311776
+SMAP,SMAP,42,score_x50,calibration_prediction,Unflagged,26766,6.8305147598142874e-06,4.0104393373588625e-164
+SMAP,SMAP,42,score_x50,calibration_prediction,Flagged,271,1.0445842877449842,0.0480917915701866
+SMAP,SMAP,42,score_x50,test_prediction,Unflagged,423375,7.541845007855529e-06,6.6188799801314925e-161
+SMAP,SMAP,42,score_x50,test_prediction,Flagged,4242,8.294213869238177,0.033924466646229536
+SMAP,SMAP,42,score_x50,test_ground_truth,Normal,372921,0.03922120703947222,1.4137357197230668e-159
+SMAP,SMAP,42,score_x50,test_ground_truth,Anomaly,54696,0.37591115459213703,3.8987054209148157e-166
+SMAP,SMAP,42,score_x50,test_ground_truth_and_prediction,True negative,369225,7.473392590834681e-06,5.491785989401621e-160
+SMAP,SMAP,42,score_x50,test_ground_truth_and_prediction,False positive,3696,3.9566159055702554,0.035305099561810466
+SMAP,SMAP,42,score_x50,test_ground_truth_and_prediction,False negative,54150,8.008591890118164e-06,2.5435973575676843e-166
+SMAP,SMAP,42,score_x50,test_ground_truth_and_prediction,True positive,546,37.6564154694518,0.02362653519958257
+SMAP,SMAP,42,score_x150,calibration_prediction,Unflagged,26766,2.2554031445646927e-06,0.0
+SMAP,SMAP,42,score_x150,calibration_prediction,Flagged,271,1.0614713252164967,0.048283139918585447
+SMAP,SMAP,42,score_x150,test_prediction,Unflagged,423353,2.554441993139978e-06,0.0
+SMAP,SMAP,42,score_x150,test_prediction,Flagged,4264,8.26282205649114,0.03305068612098694
+SMAP,SMAP,42,score_x150,test_ground_truth,Normal,372921,0.039353647451651645,0.0
+SMAP,SMAP,42,score_x150,test_ground_truth,Anomaly,54696,0.37585843787922274,0.0
+SMAP,SMAP,42,score_x150,test_ground_truth_and_prediction,True negative,369216,2.568753099450206e-06,0.0
+SMAP,SMAP,42,score_x150,test_ground_truth_and_prediction,False positive,3705,3.9608240584542544,0.03448646515607834
+SMAP,SMAP,42,score_x150,test_ground_truth_and_prediction,False negative,54137,2.456839809283519e-06,0.0
+SMAP,SMAP,42,score_x150,test_ground_truth_and_prediction,True positive,559,36.77606460161933,0.023175284266471863
+SMAP,SMAP,43,plain_mse,calibration_prediction,Unflagged,26766,0.00216733873821795,0.00035384163493290544
+SMAP,SMAP,43,plain_mse,calibration_prediction,Flagged,271,6.592616558074951,0.11961178481578827
+SMAP,SMAP,43,plain_mse,test_prediction,Unflagged,421362,0.0016875796251396545,0.000297082825
+SMAP,SMAP,43,plain_mse,test_prediction,Flagged,6255,25.528051302005597,0.14681493
+SMAP,SMAP,43,plain_mse,test_ground_truth,Normal,372921,0.1273613227964261,0.00030535826
+SMAP,SMAP,43,plain_mse,test_ground_truth,Anomaly,54696,2.0640143879166133,0.00027383927999999997
+SMAP,SMAP,43,plain_mse,test_ground_truth_and_prediction,True negative,367942,0.0017291156963570456,0.00030229584
+SMAP,SMAP,43,plain_mse,test_ground_truth_and_prediction,False positive,4979,9.411427509744327,0.16096306
+SMAP,SMAP,43,plain_mse,test_ground_truth_and_prediction,False negative,53420,0.001401490798560296,0.00027030319
+SMAP,SMAP,43,plain_mse,test_ground_truth_and_prediction,True positive,1276,88.41572360738871,0.11148361300000001
+SMAP,SMAP,43,minimax_mse,calibration_prediction,Unflagged,26766,0.017215190788192423,0.007859830744564533
+SMAP,SMAP,43,minimax_mse,calibration_prediction,Flagged,271,9.004325740451742,0.7508109211921692
+SMAP,SMAP,43,minimax_mse,test_prediction,Unflagged,422098,0.01721872900138214,0.007491399999707937
+SMAP,SMAP,43,minimax_mse,test_prediction,Flagged,5519,31.72804277122809,0.7184284925460815
+SMAP,SMAP,43,minimax_mse,test_ground_truth,Normal,372921,0.17416386123125296,0.007984141819179058
+SMAP,SMAP,43,minimax_mse,test_ground_truth,Anomaly,54696,2.146879074049531,0.0051839011721313
+SMAP,SMAP,43,minimax_mse,test_ground_truth_and_prediction,True negative,368006,0.017428302574544672,0.007881163153797388
+SMAP,SMAP,43,minimax_mse,test_ground_truth_and_prediction,False positive,4915,11.90959132796993,0.7098429203033447
+SMAP,SMAP,43,minimax_mse,test_ground_truth_and_prediction,False negative,54092,0.015792929763689848,0.005122078582644463
+SMAP,SMAP,43,minimax_mse,test_ground_truth_and_prediction,True positive,604,192.99905079045635,0.779743492603302
+SMAP,SMAP,43,D,calibration_prediction,Unflagged,26766,15.40550146159557,15.83594036102295
+SMAP,SMAP,43,D,calibration_prediction,Flagged,271,6.410535754312888,6.142490386962891
+SMAP,SMAP,43,D,test_prediction,Unflagged,424568,15.394550115455774,15.840581893920898
+SMAP,SMAP,43,D,test_prediction,Flagged,3049,6.318787791213664,6.140410423278809
+SMAP,SMAP,43,D,test_ground_truth,Normal,372921,15.343509809674867,15.84170150756836
+SMAP,SMAP,43,D,test_ground_truth,Anomaly,54696,15.236622708433464,15.831884384155273
+SMAP,SMAP,43,D,test_ground_truth_and_prediction,True negative,370401,15.404921824911996,15.84192943572998
+SMAP,SMAP,43,D,test_ground_truth_and_prediction,False positive,2520,6.316893993862092,6.140410423278809
+SMAP,SMAP,43,D,test_ground_truth_and_prediction,False negative,54167,15.32362701551865,15.832270622253418
+SMAP,SMAP,43,D,test_ground_truth_and_prediction,True positive,529,6.327809283323234,6.14532470703125
+SMAP,SMAP,43,score_x1,calibration_prediction,Unflagged,26766,0.00019258610486271727,7.014817528662059e-07
+SMAP,SMAP,43,score_x1,calibration_prediction,Flagged,271,1.0326909554328998,0.02895798983574511
+SMAP,SMAP,43,score_x1,test_prediction,Unflagged,423768,0.00019242230950218425,8.917254992554534e-07
+SMAP,SMAP,43,score_x1,test_prediction,Flagged,3849,7.819047177764678,0.04163243017297934
+SMAP,SMAP,43,score_x1,test_ground_truth,Normal,372921,0.02402920219804129,1.106939897636347e-06
+SMAP,SMAP,43,score_x1,test_ground_truth,Anomaly,54696,0.3878905384593683,2.3251716638177655e-07
+SMAP,SMAP,43,score_x1,test_ground_truth_and_prediction,True negative,369475,0.0001975912199904194,1.062528485023788e-06
+SMAP,SMAP,43,score_x1,test_ground_truth_and_prediction,False positive,3446,2.579219122719036,0.04064576640633294
+SMAP,SMAP,43,score_x1,test_ground_truth_and_prediction,False negative,54293,0.00015724681353326174,2.3024561084830622e-07
+SMAP,SMAP,43,score_x1,test_ground_truth_and_prediction,True positive,403,52.62412776755942,0.05976880980725712
+SMAP,SMAP,43,score_x5,calibration_prediction,Unflagged,26766,4.078349373664711e-05,6.525853405397162e-22
+SMAP,SMAP,43,score_x5,calibration_prediction,Flagged,271,1.4069513685198456,0.03902117492936075
+SMAP,SMAP,43,score_x5,test_prediction,Unflagged,424138,5.758357658474839e-05,3.0056156433642504e-21
+SMAP,SMAP,43,score_x5,test_prediction,Flagged,3479,12.441892466792943,0.038916261068291116
+SMAP,SMAP,43,score_x5,test_ground_truth,Normal,372921,0.03611523387101931,9.272708199775097e-21
+SMAP,SMAP,43,score_x5,test_ground_truth,Anomaly,54696,0.5455908685198871,6.800819247472574e-24
+SMAP,SMAP,43,score_x5,test_ground_truth_and_prediction,True negative,369786,5.758834353651668e-05,7.725326294338616e-21
+SMAP,SMAP,43,score_x5,test_ground_truth_and_prediction,False positive,3135,4.2892611697644,0.03899543127189439
+SMAP,SMAP,43,score_x5,test_ground_truth_and_prediction,False negative,54352,5.755114443824779e-05,6.599204622465103e-24
+SMAP,SMAP,43,score_x5,test_ground_truth_and_prediction,True positive,344,86.73985501384084,0.03640381222022713
+SMAP,SMAP,43,score_x10,calibration_prediction,Unflagged,26766,1.6712735546757683e-05,3.222839251130199e-41
+SMAP,SMAP,43,score_x10,calibration_prediction,Flagged,271,1.458527115077417,0.03832522810759886
+SMAP,SMAP,43,score_x10,test_prediction,Unflagged,424203,3.3721101609491753e-05,9.62814983022058e-40
+SMAP,SMAP,43,score_x10,test_prediction,Flagged,3414,12.685930828824025,0.03640645991545133
+SMAP,SMAP,43,score_x10,test_ground_truth,Normal,372921,0.03760490472948846,9.085347432270141e-39
+SMAP,SMAP,43,score_x10,test_ground_truth,Anomaly,54696,0.5356957321457823,7.481911317880632e-45
+SMAP,SMAP,43,score_x10,test_ground_truth_and_prediction,True negative,369856,3.3399884032778753e-05,6.033231520914805e-39
+SMAP,SMAP,43,score_x10,test_ground_truth_and_prediction,False positive,3065,4.5713884271180225,0.03702011271646968
+SMAP,SMAP,43,score_x10,test_ground_truth_and_prediction,False negative,54347,3.5907133001339895e-05,7.190522861587102e-45
+SMAP,SMAP,43,score_x10,test_ground_truth_and_prediction,True positive,349,83.94974876930799,0.033818669587988945
+SMAP,SMAP,43,score_x50,calibration_prediction,Unflagged,26766,2.9291294157197088e-06,2.0520062613600645e-195
+SMAP,SMAP,43,score_x50,calibration_prediction,Flagged,271,1.5694036618139524,0.03822176530957222
+SMAP,SMAP,43,score_x50,test_prediction,Unflagged,423636,5.67001926771417e-06,7.567382461661014e-188
+SMAP,SMAP,43,score_x50,test_prediction,Flagged,3981,10.844080788617442,0.028758849948644638
+SMAP,SMAP,43,score_x50,test_ground_truth,Normal,372921,0.037636556208365514,2.9769235129098105e-183
+SMAP,SMAP,43,score_x50,test_ground_truth,Anomaly,54696,0.5327121812561917,4.6427608608620244e-212
+SMAP,SMAP,43,score_x50,test_ground_truth_and_prediction,True negative,369389,4.922306445197696e-06,4.160126586370481e-184
+SMAP,SMAP,43,score_x50,test_ground_truth_and_prediction,False positive,3532,3.973285371439523,0.029596562177125904
+SMAP,SMAP,43,score_x50,test_ground_truth_and_prediction,False negative,54247,1.0761487769134308e-05,3.704765879733678e-212
+SMAP,SMAP,43,score_x50,test_ground_truth_and_prediction,True positive,449,64.89229774512617,0.020687658339738846
+SMAP,SMAP,43,score_x150,calibration_prediction,Unflagged,26766,1.2267871587478516e-06,0.0
+SMAP,SMAP,43,score_x150,calibration_prediction,Flagged,271,1.571199388695813,0.03808540850877762
+SMAP,SMAP,43,score_x150,test_prediction,Unflagged,423660,4.0382801873516315e-06,0.0
+SMAP,SMAP,43,score_x150,test_prediction,Flagged,3957,10.867224092921218,0.02860373444855213
+SMAP,SMAP,43,score_x150,test_ground_truth,Normal,372921,0.037396332531833956,0.0
+SMAP,SMAP,43,score_x150,test_ground_truth,Anomaly,54696,0.5312534530746192,0.0
+SMAP,SMAP,43,score_x150,test_ground_truth_and_prediction,True negative,369423,3.373777473055794e-06,0.0
+SMAP,SMAP,43,score_x150,test_ground_truth_and_prediction,False positive,3498,3.9864583685273365,0.02966429944252915
+SMAP,SMAP,43,score_x150,test_ground_truth_and_prediction,False negative,54237,8.564389415799213e-06,0.0
+SMAP,SMAP,43,score_x150,test_ground_truth_and_prediction,True positive,459,63.30495503830202,0.019523557275533676
+SMAP,SMAP,44,plain_mse,calibration_prediction,Unflagged,26766,0.0022675867658108473,0.00047808990348130465
+SMAP,SMAP,44,plain_mse,calibration_prediction,Flagged,271,6.465897560119629,0.12301100790500641
+SMAP,SMAP,44,plain_mse,test_prediction,Unflagged,421038,0.001810304561722857,0.000402294
+SMAP,SMAP,44,plain_mse,test_prediction,Flagged,6579,24.146955260172977,0.134022
+SMAP,SMAP,44,plain_mse,test_ground_truth,Normal,372921,0.12573415043617295,0.00041221527
+SMAP,SMAP,44,plain_mse,test_ground_truth,Anomaly,54696,2.0611401300630505,0.000369795135
+SMAP,SMAP,44,plain_mse,test_ground_truth_and_prediction,True negative,367677,0.0018628238236415304,0.0004089826
+SMAP,SMAP,44,plain_mse,test_ground_truth_and_prediction,False positive,5244,8.810829069375096,0.139365695
+SMAP,SMAP,44,plain_mse,test_ground_truth_and_prediction,False negative,53361,0.0014484274480167352,0.00036477557
+SMAP,SMAP,44,plain_mse,test_ground_truth_and_prediction,True positive,1335,84.38863746582396,0.11912048
+SMAP,SMAP,44,minimax_mse,calibration_prediction,Unflagged,26766,0.0267841741452249,0.012540384661406279
+SMAP,SMAP,44,minimax_mse,calibration_prediction,Flagged,271,8.658151531681364,0.6636029481887817
+SMAP,SMAP,44,minimax_mse,test_prediction,Unflagged,422202,0.024499342291840885,0.010221372358500957
+SMAP,SMAP,44,minimax_mse,test_prediction,Flagged,5415,31.93630769368354,0.6527479290962219
+SMAP,SMAP,44,minimax_mse,test_ground_truth,Normal,372921,0.17685169251768212,0.011044587939977646
+SMAP,SMAP,44,minimax_mse,test_ground_truth,Anomaly,54696,2.145075827303818,0.00665242737159133
+SMAP,SMAP,44,minimax_mse,test_ground_truth_and_prediction,True negative,368196,0.025031982319561656,0.01081160083413124
+SMAP,SMAP,44,minimax_mse,test_ground_truth_and_prediction,False positive,4725,12.00741465888957,0.649331271648407
+SMAP,SMAP,44,minimax_mse,test_ground_truth_and_prediction,False negative,54006,0.02086796933982301,0.006522509502246976
+SMAP,SMAP,44,minimax_mse,test_ground_truth_and_prediction,True positive,690,168.40590130151182,0.7034853398799896
+SMAP,SMAP,44,D,calibration_prediction,Unflagged,26766,15.546906310275808,15.76763916015625
+SMAP,SMAP,44,D,calibration_prediction,Flagged,271,10.357637641174767,10.576925277709961
+SMAP,SMAP,44,D,test_prediction,Unflagged,423168,15.58289996518585,15.795761108398438
+SMAP,SMAP,44,D,test_prediction,Flagged,4449,10.259397745400392,10.41573715209961
+SMAP,SMAP,44,D,test_ground_truth,Normal,372921,15.54125226846765,15.799814224243164
+SMAP,SMAP,44,D,test_ground_truth,Anomaly,54696,15.433840423940095,15.701216220855713
+SMAP,SMAP,44,D,test_ground_truth_and_prediction,True negative,368929,15.598364241928827,15.800811767578125
+SMAP,SMAP,44,D,test_ground_truth_and_prediction,False positive,3992,10.263130210086196,10.41266918182373
+SMAP,SMAP,44,D,test_ground_truth_and_prediction,False negative,54239,15.477713288541551,15.704315185546875
+SMAP,SMAP,44,D,test_ground_truth_and_prediction,True positive,457,10.22679380880143,10.489678382873535
+SMAP,SMAP,44,score_x1,calibration_prediction,Unflagged,26766,0.00036112189049835735,3.768619940432089e-05
+SMAP,SMAP,44,score_x1,calibration_prediction,Flagged,271,0.7374893645338157,0.030775940435443027
+SMAP,SMAP,44,score_x1,test_prediction,Unflagged,423177,0.0003027098249434261,3.120497253390685e-05
+SMAP,SMAP,44,score_x1,test_prediction,Flagged,4440,2.7866861469520985,0.03642904199788042
+SMAP,SMAP,44,score_x1,test_ground_truth,Normal,372921,0.014562347892278081,3.219903612364555e-05
+SMAP,SMAP,44,score_x1,test_ground_truth,Anomaly,54696,0.1292668749034878,2.8356574874077785e-05
+SMAP,SMAP,44,score_x1,test_ground_truth_and_prediction,True negative,368951,0.0003102621467424395,3.185065805674994e-05
+SMAP,SMAP,44,score_x1,test_ground_truth_and_prediction,False positive,3970,1.3390765262049031,0.035670833832494864
+SMAP,SMAP,44,score_x1,test_ground_truth_and_prediction,False negative,54226,0.00025132420402232197,2.814409141259793e-05
+SMAP,SMAP,44,score_x1,test_ground_truth_and_prediction,True positive,470,15.01436741156139,0.04789788673412888
+SMAP,SMAP,44,score_x5,calibration_prediction,Unflagged,26772,0.0002711147027634354,2.0437550890386373e-09
+SMAP,SMAP,44,score_x5,calibration_prediction,Flagged,265,0.9133918568866394,0.03463661242491786
+SMAP,SMAP,44,score_x5,test_prediction,Unflagged,423947,0.00019429779542018877,1.3596244694729544e-09
+SMAP,SMAP,44,score_x5,test_prediction,Flagged,3670,4.569744169555774,0.04920120149052664
+SMAP,SMAP,44,score_x5,test_ground_truth,Normal,372921,0.017608072075571156,1.242222577094987e-09
+SMAP,SMAP,44,score_x5,test_ground_truth,Anomaly,54696,0.1880743239588018,2.3343389647870985e-09
+SMAP,SMAP,44,score_x5,test_ground_truth_and_prediction,True negative,369587,0.00019236087541006714,1.2047580914538666e-09
+SMAP,SMAP,44,score_x5,test_ground_truth_and_prediction,False positive,3334,1.9482080886724324,0.0486098216980593
+SMAP,SMAP,44,score_x5,test_ground_truth_and_prediction,False negative,54360,0.00020746667797686284,2.28337608094186e-09
+SMAP,SMAP,44,score_x5,test_ground_truth_and_prediction,True positive,336,30.582248019749418,0.05514690997007839
+SMAP,SMAP,44,score_x10,calibration_prediction,Unflagged,26766,0.00012822910240058874,1.604400196844346e-15
+SMAP,SMAP,44,score_x10,calibration_prediction,Flagged,271,0.8055141622469784,0.029343973214157864
+SMAP,SMAP,44,score_x10,test_prediction,Unflagged,424065,0.00010851577583371798,8.917604943850275e-16
+SMAP,SMAP,44,score_x10,test_prediction,Flagged,3552,4.800103142392686,0.04829108147051031
+SMAP,SMAP,44,score_x10,test_ground_truth,Normal,372921,0.017895836120064113,7.425999640779612e-16
+SMAP,SMAP,44,score_x10,test_ground_truth,Anomaly,54696,0.19054868733595362,2.8851253869836294e-15
+SMAP,SMAP,44,score_x10,test_ground_truth_and_prediction,True negative,369716,0.00010525151859713003,6.922763750077121e-16
+SMAP,SMAP,44,score_x10,test_ground_truth_and_prediction,False positive,3205,2.0701466244245768,0.048604948329498604
+SMAP,SMAP,44,score_x10,test_ground_truth_and_prediction,False negative,54349,0.00013072130175843344,2.77154823029864e-15
+SMAP,SMAP,44,score_x10,test_ground_truth_and_prediction,True positive,347,30.014831211809945,0.0419645595901405
+SMAP,SMAP,44,score_x50,calibration_prediction,Unflagged,26766,7.908371503712602e-06,7.495079760236782e-66
+SMAP,SMAP,44,score_x50,calibration_prediction,Flagged,271,0.7741087983024856,0.0397745236031266
+SMAP,SMAP,44,score_x50,test_prediction,Unflagged,423435,8.945773505700627e-06,1.93614571784339e-66
+SMAP,SMAP,44,score_x50,test_prediction,Flagged,4182,3.6547186885104797,0.039765905103306326
+SMAP,SMAP,44,score_x50,test_ground_truth,Normal,372921,0.018065073952193374,1.4072107425791807e-66
+SMAP,SMAP,44,score_x50,test_ground_truth,Anomaly,54696,0.15633640605582322,4.814695415753675e-64
+SMAP,SMAP,44,score_x50,test_ground_truth_and_prediction,True negative,369274,8.902676299432689e-06,1.2942342975813628e-66
+SMAP,SMAP,44,score_x50,test_ground_truth_and_prediction,False positive,3647,1.8463279178607372,0.0398059852445123
+SMAP,SMAP,44,score_x50,test_ground_truth_and_prediction,False negative,54161,9.239613681239967e-06,3.493510640226794e-64
+SMAP,SMAP,44,score_x50,test_ground_truth_and_prediction,True positive,535,15.982197455911626,0.02413721702411788
+SMAP,SMAP,44,score_x150,calibration_prediction,Unflagged,26766,2.253588677830586e-06,6.146684910387984e-192
+SMAP,SMAP,44,score_x150,calibration_prediction,Flagged,271,0.7744270581498107,0.03977666422724326
+SMAP,SMAP,44,score_x150,test_prediction,Unflagged,423389,2.954834835360322e-06,2.4606249149416743e-193
+SMAP,SMAP,44,score_x150,test_prediction,Flagged,4228,3.5612717649993244,0.039560057222839215
+SMAP,SMAP,44,score_x150,test_ground_truth,Normal,372921,0.01788240544292535,1.5702371743536828e-193
+SMAP,SMAP,44,score_x150,test_ground_truth,Anomaly,54696,0.1533856871947142,2.431892159306954e-186
+SMAP,SMAP,44,score_x150,test_ground_truth_and_prediction,True negative,369236,3.0299491599440006e-06,1.2965674635518423e-193
+SMAP,SMAP,44,score_x150,test_ground_truth_and_prediction,False positive,3685,1.8093909779845705,0.03980812802910407
+SMAP,SMAP,44,score_x150,test_ground_truth_and_prediction,False negative,54153,2.4426764553632956e-06,9.218305478159505e-187
+SMAP,SMAP,44,score_x150,test_ground_truth_and_prediction,True positive,543,15.450186498239411,0.02304442785680002
+PSM,PSM,42,plain_mse,calibration_prediction,Unflagged,26232,0.2351503074169159,0.0714368224143982
+PSM,PSM,42,plain_mse,calibration_prediction,Flagged,265,2.831101179122925,2.4973483085632324
+PSM,PSM,42,plain_mse,test_prediction,Unflagged,87541,0.13221298033112028,0.021651434
+PSM,PSM,42,plain_mse,test_prediction,Flagged,300,8.757167071000001,3.03095255
+PSM,PSM,42,plain_mse,test_ground_truth,Normal,63460,0.08089295255556572,0.0185520175
+PSM,PSM,42,plain_mse,test_ground_truth,Anomaly,24381,0.3719182914273574,0.06747389
+PSM,PSM,42,plain_mse,test_ground_truth_and_prediction,True negative,63459,0.08084816161893822,0.018551357
+PSM,PSM,42,plain_mse,test_ground_truth_and_prediction,False positive,1,2.923281,2.923281
+PSM,PSM,42,plain_mse,test_ground_truth_and_prediction,False negative,24082,0.2675655270737647,0.065813145
+PSM,PSM,42,plain_mse,test_ground_truth_and_prediction,True positive,299,8.776678395652176,3.0316577
+PSM,PSM,42,minimax_mse,calibration_prediction,Unflagged,26232,0.29665852097853207,0.09611572325229645
+PSM,PSM,42,minimax_mse,calibration_prediction,Flagged,265,3.4832102145788806,2.8931901454925537
+PSM,PSM,42,minimax_mse,test_prediction,Unflagged,87409,0.16228557156692347,0.06414995342493057
+PSM,PSM,42,minimax_mse,test_prediction,Flagged,432,9.304929274099845,5.212072849273682
+PSM,PSM,42,minimax_mse,test_ground_truth,Normal,63460,0.11170517122537353,0.05516465753316879
+PSM,PSM,42,minimax_mse,test_ground_truth,Anomaly,24381,0.4559344901990132,0.13928374648094177
+PSM,PSM,42,minimax_mse,test_ground_truth_and_prediction,True negative,63450,0.1111767906249685,0.0551603939384222
+PSM,PSM,42,minimax_mse,test_ground_truth_and_prediction,False positive,10,3.4642800807952883,3.249335527420044
+PSM,PSM,42,minimax_mse,test_ground_truth_and_prediction,False negative,23959,0.2976356342058918,0.13556481897830963
+PSM,PSM,42,minimax_mse,test_ground_truth_and_prediction,True positive,422,9.443333283419857,5.23941445350647
+PSM,PSM,42,D,calibration_prediction,Unflagged,26232,15.761473538345518,16.0138578414917
+PSM,PSM,42,D,calibration_prediction,Flagged,265,10.527980208846758,10.728248596191406
+PSM,PSM,42,D,test_prediction,Unflagged,87093,15.759731220399408,15.98177719116211
+PSM,PSM,42,D,test_prediction,Flagged,748,10.685917939731782,11.035357475280762
+PSM,PSM,42,D,test_ground_truth,Normal,63460,15.732919811909408,15.989151000976562
+PSM,PSM,42,D,test_ground_truth,Anomaly,24381,15.673854498724165,15.946571350097656
+PSM,PSM,42,D,test_ground_truth_and_prediction,True negative,62972,15.771393302161956,15.992936611175537
+PSM,PSM,42,D,test_ground_truth_and_prediction,False positive,488,10.768262786943405,11.116772651672363
+PSM,PSM,42,D,test_ground_truth_and_prediction,False negative,24121,15.729285359417224,15.952887535095215
+PSM,PSM,42,D,test_ground_truth_and_prediction,True positive,260,10.531362995734582,10.842887878417969
+PSM,PSM,42,score_x1,calibration_prediction,Unflagged,26232,0.001958764394095896,0.0004773763611635604
+PSM,PSM,42,score_x1,calibration_prediction,Flagged,265,0.1711045888500105,0.07966087304314583
+PSM,PSM,42,score_x1,test_prediction,Unflagged,87423,0.0012128178323021516,0.00035977668299424576
+PSM,PSM,42,score_x1,test_prediction,Flagged,418,0.3157610495145077,0.07868667637478594
+PSM,PSM,42,score_x1,test_ground_truth,Normal,63460,0.0012772306161919482,0.00030791824668599153
+PSM,PSM,42,score_x1,test_ground_truth,Anomaly,24381,0.0064379326995149585,0.000652974981070449
+PSM,PSM,42,score_x1,test_ground_truth_and_prediction,True negative,63280,0.0008874104019409365,0.000306967887872188
+PSM,PSM,42,score_x1,test_ground_truth_and_prediction,False positive,180,0.138320692603992,0.07136434036594685
+PSM,PSM,42,score_x1,test_ground_truth_and_prediction,False negative,24143,0.0020657268408453195,0.0006417789194445746
+PSM,PSM,42,score_x1,test_ground_truth_and_prediction,True positive,238,0.44995963877456147,0.08280247593830245
+PSM,PSM,42,score_x5,calibration_prediction,Unflagged,26232,0.00047820272697284575,1.2938648054079567e-08
+PSM,PSM,42,score_x5,calibration_prediction,Flagged,265,0.3557084846318504,0.1312617177429005
+PSM,PSM,42,score_x5,test_prediction,Unflagged,87301,0.0004505983457395461,1.4883604378059685e-08
+PSM,PSM,42,score_x5,test_prediction,Flagged,540,0.31094053622232304,0.12380149635074647
+PSM,PSM,42,score_x5,test_ground_truth,Normal,63460,0.001397090175453533,1.5218128240998445e-08
+PSM,PSM,42,score_x5,test_ground_truth,Anomaly,24381,0.004863878971624681,1.7240360762946583e-08
+PSM,PSM,42,score_x5,test_ground_truth_and_prediction,True negative,63173,0.0004480547079392435,1.4542398453711942e-08
+PSM,PSM,42,score_x5,test_ground_truth_and_prediction,False positive,287,0.21029401557364238,0.10864578115356384
+PSM,PSM,42,score_x5,test_ground_truth_and_prediction,False negative,24128,0.0004572582110727072,1.5798008312872884e-08
+PSM,PSM,42,score_x5,test_ground_truth_and_prediction,True positive,253,0.4251126762467158,0.14510607073431572
+PSM,PSM,42,score_x10,calibration_prediction,Unflagged,26232,0.00025153483105018747,3.1239056245848544e-15
+PSM,PSM,42,score_x10,calibration_prediction,Flagged,265,0.38680946308912606,0.11427005708195166
+PSM,PSM,42,score_x10,test_prediction,Unflagged,87165,0.00025805310992146354,6.3381196877682515e-15
+PSM,PSM,42,score_x10,test_prediction,Flagged,676,0.2650607668892117,0.09636270365204114
+PSM,PSM,42,score_x10,test_ground_truth,Normal,63460,0.001398404563285006,8.632306270997527e-15
+PSM,PSM,42,score_x10,test_ground_truth,Anomaly,24381,0.004631947998742668,4.139025533961353e-15
+PSM,PSM,42,score_x10,test_ground_truth_and_prediction,True negative,63052,0.00027246472215019076,7.656063791314377e-15
+PSM,PSM,42,score_x10,test_ground_truth_and_prediction,False positive,408,0.17540026452218788,0.07727886276139107
+PSM,PSM,42,score_x10,test_ground_truth_and_prediction,False negative,24113,0.00022036883279934254,3.253222818826673e-15
+PSM,PSM,42,score_x10,test_ground_truth_and_prediction,True positive,268,0.40155884511960616,0.14117113805655732
+PSM,PSM,42,score_x50,calibration_prediction,Unflagged,26232,3.85463537733492e-05,7.627248835271515e-69
+PSM,PSM,42,score_x50,calibration_prediction,Flagged,265,0.40649978637015655,0.09952731287750118
+PSM,PSM,42,score_x50,test_prediction,Unflagged,86963,3.843735867993122e-05,1.9912661301015144e-66
+PSM,PSM,42,score_x50,test_prediction,Flagged,878,0.2217436856749613,0.07151457179455342
+PSM,PSM,42,score_x50,test_ground_truth,Normal,63460,0.0014025355796633803,3.691864142174111e-65
+PSM,PSM,42,score_x50,test_ground_truth,Anomaly,24381,0.004471870561505303,1.1274475215459339e-68
+PSM,PSM,42,score_x50,test_ground_truth_and_prediction,True negative,62854,4.223396179575661e-05,1.5271637153798895e-65
+PSM,PSM,42,score_x50,test_ground_truth_and_prediction,False positive,606,0.142492301073808,0.06020064148901739
+PSM,PSM,42,score_x50,test_ground_truth_and_prediction,False negative,24109,2.853932507247804e-05,3.825246307807237e-69
+PSM,PSM,42,score_x50,test_ground_truth_and_prediction,True positive,272,0.398311108720178,0.13620601334844817
+PSM,PSM,42,score_x150,calibration_prediction,Unflagged,26232,7.387849597183707e-06,1.2301888905041817e-202
+PSM,PSM,42,score_x150,calibration_prediction,Flagged,265,0.4096951139523466,0.10038454085588455
+PSM,PSM,42,score_x150,test_prediction,Unflagged,86951,8.935630545453865e-06,1.2022857265411172e-195
+PSM,PSM,42,score_x150,test_prediction,Flagged,890,0.22165391315988447,0.07219025511918048
+PSM,PSM,42,score_x150,test_ground_truth,Normal,63460,0.001404009608145407,2.1604532712000577e-191
+PSM,PSM,42,score_x150,test_ground_truth,Anomaly,24381,0.004468663918253862,1.1439731634296176e-202
+PSM,PSM,42,score_x150,test_ground_truth_and_prediction,True negative,62830,1.0029402332773519e-05,1.0655595218340298e-192
+PSM,PSM,42,score_x150,test_ground_truth_and_prediction,False positive,630,0.14042587680053867,0.0593923628324792
+PSM,PSM,42,score_x150,test_ground_truth_and_prediction,False negative,24121,6.086591061299243e-06,5.0759933182376724e-204
+PSM,PSM,42,score_x150,test_ground_truth_and_prediction,True positive,260,0.4184756935690686,0.14154192805290222
+PSM,PSM,43,plain_mse,calibration_prediction,Unflagged,26232,0.21873250603675842,0.07833947241306305
+PSM,PSM,43,plain_mse,calibration_prediction,Flagged,265,2.5806045532226562,2.2639846801757812
+PSM,PSM,43,plain_mse,test_prediction,Unflagged,87574,0.1401228987406205,0.023905931999999998
+PSM,PSM,43,plain_mse,test_prediction,Flagged,267,9.154438905617978,2.7496827
+PSM,PSM,43,plain_mse,test_ground_truth,Normal,63460,0.08668988164093917,0.020042953000000002
+PSM,PSM,43,plain_mse,test_ground_truth,Anomaly,24381,0.37791797027099383,0.065626435
+PSM,PSM,43,plain_mse,test_ground_truth_and_prediction,True negative,63458,0.0866191088820007,0.0200419205
+PSM,PSM,43,plain_mse,test_ground_truth_and_prediction,False positive,2,2.33223875,2.33223875
+PSM,PSM,43,plain_mse,test_ground_truth_and_prediction,False negative,24116,0.28091090242482586,0.06388009
+PSM,PSM,43,plain_mse,test_ground_truth_and_prediction,True positive,265,9.205927208679245,2.7567077
+PSM,PSM,43,minimax_mse,calibration_prediction,Unflagged,26232,0.3380898333883466,0.10382094979286194
+PSM,PSM,43,minimax_mse,calibration_prediction,Flagged,265,3.7484109086810418,3.2305095195770264
+PSM,PSM,43,minimax_mse,test_prediction,Unflagged,87440,0.2041645782820012,0.06884699314832687
+PSM,PSM,43,minimax_mse,test_prediction,Flagged,401,9.8078815538687,5.259425163269043
+PSM,PSM,43,minimax_mse,test_ground_truth,Normal,63460,0.14148793353940123,0.05727427825331688
+PSM,PSM,43,minimax_mse,test_ground_truth,Anomaly,24381,0.5252568379340115,0.15812420845031738
+PSM,PSM,43,minimax_mse,test_ground_truth_and_prediction,True negative,63454,0.14117364976727126,0.0572718121111393
+PSM,PSM,43,minimax_mse,test_ground_truth_and_prediction,False positive,6,3.4652483463287354,3.3660870790481567
+PSM,PSM,43,minimax_mse,test_ground_truth_and_prediction,False negative,23986,0.3708045506814707,0.15300880372524261
+PSM,PSM,43,minimax_mse,test_ground_truth_and_prediction,True positive,395,9.90422534942627,5.28278923034668
+PSM,PSM,43,D,calibration_prediction,Unflagged,26232,15.725228472394383,16.033323287963867
+PSM,PSM,43,D,calibration_prediction,Flagged,265,9.232776231585808,9.617575645446777
+PSM,PSM,43,D,test_prediction,Unflagged,87345,15.645372456192417,15.927791595458984
+PSM,PSM,43,D,test_prediction,Flagged,496,9.83257982327092,10.271581172943115
+PSM,PSM,43,D,test_ground_truth,Normal,63460,15.633156161386434,15.937610626220703
+PSM,PSM,43,D,test_ground_truth,Anomaly,24381,15.55891582695074,15.884784698486328
+PSM,PSM,43,D,test_ground_truth_and_prediction,True negative,63159,15.660183908654018,15.940485954284668
+PSM,PSM,43,D,test_ground_truth_and_prediction,False positive,301,9.961908687388778,10.358421325683594
+PSM,PSM,43,D,test_ground_truth_and_prediction,False negative,24186,15.60669402544644,15.891053199768066
+PSM,PSM,43,D,test_ground_truth_and_prediction,True positive,195,9.632949115068485,10.031031608581543
+PSM,PSM,43,score_x1,calibration_prediction,Unflagged,26232,0.001888935175457146,0.00037729552661205565
+PSM,PSM,43,score_x1,calibration_prediction,Flagged,265,0.22001493064243838,0.10060682859084617
+PSM,PSM,43,score_x1,test_prediction,Unflagged,87408,0.0014990610505276087,0.0003445203520004514
+PSM,PSM,43,score_x1,test_prediction,Flagged,433,0.4222241350182076,0.10165715156526296
+PSM,PSM,43,score_x1,test_ground_truth,Normal,63460,0.0015867631796033365,0.00029066091611174564
+PSM,PSM,43,score_x1,test_ground_truth,Anomaly,24381,0.00874274998522511,0.0006476328707662243
+PSM,PSM,43,score_x1,test_ground_truth_and_prediction,True negative,63278,0.001138312884668348,0.0002893915089650378
+PSM,PSM,43,score_x1,test_ground_truth_and_prediction,False positive,182,0.15750455308562647,0.09243190703090708
+PSM,PSM,43,score_x1,test_ground_truth_and_prediction,False negative,24130,0.002445079386177932,0.0006318065223796336
+PSM,PSM,43,score_x1,test_ground_truth_and_prediction,True positive,251,0.6141721984115533,0.10656025262795957
+PSM,PSM,43,score_x5,calibration_prediction,Unflagged,26232,0.0004458008033399352,2.2671379293453273e-09
+PSM,PSM,43,score_x5,calibration_prediction,Flagged,265,0.3756429855293205,0.14469653494527743
+PSM,PSM,43,score_x5,test_prediction,Unflagged,87192,0.0004910672051973166,4.349941640849369e-09
+PSM,PSM,43,score_x5,test_prediction,Flagged,649,0.4585124086726152,0.13989033258349698
+PSM,PSM,43,score_x5,test_ground_truth,Normal,63460,0.001696992155232755,4.9271746540115665e-09
+PSM,PSM,43,score_x5,test_ground_truth,Anomaly,24381,0.009544340380338011,3.58229757954038e-09
+PSM,PSM,43,score_x5,test_ground_truth_and_prediction,True negative,63108,0.0004800783387646456,4.70899888778957e-09
+PSM,PSM,43,score_x5,test_ground_truth_and_prediction,False positive,352,0.21987027945543003,0.12958687083735365
+PSM,PSM,43,score_x5,test_ground_truth_and_prediction,False negative,24084,0.0005198616489289643,3.221446729754175e-09
+PSM,PSM,43,score_x5,test_ground_truth_and_prediction,True positive,297,0.7413475247818717,0.1505516793480375
+PSM,PSM,43,score_x10,calibration_prediction,Unflagged,26232,0.00022259186400787825,1.2797502795325563e-16
+PSM,PSM,43,score_x10,calibration_prediction,Flagged,265,0.40043636647138503,0.1283301559562813
+PSM,PSM,43,score_x10,test_prediction,Unflagged,87105,0.00027820283188007857,4.1585847419803537e-16
+PSM,PSM,43,score_x10,test_prediction,Flagged,736,0.3731455291192843,0.11306434035834957
+PSM,PSM,43,score_x10,test_ground_truth,Normal,63460,0.00170142491496024,6.870440370479289e-16
+PSM,PSM,43,score_x10,test_ground_truth,Anomaly,24381,0.007829684672463422,1.5069246036398305e-16
+PSM,PSM,43,score_x10,test_ground_truth_and_prediction,True negative,63015,0.0002836438509482143,6.172789120524807e-16
+PSM,PSM,43,score_x10,test_ground_truth_and_prediction,False positive,445,0.20246878165365187,0.1003622230124827
+PSM,PSM,43,score_x10,test_ground_truth_and_prediction,False negative,24090,0.00026397012882575836,1.1604084295548075e-16
+PSM,PSM,43,score_x10,test_ground_truth_and_prediction,True positive,291,0.6341460535942206,0.15286700699343525
+PSM,PSM,43,score_x50,calibration_prediction,Unflagged,26232,4.5752879811505115e-05,1.616451760265973e-75
+PSM,PSM,43,score_x50,calibration_prediction,Flagged,265,0.42190305287291713,0.1161770150065422
+PSM,PSM,43,score_x50,test_prediction,Unflagged,87008,5.7815155741963645e-05,1.4202662277034968e-72
+PSM,PSM,43,score_x50,test_prediction,Flagged,833,0.30663161837604763,0.08222478628158568
+PSM,PSM,43,score_x50,test_ground_truth,Normal,63460,0.0017022313708776242,3.205650764658121e-71
+PSM,PSM,43,score_x50,test_ground_truth,Anomaly,24381,0.00625203709372669,1.0103748861554268e-76
+PSM,PSM,43,score_x50,test_ground_truth_and_prediction,True negative,62886,5.933843271866175e-05,1.8049499060334753e-71
+PSM,PSM,43,score_x50,test_ground_truth_and_prediction,False positive,574,0.18169346013231405,0.06755254501548832
+PSM,PSM,43,score_x50,test_ground_truth_and_prediction,False negative,24122,5.384397607375059e-05,5.301645306244518e-77
+PSM,PSM,43,score_x50,test_ground_truth_and_prediction,True positive,259,0.5835215906999978,0.15976510941847183
+PSM,PSM,43,score_x150,calibration_prediction,Unflagged,26232,1.4782399315872941e-05,2.5434114435490392e-223
+PSM,PSM,43,score_x150,calibration_prediction,Flagged,265,0.4246239304941873,0.10991199314592982
+PSM,PSM,43,score_x150,test_prediction,Unflagged,86960,1.391074486236144e-05,4.375669935952578e-214
+PSM,PSM,43,score_x150,test_prediction,Flagged,881,0.29420719185477484,0.07703092694282532
+PSM,PSM,43,score_x150,test_ground_truth,Normal,63460,0.0017016579140061846,8.104350344540282e-210
+PSM,PSM,43,score_x150,test_ground_truth,Anomaly,24381,0.00625154846702166,1.8336158023177494e-227
+PSM,PSM,43,score_x150,test_ground_truth_and_prediction,True negative,62836,1.4402937299578169e-05,1.2992409755737658e-210
+PSM,PSM,43,score_x150,test_ground_truth_and_prediction,False positive,624,0.17160607092095542,0.06221385154664666
+PSM,PSM,43,score_x150,test_ground_truth_and_prediction,False negative,24124,1.2628726789697275e-05,3.786344797451501e-228
+PSM,PSM,43,score_x150,test_ground_truth_and_prediction,True positive,257,0.5918846216707411,0.15325281023979187
+PSM,PSM,44,plain_mse,calibration_prediction,Unflagged,26232,0.2632561922073364,0.11096792668104172
+PSM,PSM,44,plain_mse,calibration_prediction,Flagged,265,2.834364414215088,2.5010621547698975
+PSM,PSM,44,plain_mse,test_prediction,Unflagged,87568,0.14657097780425615,0.023417792
+PSM,PSM,44,plain_mse,test_prediction,Flagged,273,9.297138756410257,3.110404
+PSM,PSM,44,plain_mse,test_ground_truth,Normal,63460,0.08973552068427672,0.019010092
+PSM,PSM,44,plain_mse,test_ground_truth,Anomaly,24381,0.3969660851580698,0.07357567
+PSM,PSM,44,plain_mse,test_ground_truth_and_prediction,True negative,63459,0.08969156640703763,0.019009778
+PSM,PSM,44,plain_mse,test_ground_truth_and_prediction,False positive,1,2.87903,2.87903
+PSM,PSM,44,plain_mse,test_ground_truth_and_prediction,False negative,24109,0.2962872898809117,0.07202283
+PSM,PSM,44,plain_mse,test_ground_truth_and_prediction,True positive,272,9.320734744485295,3.11385645
+PSM,PSM,44,minimax_mse,calibration_prediction,Unflagged,26232,0.31353600072543375,0.10971321538090706
+PSM,PSM,44,minimax_mse,calibration_prediction,Flagged,265,3.4838173533385657,2.917283773422241
+PSM,PSM,44,minimax_mse,test_prediction,Unflagged,87454,0.20059922955779483,0.06734488159418106
+PSM,PSM,44,minimax_mse,test_prediction,Flagged,387,10.937733548556187,6.843056678771973
+PSM,PSM,44,minimax_mse,test_ground_truth,Normal,63460,0.13590963494663386,0.054866988211870193
+PSM,PSM,44,minimax_mse,test_ground_truth,Anomaly,24381,0.5394070165836203,0.13662640750408173
+PSM,PSM,44,minimax_mse,test_ground_truth_and_prediction,True negative,63453,0.1355520923984087,0.05486034229397774
+PSM,PSM,44,minimax_mse,test_ground_truth_and_prediction,False positive,7,3.3769306795937672,3.1527116298675537
+PSM,PSM,44,minimax_mse,test_ground_truth_and_prediction,False negative,24001,0.37256856392613474,0.13380883634090424
+PSM,PSM,44,minimax_mse,test_ground_truth_and_prediction,True positive,380,11.077011496142337,6.87181282043457
+PSM,PSM,44,D,calibration_prediction,Unflagged,26232,15.752502700729172,16.058786392211914
+PSM,PSM,44,D,calibration_prediction,Flagged,265,8.85748452600443,9.309002876281738
+PSM,PSM,44,D,test_prediction,Unflagged,87269,15.718131188614466,15.990869522094727
+PSM,PSM,44,D,test_prediction,Flagged,572,9.093178271413683,9.517927646636963
+PSM,PSM,44,D,test_ground_truth,Normal,63460,15.69469535898193,15.997829914093018
+PSM,PSM,44,D,test_ground_truth,Anomaly,24381,15.623703752489693,15.95754623413086
+PSM,PSM,44,D,test_ground_truth_and_prediction,True negative,63144,15.726713161557312,16.00055980682373
+PSM,PSM,44,D,test_ground_truth_and_prediction,False positive,316,9.296808884868138,9.616400241851807
+PSM,PSM,44,D,test_ground_truth_and_prediction,False negative,24125,15.695669008324183,15.964422225952148
+PSM,PSM,44,D,test_ground_truth_and_prediction,True positive,256,8.841821732930839,9.386492252349854
+PSM,PSM,44,score_x1,calibration_prediction,Unflagged,26232,0.001597555361916488,0.00031556923636104307
+PSM,PSM,44,score_x1,calibration_prediction,Flagged,265,0.20986221460559484,0.07402749122614255
+PSM,PSM,44,score_x1,test_prediction,Unflagged,87174,0.001129141570245848,0.00028486823600195384
+PSM,PSM,44,score_x1,test_prediction,Flagged,667,0.41228273778687574,0.07650026646050205
+PSM,PSM,44,score_x1,test_ground_truth,Normal,63460,0.0014609960929548608,0.00024117285432328817
+PSM,PSM,44,score_x1,test_ground_truth,Anomaly,24381,0.011513455612548388,0.0004752695518444071
+PSM,PSM,44,score_x1,test_ground_truth_and_prediction,True negative,63157,0.0009178382863555884,0.00023942931432123447
+PSM,PSM,44,score_x1,test_ground_truth_and_prediction,False positive,303,0.11467623566850021,0.06623034659436228
+PSM,PSM,44,score_x1,test_ground_truth_and_prediction,False negative,24017,0.0016848013737457486,0.000463122003218379
+PSM,PSM,44,score_x1,test_ground_truth_and_prediction,True positive,364,0.660015622792007,0.08992699279298619
+PSM,PSM,44,score_x5,calibration_prediction,Unflagged,26232,0.00036306932833430494,1.2619015210910795e-09
+PSM,PSM,44,score_x5,calibration_prediction,Flagged,265,0.33593322041135537,0.10662701279347377
+PSM,PSM,44,score_x5,test_prediction,Unflagged,87177,0.0003679094831894031,1.910197078227239e-09
+PSM,PSM,44,score_x5,test_prediction,Flagged,664,0.8782110065354697,0.1281218641129437
+PSM,PSM,44,score_x5,test_ground_truth,Normal,63460,0.0015260746253220226,2.102601969683801e-09
+PSM,PSM,44,score_x5,test_ground_truth,Anomaly,24381,0.021260844823125354,1.8965101986297503e-09
+PSM,PSM,44,score_x5,test_ground_truth_and_prediction,True negative,63079,0.00035625626625522457,1.997824522056469e-09
+PSM,PSM,44,score_x5,test_ground_truth_and_prediction,False positive,381,0.1952031672016332,0.11033954415460183
+PSM,PSM,44,score_x5,test_ground_truth_and_prediction,False negative,24098,0.00039841298020123193,1.6597022570152673e-09
+PSM,PSM,44,score_x5,test_ground_truth_and_prediction,True positive,283,1.7977374616103523,0.16015581835678933
+PSM,PSM,44,score_x10,calibration_prediction,Unflagged,26232,0.00019797867049600924,4.528252819421213e-17
+PSM,PSM,44,score_x10,calibration_prediction,Flagged,265,0.34234822340260723,0.10709090825212647
+PSM,PSM,44,score_x10,test_prediction,Unflagged,87131,0.00021939917472496066,1.0275983101929607e-16
+PSM,PSM,44,score_x10,test_prediction,Flagged,710,0.8763108380410072,0.113390623795952
+PSM,PSM,44,score_x10,test_ground_truth,Normal,63460,0.001540390031147893,1.6434310584886044e-16
+PSM,PSM,44,score_x10,test_ground_truth,Anomaly,24381,0.022293753870859696,5.806022840491535e-17
+PSM,PSM,44,score_x10,test_ground_truth_and_prediction,True negative,63028,0.00022543607220364337,1.4030747442208431e-16
+PSM,PSM,44,score_x10,test_ground_truth_and_prediction,False positive,432,0.19338973754119002,0.10078805824478004
+PSM,PSM,44,score_x10,test_ground_truth_and_prediction,False negative,24103,0.00020361302469025917,4.327643014135651e-17
+PSM,PSM,44,score_x10,test_ground_truth_and_prediction,True positive,278,1.9375407496090686,0.1454225320036653
+PSM,PSM,44,score_x50,calibration_prediction,Unflagged,26232,3.1271757710006425e-05,1.1318705298854328e-77
+PSM,PSM,44,score_x50,calibration_prediction,Flagged,265,0.3470895564921362,0.10471370813220829
+PSM,PSM,44,score_x50,test_prediction,Unflagged,87028,4.8962613424342514e-05,5.828322160061947e-76
+PSM,PSM,44,score_x50,test_prediction,Flagged,813,0.8144903069442969,0.08991905301809311
+PSM,PSM,44,score_x50,test_ground_truth,Normal,63460,0.0015484732014226826,1.126857439798108e-74
+PSM,PSM,44,score_x50,test_ground_truth,Anomaly,24381,0.023304032997191408,1.7027857028201368e-77
+PSM,PSM,44,score_x50,test_ground_truth_and_prediction,True negative,62906,5.5940816244164615e-05,4.495954777363842e-75
+PSM,PSM,44,score_x50,test_ground_truth_and_prediction,False positive,554,0.17102363966719858,0.07549105598230335
+PSM,PSM,44,score_x50,test_ground_truth_and_prediction,False negative,24122,3.0764668536533504e-05,5.524185623391452e-78
+PSM,PSM,44,score_x50,test_ground_truth_and_prediction,True positive,259,2.1908630238227236,0.13686759492696138
+PSM,PSM,44,score_x150,calibration_prediction,Unflagged,26232,1.1256096668501078e-05,1.8008234603855774e-229
+PSM,PSM,44,score_x150,calibration_prediction,Flagged,265,0.34909083197313345,0.10391576588153839
+PSM,PSM,44,score_x150,test_prediction,Unflagged,87003,1.7502738017698254e-05,1.449812920055329e-224
+PSM,PSM,44,score_x150,test_prediction,Flagged,838,0.7936760195817864,0.0876162681005575
+PSM,PSM,44,score_x150,test_ground_truth,Normal,63460,0.0015477674806241215,2.143613421633024e-220
+PSM,PSM,44,score_x150,test_ground_truth,Anomaly,24381,0.023313316549972683,1.440056846022187e-229
+PSM,PSM,44,score_x150,test_ground_truth_and_prediction,True negative,62871,2.0937670060375152e-05,1.334853349099845e-221
+PSM,PSM,44,score_x150,test_ground_truth_and_prediction,False positive,589,0.16452453661467045,0.0709402859210968
+PSM,PSM,44,score_x150,test_ground_truth_and_prediction,False negative,24132,8.553723743906635e-06,7.729823520714698e-231
+PSM,PSM,44,score_x150,test_ground_truth_and_prediction,True positive,249,2.2819098487690606,0.14325867720981542
+SWaT,SWaT,42,plain_mse,calibration_prediction,Unflagged,98901,0.0034851720556616783,0.0026898267678916454
+SWaT,SWaT,42,plain_mse,calibration_prediction,Flagged,99,0.14820432662963867,0.12367550283670425
+SWaT,SWaT,42,plain_mse,test_prediction,Unflagged,145353,0.012558953939858829,0.006061574
+SWaT,SWaT,42,plain_mse,test_prediction,Flagged,304566,2.68063067869622,1.7888429000000001
+SWaT,SWaT,42,plain_mse,test_ground_truth,Normal,395298,0.9551489679127372,0.67452415
+SWaT,SWaT,42,plain_mse,test_ground_truth,Anomaly,54621,8.068068475528536,11.490904
+SWaT,SWaT,42,plain_mse,test_ground_truth_and_prediction,True negative,139865,0.01269523204083366,0.0060939942
+SWaT,SWaT,42,plain_mse,test_ground_truth_and_prediction,False positive,255433,1.4711993285463427,1.7540685
+SWaT,SWaT,42,plain_mse,test_ground_truth_and_prediction,False negative,5488,0.00908582409422376,0.00542202635
+SWaT,SWaT,42,plain_mse,test_ground_truth_and_prediction,True positive,49133,8.968231233574482,11.700771
+SWaT,SWaT,42,minimax_mse,calibration_prediction,Unflagged,98901,0.006331781891463948,0.0030473500955849886
+SWaT,SWaT,42,minimax_mse,calibration_prediction,Flagged,99,0.4560520847638448,0.43222448229789734
+SWaT,SWaT,42,minimax_mse,test_prediction,Unflagged,194451,0.051236561828500275,0.00804094411432743
+SWaT,SWaT,42,minimax_mse,test_prediction,Flagged,255468,2.851784064800701,1.7242236137390137
+SWaT,SWaT,42,minimax_mse,test_ground_truth,Normal,395298,0.882535065781133,0.5802025496959686
+SWaT,SWaT,42,minimax_mse,test_ground_truth,Anomaly,54621,7.133487591173155,10.512107849121094
+SWaT,SWaT,42,minimax_mse,test_ground_truth_and_prediction,True negative,186248,0.04967497312984241,0.008020575158298016
+SWaT,SWaT,42,minimax_mse,test_ground_truth_and_prediction,False positive,209050,1.6245514567694976,1.680177390575409
+SWaT,SWaT,42,minimax_mse,test_ground_truth_and_prediction,False negative,8203,0.08669222097120785,0.008578884415328503
+SWaT,SWaT,42,minimax_mse,test_ground_truth_and_prediction,True positive,46418,8.378798944996381,10.78066635131836
+SWaT,SWaT,42,D,calibration_prediction,Unflagged,98901,16.128377356742195,16.309478759765625
+SWaT,SWaT,42,D,calibration_prediction,Flagged,99,14.534638982830625,14.597583770751953
+SWaT,SWaT,42,D,test_prediction,Unflagged,440675,16.137648664565273,16.280080795288086
+SWaT,SWaT,42,D,test_prediction,Flagged,9244,12.695017347238839,14.088568687438965
+SWaT,SWaT,42,D,test_ground_truth,Normal,395298,16.10586136663862,16.275814056396484
+SWaT,SWaT,42,D,test_ground_truth,Anomaly,54621,15.785069462398406,16.303791046142578
+SWaT,SWaT,42,D,test_ground_truth_and_prediction,True negative,390434,16.128478594262592,16.277408599853516
+SWaT,SWaT,42,D,test_ground_truth_and_prediction,False positive,4864,14.2903731573177,14.410877704620361
+SWaT,SWaT,42,D,test_ground_truth_and_prediction,False negative,50241,16.208911323122166,16.31000518798828
+SWaT,SWaT,42,D,test_ground_truth_and_prediction,True positive,4380,10.923371077781399,10.479803562164307
+SWaT,SWaT,42,score_x1,calibration_prediction,Unflagged,98901,6.249884532366114e-05,2.6190882480074494e-05
+SWaT,SWaT,42,score_x1,calibration_prediction,Flagged,99,0.006425479961625518,0.0043550564190415276
+SWaT,SWaT,42,score_x1,test_prediction,Unflagged,224738,0.0005489303088883415,0.00013381514334392285
+SWaT,SWaT,42,score_x1,test_prediction,Flagged,225181,0.03282739348748253,0.01250811025228148
+SWaT,SWaT,42,score_x1,test_ground_truth,Normal,395298,0.008971981266071894,0.005137378758635745
+SWaT,SWaT,42,score_x1,test_ground_truth,Anomaly,54621,0.07266187990238303,0.001136513560614605
+SWaT,SWaT,42,score_x1,test_ground_truth_and_prediction,True negative,186857,0.00045923577544191435,9.049894090169166e-05
+SWaT,SWaT,42,score_x1,test_ground_truth_and_prediction,False positive,208441,0.016603234638213872,0.012444248237481848
+SWaT,SWaT,42,score_x1,test_ground_truth_and_prediction,False negative,37881,0.0009913698283360612,0.0009247961806496888
+SWaT,SWaT,42,score_x1,test_ground_truth_and_prediction,True positive,16740,0.2348453083441377,0.013863345579354421
+SWaT,SWaT,42,score_x5,calibration_prediction,Unflagged,98901,5.172532718668709e-05,3.1119062807531994e-07
+SWaT,SWaT,42,score_x5,calibration_prediction,Flagged,99,0.029718669733224297,0.01295449437655607
+SWaT,SWaT,42,score_x5,test_prediction,Unflagged,420924,0.00033785453399777423,1.817423714831103e-05
+SWaT,SWaT,42,score_x5,test_prediction,Flagged,28995,0.25907777396738396,0.03488879553517486
+SWaT,SWaT,42,score_x5,test_ground_truth,Normal,395298,0.009281477793005056,2.2054623951360268e-05
+SWaT,SWaT,42,score_x5,test_ground_truth,Anomaly,54621,0.07296134324588463,4.130191098249941e-16
+SWaT,SWaT,42,score_x5,test_ground_truth_and_prediction,True negative,369435,0.0003600255427883343,2.0143380024687463e-05
+SWaT,SWaT,42,score_x5,test_ground_truth_and_prediction,False positive,25863,0.13671822960288071,0.03256686461844316
+SWaT,SWaT,42,score_x5,test_ground_truth_and_prediction,False negative,51489,0.00017877693232478474,2.1491832687876176e-16
+SWaT,SWaT,42,score_x5,test_ground_truth_and_prediction,True positive,3132,1.2694816360041488,0.07420897226825332
+SWaT,SWaT,42,score_x10,calibration_prediction,Unflagged,98901,4.50468528243338e-05,1.5637365936625846e-10
+SWaT,SWaT,42,score_x10,calibration_prediction,Flagged,99,0.04081944446648294,0.017312245788856182
+SWaT,SWaT,42,score_x10,test_prediction,Unflagged,440532,0.00013795016367939354,1.1769247638953848e-09
+SWaT,SWaT,42,score_x10,test_prediction,Flagged,9387,0.8095829510384135,0.07229922690855363
+SWaT,SWaT,42,score_x10,test_ground_truth,Normal,395298,0.009294868217203123,2.446554201325031e-09
+SWaT,SWaT,42,score_x10,test_ground_truth,Anomaly,54621,0.07297712979219785,4.556167612808242e-32
+SWaT,SWaT,42,score_x10,test_ground_truth_and_prediction,True negative,387368,0.00014747218316313592,2.0355402082669653e-09
+SWaT,SWaT,42,score_x10,test_ground_truth_and_prediction,False positive,7930,0.45613074550774546,0.05341669918798099
+SWaT,SWaT,42,score_x10,test_ground_truth_and_prediction,False negative,53164,6.857002592869107e-05,2.4556967863555078e-32
+SWaT,SWaT,42,score_x10,test_ground_truth_and_prediction,True positive,1457,2.7333138980927703,2.8896771514062696
+SWaT,SWaT,42,score_x50,calibration_prediction,Unflagged,98901,3.184209350013327e-05,1.1096841961199034e-37
+SWaT,SWaT,42,score_x50,calibration_prediction,Flagged,99,0.060220323652209355,0.0318346476843492
+SWaT,SWaT,42,score_x50,test_prediction,Unflagged,445080,2.3888203734646326e-05,1.1466316750453984e-39
+SWaT,SWaT,42,score_x50,test_prediction,Flagged,4839,1.5814457847765055,1.0505470037458944
+SWaT,SWaT,42,score_x50,test_ground_truth,Normal,395298,0.009301197294463479,3.045510697170311e-39
+SWaT,SWaT,42,score_x50,test_ground_truth,Anomaly,54621,0.07298481584271439,3.992309927612625e-160
+SWaT,SWaT,42,score_x50,test_ground_truth_and_prediction,True negative,391581,2.5161610500565877e-05,2.7174871317222565e-39
+SWaT,SWaT,42,score_x50,test_ground_truth_and_prediction,False positive,3717,0.986519203525801,0.9178457856170392
+SWaT,SWaT,42,score_x50,test_ground_truth_and_prediction,False negative,53499,1.4567620269431237e-05,3.635837423958563e-161
+SWaT,SWaT,42,score_x50,test_ground_truth_and_prediction,True positive,1122,3.552338924267476,1.2638412094960758
+SWaT,SWaT,42,score_x150,calibration_prediction,Unflagged,98901,2.708732880804978e-05,7.659140438249525e-106
+SWaT,SWaT,42,score_x150,calibration_prediction,Flagged,99,0.0654937551451903,0.03652047114104741
+SWaT,SWaT,42,score_x150,test_prediction,Unflagged,446009,1.7310599740273766e-05,1.087976697092678e-113
+SWaT,SWaT,42,score_x150,test_prediction,Flagged,3910,1.958022439419312,1.5297817587852478
+SWaT,SWaT,42,score_x150,test_ground_truth,Normal,395298,0.009301613731980993,2.9832699630667565e-113
+SWaT,SWaT,42,score_x150,test_ground_truth,Anomaly,54621,0.07298802871394604,0.0
+SWaT,SWaT,42,score_x150,test_ground_truth_and_prediction,True negative,392151,1.76048713590316e-05,2.664233444580698e-113
+SWaT,SWaT,42,score_x150,test_ground_truth_and_prediction,False positive,3147,1.1661917817338123,1.4815939664840698
+SWaT,SWaT,42,score_x150,test_ground_truth_and_prediction,False negative,53858,1.5167948517289137e-05,0.0
+SWaT,SWaT,42,score_x150,test_ground_truth_and_prediction,True positive,763,5.223934732651642,2.3423285484313414
+SWaT,SWaT,43,plain_mse,calibration_prediction,Unflagged,98901,0.0018008294282481074,0.0009587021777406335
+SWaT,SWaT,43,plain_mse,calibration_prediction,Flagged,99,0.13843297958374023,0.10448592901229858
+SWaT,SWaT,43,plain_mse,test_prediction,Unflagged,144928,0.010090363313177302,0.0033671392499999998
+SWaT,SWaT,43,plain_mse,test_prediction,Flagged,304991,2.520939331517415,1.8361781
+SWaT,SWaT,43,plain_mse,test_ground_truth,Normal,395298,0.9758978265718777,0.700621825
+SWaT,SWaT,43,plain_mse,test_ground_truth,Anomaly,54621,7.040437282086924,10.151586
+SWaT,SWaT,43,plain_mse,test_ground_truth_and_prediction,True negative,139457,0.010196118798570238,0.0033721128
+SWaT,SWaT,43,plain_mse,test_ground_truth_and_prediction,False positive,255841,1.5022945458660573,1.8022901
+SWaT,SWaT,43,plain_mse,test_ground_truth_and_prediction,False negative,5471,0.007394632600977884,0.0032091255
+SWaT,SWaT,43,plain_mse,test_ground_truth_and_prediction,True positive,49150,7.8233015005068145,10.331411
+SWaT,SWaT,43,minimax_mse,calibration_prediction,Unflagged,98901,0.005115676987537243,0.0021011661738157272
+SWaT,SWaT,43,minimax_mse,calibration_prediction,Flagged,99,0.4126161348940146,0.3964420258998871
+SWaT,SWaT,43,minimax_mse,test_prediction,Unflagged,184672,0.04174966350418501,0.006306440103799105
+SWaT,SWaT,43,minimax_mse,test_prediction,Flagged,265247,2.7978778885794036,1.8104215860366821
+SWaT,SWaT,43,minimax_mse,test_ground_truth,Normal,395298,0.9325047471701051,0.6298647522926331
+SWaT,SWaT,43,minimax_mse,test_ground_truth,Anomaly,54621,6.979393431533983,10.179238319396973
+SWaT,SWaT,43,minimax_mse,test_ground_truth_and_prediction,True negative,177728,0.04134383982181815,0.006361712701618671
+SWaT,SWaT,43,minimax_mse,test_ground_truth_and_prediction,False positive,217570,1.660473886946712,1.763830840587616
+SWaT,SWaT,43,minimax_mse,test_ground_truth_and_prediction,False negative,6944,0.05213650558651495,0.005483220098540187
+SWaT,SWaT,43,minimax_mse,test_ground_truth_and_prediction,True positive,47677,7.988325874719989,10.404804229736328
+SWaT,SWaT,43,D,calibration_prediction,Unflagged,98901,16.146143255770767,16.28820037841797
+SWaT,SWaT,43,D,calibration_prediction,Flagged,99,15.415264476429332,15.494436264038086
+SWaT,SWaT,43,D,test_prediction,Unflagged,421585,16.121464110056998,16.20074462890625
+SWaT,SWaT,43,D,test_prediction,Flagged,28334,14.612140923067416,15.262721061706543
+SWaT,SWaT,43,D,test_ground_truth,Normal,395298,16.055919678955036,16.17354393005371
+SWaT,SWaT,43,D,test_ground_truth,Anomaly,54621,15.812872530729999,16.259552001953125
+SWaT,SWaT,43,D,test_ground_truth_and_prediction,True negative,373866,16.10098775926541,16.1878719329834
+SWaT,SWaT,43,D,test_ground_truth_and_prediction,False positive,21432,15.269739065231695,15.299108982086182
+SWaT,SWaT,43,D,test_ground_truth_and_prediction,False negative,47719,16.28189101265443,16.30805015563965
+SWaT,SWaT,43,D,test_ground_truth_and_prediction,True positive,6902,12.570175785011086,13.304186344146729
+SWaT,SWaT,43,score_x1,calibration_prediction,Unflagged,98901,5.098962795359179e-05,2.029396264253354e-05
+SWaT,SWaT,43,score_x1,calibration_prediction,Flagged,99,0.007420691757145616,0.004121093597726688
+SWaT,SWaT,43,score_x1,test_prediction,Unflagged,216287,0.0004643748638325714,0.00011414857306453345
+SWaT,SWaT,43,score_x1,test_prediction,Flagged,233632,0.03216840755170001,0.01476951756374123
+SWaT,SWaT,43,score_x1,test_ground_truth,Normal,395298,0.009431979686139937,0.0059797449222733935
+SWaT,SWaT,43,score_x1,test_ground_truth,Anomaly,54621,0.07117344855130418,0.0007817022059776619
+SWaT,SWaT,43,score_x1,test_ground_truth_and_prediction,True negative,179705,0.00041851902280026337,7.236843575545308e-05
+SWaT,SWaT,43,score_x1,test_ground_truth_and_prediction,False positive,215593,0.016945043415043264,0.014753420110774438
+SWaT,SWaT,43,score_x1,test_ground_truth_and_prediction,False negative,36582,0.0006896365748574176,0.0005826987152670678
+SWaT,SWaT,43,score_x1,test_ground_truth_and_prediction,True positive,18039,0.21411035246628704,0.015217052220688395
+SWaT,SWaT,43,score_x5,calibration_prediction,Unflagged,98901,4.945625231248674e-05,8.010500452370946e-06
+SWaT,SWaT,43,score_x5,calibration_prediction,Flagged,99,0.019812420453878717,0.007780595443413407
+SWaT,SWaT,43,score_x5,test_prediction,Unflagged,357624,0.0006671559298248684,0.00023570944457045826
+SWaT,SWaT,43,score_x5,test_prediction,Flagged,92295,0.08162761890506945,0.013751575308172972
+SWaT,SWaT,43,score_x5,test_ground_truth,Normal,395298,0.00976588608981736,0.0007706057439848382
+SWaT,SWaT,43,score_x5,test_ground_truth,Anomaly,54621,0.07162038079783324,2.3279858377510598e-17
+SWaT,SWaT,43,score_x5,test_ground_truth_and_prediction,True negative,308979,0.0007296245681571185,0.0003684461653395125
+SWaT,SWaT,43,score_x5,test_ground_truth_and_prediction,False positive,86319,0.04211119881008821,0.013540627322082542
+SWaT,SWaT,43,score_x5,test_ground_truth_and_prediction,False negative,48645,0.00027037316893967363,3.702029834951955e-18
+SWaT,SWaT,43,score_x5,test_ground_truth_and_prediction,True positive,5976,0.6524137410902576,0.019918769726032834
+SWaT,SWaT,43,score_x10,calibration_prediction,Unflagged,98901,4.3771345700524845e-05,8.469656592763082e-07
+SWaT,SWaT,43,score_x10,calibration_prediction,Flagged,99,0.03674115577955493,0.01595130223865651
+SWaT,SWaT,43,score_x10,test_prediction,Unflagged,413422,0.0002555183219520604,9.794397050478704e-06
+SWaT,SWaT,43,score_x10,test_prediction,Flagged,36497,0.21178456116896402,0.03993129084699498
+SWaT,SWaT,43,score_x10,test_ground_truth,Normal,395298,0.009902820455993003,1.6763703046739934e-05
+SWaT,SWaT,43,score_x10,test_ground_truth,Anomaly,54621,0.07177775771349158,6.379716494775525e-35
+SWaT,SWaT,43,score_x10,test_ground_truth_and_prediction,True negative,361901,0.0002767393842691037,1.1971287199989684e-05
+SWaT,SWaT,43,score_x10,test_ground_truth_and_prediction,False positive,33397,0.11421423662924063,0.0394126869054619
+SWaT,SWaT,43,score_x10,test_ground_truth_and_prediction,False negative,51521,0.00010645437378334682,3.1649549330552864e-36
+SWaT,SWaT,43,score_x10,test_ground_truth_and_prediction,True positive,3100,1.2629316994441715,0.04715010618650846
+SWaT,SWaT,43,score_x50,calibration_prediction,Unflagged,98901,2.891391420279527e-05,8.465649102882705e-17
+SWaT,SWaT,43,score_x50,calibration_prediction,Flagged,99,0.07242223778068932,0.02599778830278829
+SWaT,SWaT,43,score_x50,test_prediction,Unflagged,439231,4.063010248141243e-05,6.106095427760321e-19
+SWaT,SWaT,43,score_x50,test_prediction,Flagged,10688,0.7368370893334841,0.07531354878731633
+SWaT,SWaT,43,score_x50,test_ground_truth,Normal,395298,0.010024960586385691,2.5600419659881263e-18
+SWaT,SWaT,43,score_x50,test_ground_truth,Anomaly,54621,0.07195609639995973,8.257572322274335e-176
+SWaT,SWaT,43,score_x50,test_ground_truth_and_prediction,True negative,385533,4.363962990121955e-05,1.946909407972477e-18
+SWaT,SWaT,43,score_x50,test_ground_truth_and_prediction,False positive,9765,0.4040985511973768,0.06492131333813482
+SWaT,SWaT,43,score_x50,test_ground_truth_and_prediction,False negative,53698,1.902274029398467e-05,6.213017512296631e-178
+SWaT,SWaT,43,score_x50,test_ground_truth_and_prediction,True positive,923,4.257088253904544,0.5891606207055509
+SWaT,SWaT,43,score_x150,calibration_prediction,Unflagged,98901,2.5474182906435254e-05,1.873862581150543e-42
+SWaT,SWaT,43,score_x150,calibration_prediction,Flagged,99,0.07889518546237458,0.02591979189202261
+SWaT,SWaT,43,score_x150,test_prediction,Unflagged,443794,2.2512737944822782e-05,1.202242857541616e-50
+SWaT,SWaT,43,score_x150,test_prediction,Flagged,6125,1.288768998066084,0.32359264997158826
+SWaT,SWaT,43,score_x150,test_ground_truth,Normal,395298,0.010048689195980067,3.24797250199689e-50
+SWaT,SWaT,43,score_x150,test_ground_truth,Anomaly,54621,0.0719773418536043,0.0
+SWaT,SWaT,43,score_x150,test_ground_truth_and_prediction,True negative,389814,2.4414721153099538e-05,2.4866940110343545e-50
+SWaT,SWaT,43,score_x150,test_ground_truth_and_prediction,False positive,5484,0.722594737724463,0.2607588476029099
+SWaT,SWaT,43,score_x150,test_ground_truth_and_prediction,False negative,53980,8.777656760102534e-06,0.0
+SWaT,SWaT,43,score_x150,test_ground_truth_and_prediction,True positive,641,6.132606195746973,9.419350833434839
+SWaT,SWaT,44,plain_mse,calibration_prediction,Unflagged,98901,0.0021002290304750204,0.001168320421129465
+SWaT,SWaT,44,plain_mse,calibration_prediction,Flagged,99,0.14127279818058014,0.10873756557703018
+SWaT,SWaT,44,plain_mse,test_prediction,Unflagged,150125,0.010589897533029143,0.0035540452
+SWaT,SWaT,44,plain_mse,test_prediction,Flagged,299794,2.6954581980152135,1.8076560499999998
+SWaT,SWaT,44,plain_mse,test_ground_truth,Normal,395298,0.9546142676788947,0.67922398
+SWaT,SWaT,44,plain_mse,test_ground_truth,Anomaly,54621,7.914811017703581,11.264026
+SWaT,SWaT,44,plain_mse,test_ground_truth_and_prediction,True negative,144668,0.01070256740716468,0.0035190344
+SWaT,SWaT,44,plain_mse,test_ground_truth_and_prediction,False positive,250630,1.499456536580904,1.77476895
+SWaT,SWaT,44,plain_mse,test_ground_truth_and_prediction,False negative,5457,0.0076029586744181775,0.004315438
+SWaT,SWaT,44,plain_mse,test_ground_truth_and_prediction,True positive,49164,8.792478302263872,11.4791435
+SWaT,SWaT,44,minimax_mse,calibration_prediction,Unflagged,98901,0.006870723914646812,0.003492125775665045
+SWaT,SWaT,44,minimax_mse,calibration_prediction,Flagged,99,0.42478830254439154,0.397225558757782
+SWaT,SWaT,44,minimax_mse,test_prediction,Unflagged,181869,0.04508255700904446,0.008931341581046581
+SWaT,SWaT,44,minimax_mse,test_prediction,Flagged,268050,2.8263532727455343,1.8764262795448303
+SWaT,SWaT,44,minimax_mse,test_ground_truth,Normal,395298,0.9750112572510345,0.6955016255378723
+SWaT,SWaT,44,minimax_mse,test_ground_truth,Anomaly,54621,6.964045227134232,10.143423080444336
+SWaT,SWaT,44,minimax_mse,test_ground_truth_and_prediction,True negative,174993,0.04472294003941445,0.008885459043085575
+SWaT,SWaT,44,minimax_mse,test_ground_truth_and_prediction,False positive,220305,1.7139592770136955,1.8374412059783936
+SWaT,SWaT,44,minimax_mse,test_ground_truth_and_prediction,False negative,6876,0.05423474612574967,0.009888104628771544
+SWaT,SWaT,44,minimax_mse,test_ground_truth_and_prediction,True positive,47745,7.959162137123013,10.36953067779541
+SWaT,SWaT,44,D,calibration_prediction,Unflagged,98901,16.020845472684282,16.176372528076172
+SWaT,SWaT,44,D,calibration_prediction,Flagged,99,14.129228399257467,14.535052299499512
+SWaT,SWaT,44,D,test_prediction,Unflagged,432827,15.943736550912762,16.034374237060547
+SWaT,SWaT,44,D,test_prediction,Flagged,17092,14.068681861180877,14.361342906951904
+SWaT,SWaT,44,D,test_ground_truth,Normal,395298,15.868443144782786,16.009946823120117
+SWaT,SWaT,44,D,test_ground_truth,Anomaly,54621,15.901900958365387,16.21799659729004
+SWaT,SWaT,44,D,test_ground_truth_and_prediction,True negative,382805,15.917975953692133,16.015750885009766
+SWaT,SWaT,44,D,test_ground_truth_and_prediction,False positive,12493,14.350680644619239,14.449370384216309
+SWaT,SWaT,44,D,test_ground_truth_and_prediction,False negative,50022,16.14087551814802,16.267837524414062
+SWaT,SWaT,44,D,test_ground_truth_and_prediction,True positive,4599,13.302643417715897,13.42579460144043
+SWaT,SWaT,44,score_x1,calibration_prediction,Unflagged,98901,6.814337056082703e-05,3.078610998363164e-05
+SWaT,SWaT,44,score_x1,calibration_prediction,Flagged,99,0.00737854974210785,0.006018922516446437
+SWaT,SWaT,44,score_x1,test_prediction,Unflagged,194148,0.0005702031467243323,0.00011669431646030503
+SWaT,SWaT,44,score_x1,test_prediction,Flagged,255771,0.03004495876400596,0.014509902912023876
+SWaT,SWaT,44,score_x1,test_ground_truth,Normal,395298,0.00988768389515797,0.0059881662586126014
+SWaT,SWaT,44,score_x1,test_ground_truth,Anomaly,54621,0.07115855220831999,0.021162772103792592
+SWaT,SWaT,44,score_x1,test_ground_truth_and_prediction,True negative,185337,0.0005529829187545303,0.00011439881551472168
+SWaT,SWaT,44,score_x1,test_ground_truth_and_prediction,False positive,209961,0.018127621192387856,0.013138615884211377
+SWaT,SWaT,44,score_x1,test_ground_truth_and_prediction,False negative,8811,0.0009324259808225262,0.00019082605159976182
+SWaT,SWaT,44,score_x1,test_ground_truth_and_prediction,True positive,45810,0.08466569907997423,0.022942953836286906
+SWaT,SWaT,44,score_x5,calibration_prediction,Unflagged,98901,5.7090714155729756e-05,1.0907396951017501e-06
+SWaT,SWaT,44,score_x5,calibration_prediction,Flagged,99,0.04140305532102409,0.02131650565526438
+SWaT,SWaT,44,score_x5,test_prediction,Unflagged,424135,0.00042461712420288075,1.765838662886706e-05
+SWaT,SWaT,44,score_x5,test_prediction,Flagged,25784,0.3004390535754197,0.03314084610275886
+SWaT,SWaT,44,score_x5,test_ground_truth,Normal,395298,0.010155840965164845,2.492736062470444e-05
+SWaT,SWaT,44,score_x5,test_ground_truth,Anomaly,54621,0.07162138956655274,2.4034705471169753e-07
+SWaT,SWaT,44,score_x5,test_ground_truth_and_prediction,True negative,373274,0.0004417600958649392,2.086980474833925e-05
+SWaT,SWaT,44,score_x5,test_ground_truth_and_prediction,False positive,22024,0.1747950446705341,0.03090940404297733
+SWaT,SWaT,44,score_x5,test_ground_truth_and_prediction,False negative,50861,0.0002988031291146349,7.163160449852645e-08
+SWaT,SWaT,44,score_x5,test_ground_truth_and_prediction,True positive,3760,1.0363921525438242,0.09282991192135087
+SWaT,SWaT,44,score_x10,calibration_prediction,Unflagged,98901,4.483655169314225e-05,2.9216304883641286e-09
+SWaT,SWaT,44,score_x10,calibration_prediction,Flagged,99,0.07704170461559962,0.036052760011457116
+SWaT,SWaT,44,score_x10,test_prediction,Unflagged,441456,0.00010867445767276477,5.9032581143869435e-09
+SWaT,SWaT,44,score_x10,test_prediction,Flagged,8463,0.9325574654608465,0.13031671368165632
+SWaT,SWaT,44,score_x10,test_ground_truth,Normal,395298,0.010202983031728083,9.942077791653472e-09
+SWaT,SWaT,44,score_x10,test_ground_truth,Anomaly,54621,0.07152908286383412,2.187598622005122e-14
+SWaT,SWaT,44,score_x10,test_ground_truth_and_prediction,True negative,388823,0.00011344536624548932,8.922221317002737e-09
+SWaT,SWaT,44,score_x10,test_ground_truth_and_prediction,False positive,6475,0.6160785511716413,0.0809060967785537
+SWaT,SWaT,44,score_x10,test_ground_truth_and_prediction,False negative,52633,7.342966858659308e-05,4.78197103821388e-15
+SWaT,SWaT,44,score_x10,test_ground_truth_and_prediction,True positive,1988,1.9633426616492786,0.875386565931487
+SWaT,SWaT,44,score_x50,calibration_prediction,Unflagged,98901,3.114751084302762e-05,2.781895510167477e-31
+SWaT,SWaT,44,score_x50,calibration_prediction,Flagged,99,0.10071827142619742,0.0361013664324978
+SWaT,SWaT,44,score_x50,test_prediction,Unflagged,444995,2.1421411513954484e-05,5.901184798858183e-37
+SWaT,SWaT,44,score_x50,test_prediction,Flagged,4924,1.609834454206449,0.8331037217238164
+SWaT,SWaT,44,score_x50,test_ground_truth,Normal,395298,0.010217437176508252,7.011121434821889e-36
+SWaT,SWaT,44,score_x50,test_ground_truth,Anomaly,54621,0.07135396262481185,1.608267707812914e-72
+SWaT,SWaT,44,score_x50,test_ground_truth_and_prediction,True negative,391253,2.2094762876738803e-05,4.861078429419001e-36
+SWaT,SWaT,44,score_x50,test_ground_truth_and_prediction,False positive,4045,0.9963628773150915,0.5780668576121527
+SWaT,SWaT,44,score_x50,test_ground_truth_and_prediction,False negative,53742,1.651927276319248e-05,3.512515777333149e-74
+SWaT,SWaT,44,score_x50,test_ground_truth_and_prediction,True positive,879,4.432920379719009,1.218830622262372
+SWaT,SWaT,44,score_x150,calibration_prediction,Unflagged,98901,2.8703461882569063e-05,9.121967495599768e-87
+SWaT,SWaT,44,score_x150,calibration_prediction,Flagged,99,0.10312901846822256,0.03567237926267737
+SWaT,SWaT,44,score_x150,test_prediction,Unflagged,445772,1.7629309569418965e-05,1.3050232700461827e-105
+SWaT,SWaT,44,score_x150,test_prediction,Flagged,4147,1.9118442422850797,1.486804485321045
+SWaT,SWaT,44,score_x150,test_ground_truth,Normal,395298,0.010219655927380038,2.622158560265992e-104
+SWaT,SWaT,44,score_x150,test_ground_truth,Anomaly,54621,0.07133643061386885,4.128599003264033e-218
+SWaT,SWaT,44,score_x150,test_ground_truth_and_prediction,True negative,391764,1.8573337710706615e-05,1.4212377113405236e-104
+SWaT,SWaT,44,score_x150,test_ground_truth_and_prediction,False positive,3534,1.141067680731912,1.2631893157958984
+SWaT,SWaT,44,score_x150,test_ground_truth_and_prediction,False negative,54008,1.0781504785990289e-05,5.2551182719405965e-222
+SWaT,SWaT,44,score_x150,test_ground_truth_and_prediction,True positive,613,6.355440275774304,9.984828245507096
+SMD,machine-1-1,42,plain_mse,calibration_prediction,Unflagged,5667,0.08540719002485275,0.05079827085137367
+SMD,machine-1-1,42,plain_mse,calibration_prediction,Flagged,29,5.902754306793213,2.056922674179077
+SMD,machine-1-1,42,plain_mse,test_prediction,Unflagged,17217,0.21184260053531395,0.091913596
+SMD,machine-1-1,42,plain_mse,test_prediction,Flagged,11262,117595.68517788002,4.4204229999999995
+SMD,machine-1-1,42,plain_mse,test_ground_truth,Normal,25785,3.528205820485029,0.2873474
+SMD,machine-1-1,42,plain_mse,test_ground_truth,Anomaly,2694,491564.69152941974,8.7151635
+SMD,machine-1-1,42,plain_mse,test_ground_truth_and_prediction,True negative,17165,0.2103186599537722,0.091324404
+SMD,machine-1-1,42,plain_mse,test_ground_truth_and_prediction,False positive,8620,10.135112213816706,4.0270375000000005
+SMD,machine-1-1,42,plain_mse,test_ground_truth_and_prediction,False negative,52,0.7148895251923076,0.67182806
+SMD,machine-1-1,42,plain_mse,test_ground_truth_and_prediction,True positive,2642,501239.68274261995,8.9169005
+SMD,machine-1-1,42,minimax_mse,calibration_prediction,Unflagged,5667,0.22095489556317252,0.15649622678756714
+SMD,machine-1-1,42,minimax_mse,calibration_prediction,Flagged,29,7.9946856580931565,2.893278121948242
+SMD,machine-1-1,42,minimax_mse,test_prediction,Unflagged,17372,0.4788533669519863,0.289922833442688
+SMD,machine-1-1,42,minimax_mse,test_prediction,Flagged,11107,119252.52257316849,5.59109354019165
+SMD,machine-1-1,42,minimax_mse,test_ground_truth,Normal,25785,4.081911254259914,0.6504154205322266
+SMD,machine-1-1,42,minimax_mse,test_ground_truth,Anomaly,2694,491626.14505537564,9.901102542877197
+SMD,machine-1-1,42,minimax_mse,test_ground_truth_and_prediction,True negative,17307,0.47553788073801745,0.2880720794200897
+SMD,machine-1-1,42,minimax_mse,test_ground_truth_and_prediction,False positive,8478,11.443966453073722,5.156023263931274
+SMD,machine-1-1,42,minimax_mse,test_ground_truth_and_prediction,False negative,65,1.3616398270313557,1.47477126121521
+SMD,machine-1-1,42,minimax_mse,test_ground_truth_and_prediction,True positive,2629,503781.18914895144,10.293822288513184
+SMD,machine-1-1,42,D,calibration_prediction,Unflagged,5667,15.396699035022548,16.040771484375
+SMD,machine-1-1,42,D,calibration_prediction,Flagged,29,7.692320478373561,7.760575294494629
+SMD,machine-1-1,42,D,test_prediction,Unflagged,28356,15.087005028285434,15.855625629425049
+SMD,machine-1-1,42,D,test_prediction,Flagged,123,7.6331475381928735,7.704150676727295
+SMD,machine-1-1,42,D,test_ground_truth,Normal,25785,15.140776875159156,15.900724411010742
+SMD,machine-1-1,42,D,test_ground_truth,Anomaly,2694,14.23201930337069,14.869706153869629
+SMD,machine-1-1,42,D,test_ground_truth_and_prediction,True negative,25666,15.175593706300566,15.904621601104736
+SMD,machine-1-1,42,D,test_ground_truth_and_prediction,False positive,119,7.631459328306823,7.704150676727295
+SMD,machine-1-1,42,D,test_ground_truth_and_prediction,False negative,2690,14.241757069201274,14.874791622161865
+SMD,machine-1-1,42,D,test_ground_truth_and_prediction,True positive,4,7.6833717823028564,7.707610607147217
+SMD,machine-1-1,42,score_x1,calibration_prediction,Unflagged,5667,0.0019974011639988186,4.4340831095931827e-05
+SMD,machine-1-1,42,score_x1,calibration_prediction,Flagged,29,0.7469873147214123,0.20849186619047885
+SMD,machine-1-1,42,score_x1,test_prediction,Unflagged,26758,0.006492635124551727,0.00039014093290514525
+SMD,machine-1-1,42,score_x1,test_prediction,Flagged,1721,9101.728381066448,0.4158565703689114
+SMD,machine-1-1,42,score_x1,test_ground_truth,Normal,25785,0.31360121860353457,0.0003624167835205112
+SMD,machine-1-1,42,score_x1,test_ground_truth,Anomaly,2694,5811.492971909549,0.016965380184465098
+SMD,machine-1-1,42,score_x1,test_ground_truth_and_prediction,True negative,24694,0.0050708219998274314,0.00032281247922154386
+SMD,machine-1-1,42,score_x1,test_ground_truth_and_prediction,False positive,1091,7.296964750896791,0.3452403948558191
+SMD,machine-1-1,42,score_x1,test_ground_truth_and_prediction,False negative,2064,0.0235034167630894,0.0073009263517302345
+SMD,machine-1-1,42,score_x1,test_ground_truth_and_prediction,True positive,630,24850.973897257347,0.8563424356933869
+SMD,machine-1-1,42,score_x5,calibration_prediction,Unflagged,5667,0.001444813921161808,7.572717071645943e-17
+SMD,machine-1-1,42,score_x5,calibration_prediction,Flagged,29,1.0813235792371165,0.42967474716460663
+SMD,machine-1-1,42,score_x5,test_prediction,Unflagged,28066,0.0020990439965034857,3.732650718367332e-15
+SMD,machine-1-1,42,score_x5,test_prediction,Flagged,413,5809.756374504913,1.2858792081382924
+SMD,machine-1-1,42,score_x5,test_ground_truth,Normal,25785,0.6710687296741167,2.3534548022856708e-15
+SMD,machine-1-1,42,score_x5,test_ground_truth,Anomaly,2694,884.2556745525939,1.1596396282036963e-10
+SMD,machine-1-1,42,score_x5,test_ground_truth_and_prediction,True negative,25466,0.001851286628243455,2.050457791208034e-15
+SMD,machine-1-1,42,score_x5,test_ground_truth_and_prediction,False positive,319,54.095179715900464,1.0363044884414068
+SMD,machine-1-1,42,score_x5,test_ground_truth_and_prediction,False negative,2600,0.004525732127315006,7.297094200933804e-11
+SMD,machine-1-1,42,score_x5,test_ground_truth_and_prediction,True positive,94,25342.26617384209,3.5186516783566604
+SMD,machine-1-1,42,score_x10,calibration_prediction,Unflagged,5667,0.0012317200400594416,6.511269248672098e-32
+SMD,machine-1-1,42,score_x10,calibration_prediction,Flagged,29,1.237260407540116,0.48188332256853783
+SMD,machine-1-1,42,score_x10,test_prediction,Unflagged,28161,0.0010420263447790264,2.3521294520065307e-29
+SMD,machine-1-1,42,score_x10,test_prediction,Flagged,318,509.4797101658704,1.4505853037406937
+SMD,machine-1-1,42,score_x10,test_ground_truth,Normal,25785,0.6732681194960957,1.0187963884080967e-29
+SMD,machine-1-1,42,score_x10,test_ground_truth,Anomaly,2694,53.70589230714005,1.0871398357935462e-21
+SMD,machine-1-1,42,score_x10,test_ground_truth_and_prediction,True negative,25526,0.0010824690031416787,8.356661523196242e-30
+SMD,machine-1-1,42,score_x10,test_ground_truth_and_prediction,False positive,259,66.9211867082341,1.2299908276165366
+SMD,machine-1-1,42,score_x10,test_ground_truth_and_prediction,False negative,2635,0.000650246725285645,8.259783034605041e-22
+SMD,machine-1-1,42,score_x10,test_ground_truth_and_prediction,True positive,59,2452.2366182256633,6.723765260002293
+SMD,machine-1-1,42,score_x50,calibration_prediction,Unflagged,5667,0.0009025649979506151,6.498615141528427e-153
+SMD,machine-1-1,42,score_x50,calibration_prediction,Flagged,29,1.339188176814242,0.5552781629942412
+SMD,machine-1-1,42,score_x50,test_prediction,Unflagged,28235,0.000545859255512066,5.84758223327593e-143
+SMD,machine-1-1,42,score_x50,test_prediction,Flagged,244,272.01779014015216,2.1255620833122326
+SMD,machine-1-1,42,score_x50,test_ground_truth,Normal,25785,0.6453809870527332,1.061242094077776e-144
+SMD,machine-1-1,42,score_x50,test_ground_truth,Anomaly,2694,18.465703184529243,2.0453744029947684e-110
+SMD,machine-1-1,42,score_x50,test_ground_truth_and_prediction,True negative,25577,0.0005892875530772764,4.4713804231030745e-145
+SMD,machine-1-1,42,score_x50,test_ground_truth_and_prediction,False positive,208,79.93306030485418,1.2953275442123413
+SMD,machine-1-1,42,score_x50,test_ground_truth_and_prediction,False negative,2658,0.00012796400839942904,6.501651417683232e-111
+SMD,machine-1-1,42,score_x50,test_ground_truth_and_prediction,True positive,36,1381.8406736329846,12.171476840782889
+SMD,machine-1-1,42,score_x150,calibration_prediction,Unflagged,5667,0.0008809734366072912,0.0
+SMD,machine-1-1,42,score_x150,calibration_prediction,Flagged,29,1.3468975522041169,0.5619597773614474
+SMD,machine-1-1,42,score_x150,test_prediction,Unflagged,28243,0.00039115377300999395,0.0
+SMD,machine-1-1,42,score_x150,test_prediction,Flagged,236,273.621774728933,2.4939457178115845
+SMD,machine-1-1,42,score_x150,test_ground_truth,Normal,25785,0.5777024294625053,0.0
+SMD,machine-1-1,42,score_x150,test_ground_truth,Anomaly,2694,18.44459133197796,0.0
+SMD,machine-1-1,42,score_x150,test_ground_truth_and_prediction,True negative,25582,0.000431714066855948,0.0
+SMD,machine-1-1,42,score_x150,test_ground_truth_and_prediction,False positive,203,73.32518736173593,1.3915578126907349
+SMD,machine-1-1,42,score_x150,test_ground_truth_and_prediction,False negative,2661,1.2201250704229357e-06,0.0
+SMD,machine-1-1,42,score_x150,test_ground_truth_and_prediction,True positive,33,1505.7492667150245,12.607155799865723
+SMD,machine-1-1,43,plain_mse,calibration_prediction,Unflagged,5667,0.1006292998790741,0.06214769929647446
+SMD,machine-1-1,43,plain_mse,calibration_prediction,Flagged,29,5.966888904571533,1.9510761499404907
+SMD,machine-1-1,43,plain_mse,test_prediction,Unflagged,17177,0.21048732498902603,0.10711275
+SMD,machine-1-1,43,plain_mse,test_prediction,Flagged,11302,117183.41938953908,4.35073325
+SMD,machine-1-1,43,plain_mse,test_ground_truth,Normal,25785,3.5817390937807447,0.28583688
+SMD,machine-1-1,43,plain_mse,test_ground_truth,Anomaly,2694,491580.64823267213,9.137887
+SMD,machine-1-1,43,plain_mse,test_ground_truth_and_prediction,True negative,17135,0.20933314545296178,0.106790595
+SMD,machine-1-1,43,plain_mse,test_ground_truth_and_prediction,False positive,8650,10.262221859630058,3.9886887
+SMD,machine-1-1,43,plain_mse,test_ground_truth_and_prediction,False negative,42,0.6813650952380952,0.6571832
+SMD,machine-1-1,43,plain_mse,test_ground_truth_and_prediction,True positive,2652,499365.8513278601,9.4919545
+SMD,machine-1-1,43,minimax_mse,calibration_prediction,Unflagged,5667,0.209872653396928,0.15706008672714233
+SMD,machine-1-1,43,minimax_mse,calibration_prediction,Flagged,29,7.580300462657008,2.612337350845337
+SMD,machine-1-1,43,minimax_mse,test_prediction,Unflagged,17189,0.45370934489513903,0.26804059743881226
+SMD,machine-1-1,43,minimax_mse,test_prediction,Flagged,11290,117323.54657746914,5.359627723693848
+SMD,machine-1-1,43,minimax_mse,test_ground_truth,Normal,25785,4.1207389927972145,0.642069399356842
+SMD,machine-1-1,43,minimax_mse,test_ground_truth,Anomaly,2694,491642.31121552584,10.718019485473633
+SMD,machine-1-1,43,minimax_mse,test_ground_truth_and_prediction,True negative,17150,0.4518057963088068,0.267171174287796
+SMD,machine-1-1,43,minimax_mse,test_ground_truth_and_prediction,False positive,8635,11.407618473952535,4.9720025062561035
+SMD,machine-1-1,43,minimax_mse,test_ground_truth_and_prediction,False negative,39,1.2907826335002215,1.2739983797073364
+SMD,machine-1-1,43,minimax_mse,test_ground_truth_and_prediction,True positive,2655,498864.1567134101,10.968290328979492
+SMD,machine-1-1,43,D,calibration_prediction,Unflagged,5667,15.222027042376126,15.48001480102539
+SMD,machine-1-1,43,D,calibration_prediction,Flagged,29,8.550192668520172,8.72724723815918
+SMD,machine-1-1,43,D,test_prediction,Unflagged,28278,14.855769479145751,15.245819091796875
+SMD,machine-1-1,43,D,test_prediction,Flagged,201,8.760954683692894,8.913551330566406
+SMD,machine-1-1,43,D,test_ground_truth,Normal,25785,14.887684993677322,15.280245780944824
+SMD,machine-1-1,43,D,test_ground_truth,Anomaly,2694,14.09556186367338,14.6575026512146
+SMD,machine-1-1,43,D,test_ground_truth_and_prediction,True negative,25598,14.93259764041777,15.289950847625732
+SMD,machine-1-1,43,D,test_ground_truth_and_prediction,False positive,187,8.739696056447565,8.8895902633667
+SMD,machine-1-1,43,D,test_ground_truth_and_prediction,False negative,2680,14.121945870100562,14.66993761062622
+SMD,machine-1-1,43,D,test_ground_truth_and_prediction,True positive,14,9.04490920475551,9.256290912628174
+SMD,machine-1-1,43,score_x1,calibration_prediction,Unflagged,5667,0.001803933011820406,0.0006910390490115589
+SMD,machine-1-1,43,score_x1,calibration_prediction,Flagged,29,0.36117149028024953,0.1562677671075823
+SMD,machine-1-1,43,score_x1,test_prediction,Unflagged,25809,0.006802911604848459,0.0015570253199884893
+SMD,machine-1-1,43,score_x1,test_prediction,Flagged,2670,784.9409178424287,0.21611458050929927
+SMD,machine-1-1,43,score_x1,test_ground_truth,Normal,25785,0.06092698541374664,0.0016191311247369363
+SMD,machine-1-1,43,score_x1,test_ground_truth,Anomaly,2694,777.4301502100968,0.031089063057745066
+SMD,machine-1-1,43,score_x1,test_ground_truth_and_prediction,True negative,24121,0.006067906092802302,0.0013835662175985272
+SMD,machine-1-1,43,score_x1,test_ground_truth_and_prediction,False positive,1664,0.8561528581904885,0.17429255231810942
+SMD,machine-1-1,43,score_x1,test_ground_truth_and_prediction,False negative,1688,0.01730591394848903,0.009447660646053405
+SMD,machine-1-1,43,score_x1,test_ground_truth_and_prediction,True positive,1006,2081.8763541583057,0.3337570919649464
+SMD,machine-1-1,43,score_x5,calibration_prediction,Unflagged,5667,0.0009993502909116153,1.0176478210898741e-08
+SMD,machine-1-1,43,score_x5,calibration_prediction,Flagged,29,0.41546261232306775,0.26141198093902335
+SMD,machine-1-1,43,score_x5,test_prediction,Unflagged,27898,0.0011842754664942116,3.9912497309845497e-10
+SMD,machine-1-1,43,score_x5,test_prediction,Flagged,581,147.3071476490571,0.6611818146842524
+SMD,machine-1-1,43,score_x5,test_ground_truth,Normal,25785,0.03333846861491211,3.5761043232641773e-10
+SMD,machine-1-1,43,score_x5,test_ground_truth,Anomaly,2694,31.46208585294392,8.807660078691392e-08
+SMD,machine-1-1,43,score_x5,test_ground_truth_and_prediction,True negative,25379,0.0009919717377780172,2.5946683842943157e-10
+SMD,machine-1-1,43,score_x5,test_ground_truth_and_prediction,False positive,406,2.05531320813409,0.5456988897330699
+SMD,machine-1-1,43,score_x5,test_ground_truth_and_prediction,False negative,2519,0.003121741258907194,2.1323297157726032e-08
+SMD,machine-1-1,43,score_x5,test_ground_truth_and_prediction,True positive,175,484.2914035519986,1.219815380856274
+SMD,machine-1-1,43,score_x10,calibration_prediction,Unflagged,5667,0.0007689957156787341,1.3231364597641328e-15
+SMD,machine-1-1,43,score_x10,calibration_prediction,Flagged,29,0.47064081447221645,0.2919392598899638
+SMD,machine-1-1,43,score_x10,test_prediction,Unflagged,28102,0.000587342997439637,3.357051587080846e-19
+SMD,machine-1-1,43,score_x10,test_prediction,Flagged,377,83.9915103435402,1.0483316307432666
+SMD,machine-1-1,43,score_x10,test_ground_truth,Normal,25785,0.033138260379386296,2.5246193202313903e-19
+SMD,machine-1-1,43,score_x10,test_ground_truth,Anomaly,2694,11.44277463568902,1.0002292424375749e-15
+SMD,machine-1-1,43,score_x10,test_ground_truth_and_prediction,True negative,25491,0.0005565089686254785,1.4886239130141086e-19
+SMD,machine-1-1,43,score_x10,test_ground_truth_and_prediction,False positive,294,2.8581090944328014,0.8339445223086568
+SMD,machine-1-1,43,score_x10,test_ground_truth_and_prediction,False negative,2611,0.0008883733415613208,3.374895048062172e-16
+SMD,machine-1-1,43,score_x10,test_ground_truth_and_prediction,True positive,83,371.37970271989644,5.7887539406024535
+SMD,machine-1-1,43,score_x50,calibration_prediction,Unflagged,5667,0.0006571158761582252,9.660076148160338e-72
+SMD,machine-1-1,43,score_x50,calibration_prediction,Flagged,29,0.4964780108704565,0.2938259143543266
+SMD,machine-1-1,43,score_x50,test_prediction,Unflagged,28216,0.00028211581378565474,1.7736789879946444e-92
+SMD,machine-1-1,43,score_x50,test_prediction,Flagged,263,116.8706971667989,1.7642871141433716
+SMD,machine-1-1,43,score_x50,test_ground_truth,Normal,25785,0.033031840578273804,8.53303031159568e-93
+SMD,machine-1-1,43,score_x50,test_ground_truth,Anomaly,2694,11.09622402574577,3.2999746793294268e-81
+SMD,machine-1-1,43,score_x50,test_ground_truth_and_prediction,True negative,25563,0.0002987140281280208,1.4590724874235545e-93
+SMD,machine-1-1,43,score_x50,test_ground_truth_and_prediction,False positive,222,3.8022071288727632,1.1532964317074013
+SMD,machine-1-1,43,score_x50,test_ground_truth_and_prediction,False negative,2653,0.00012218360374648983,4.989739000783427e-83
+SMD,machine-1-1,43,score_x50,test_ground_truth_and_prediction,True positive,41,729.0952042014235,9.75318762342217
+SMD,machine-1-1,43,score_x150,calibration_prediction,Unflagged,5667,0.0006353555873508843,2.7199992049497307e-212
+SMD,machine-1-1,43,score_x150,calibration_prediction,Flagged,29,0.49962942565026613,0.2941948170336989
+SMD,machine-1-1,43,score_x150,test_prediction,Unflagged,28230,0.00021137273799165556,1.638623250052419e-275
+SMD,machine-1-1,43,score_x150,test_prediction,Flagged,249,124.35777062574655,1.8455393314361572
+SMD,machine-1-1,43,score_x150,test_ground_truth,Normal,25785,0.03311235575678986,4.054307505014426e-276
+SMD,machine-1-1,43,score_x150,test_ground_truth,Anomaly,2694,11.179380046405186,2.614848540026575e-244
+SMD,machine-1-1,43,score_x150,test_ground_truth_and_prediction,True negative,25569,0.0002314153790125633,1.2982486633671869e-278
+SMD,machine-1-1,43,score_x150,test_ground_truth_and_prediction,False positive,216,3.925393672976178,1.1718761324882507
+SMD,machine-1-1,43,score_x150,test_ground_truth_and_prediction,False negative,2661,1.8787135487488296e-05,3.9227778731602365e-249
+SMD,machine-1-1,43,score_x150,test_ground_truth_and_prediction,True positive,33,912.6424197711527,10.255994402694725
+SMD,machine-1-1,44,plain_mse,calibration_prediction,Unflagged,5667,0.08763828873634338,0.052090536803007126
+SMD,machine-1-1,44,plain_mse,calibration_prediction,Flagged,29,6.014160633087158,2.1285014152526855
+SMD,machine-1-1,44,plain_mse,test_prediction,Unflagged,17207,0.19959442942784913,0.09191438
+SMD,machine-1-1,44,plain_mse,test_prediction,Flagged,11272,117491.73547440939,4.3182603
+SMD,machine-1-1,44,plain_mse,test_ground_truth,Normal,25785,3.4975360336864454,0.27451822
+SMD,machine-1-1,44,plain_mse,test_ground_truth,Anomaly,2694,491566.47836758033,9.1764595
+SMD,machine-1-1,44,plain_mse,test_ground_truth_and_prediction,True negative,17159,0.19821437551168483,0.09140182
+SMD,machine-1-1,44,plain_mse,test_ground_truth_and_prediction,False positive,8626,10.060608179828426,3.91296415
+SMD,machine-1-1,44,plain_mse,test_ground_truth_and_prediction,False negative,48,0.6929349533333333,0.6528042300000001
+SMD,machine-1-1,44,plain_mse,test_ground_truth_and_prediction,True positive,2646,500483.77152735577,9.4960325
+SMD,machine-1-1,44,minimax_mse,calibration_prediction,Unflagged,5667,0.19690458386221407,0.14441663026809692
+SMD,machine-1-1,44,minimax_mse,calibration_prediction,Flagged,29,7.557878708017284,2.596923589706421
+SMD,machine-1-1,44,minimax_mse,test_prediction,Unflagged,17545,0.42391080672957,0.2527412474155426
+SMD,machine-1-1,44,minimax_mse,test_prediction,Flagged,10934,121138.67580759872,5.004661798477173
+SMD,machine-1-1,44,minimax_mse,test_ground_truth,Normal,25785,3.844127551442388,0.5366443991661072
+SMD,machine-1-1,44,minimax_mse,test_ground_truth,Anomaly,2694,491625.3147611264,9.575520992279053
+SMD,machine-1-1,44,minimax_mse,test_ground_truth_and_prediction,True negative,17479,0.42087785729476546,0.2513841390609741
+SMD,machine-1-1,44,minimax_mse,test_ground_truth_and_prediction,False positive,8306,11.04795387024883,4.747608423233032
+SMD,machine-1-1,44,minimax_mse,test_ground_truth_and_prediction,False negative,66,1.2271369153803044,1.1119781136512756
+SMD,machine-1-1,44,minimax_mse,test_ground_truth_and_prediction,True positive,2628,503972.0384229217,9.792903900146484
+SMD,machine-1-1,44,D,calibration_prediction,Unflagged,5667,15.2894674159451,15.76092529296875
+SMD,machine-1-1,44,D,calibration_prediction,Flagged,29,8.102468490600586,8.169404983520508
+SMD,machine-1-1,44,D,test_prediction,Unflagged,28350,14.63293390704631,15.087974548339844
+SMD,machine-1-1,44,D,test_prediction,Flagged,129,8.045764790024869,8.17784595489502
+SMD,machine-1-1,44,D,test_ground_truth,Normal,25785,14.707882411706025,15.1741943359375
+SMD,machine-1-1,44,D,test_ground_truth,Anomaly,2694,13.600160332901352,13.871016502380371
+SMD,machine-1-1,44,D,test_ground_truth_and_prediction,True negative,25662,14.739815471754119,15.184651851654053
+SMD,machine-1-1,44,D,test_ground_truth_and_prediction,False positive,123,8.045555688501373,8.17784595489502
+SMD,machine-1-1,44,D,test_ground_truth_and_prediction,False negative,2688,13.612548968976451,13.875072002410889
+SMD,machine-1-1,44,D,test_ground_truth_and_prediction,True positive,6,8.05005137125651,8.201241493225098
+SMD,machine-1-1,44,score_x1,calibration_prediction,Unflagged,5667,0.0018015868920935715,0.0003150999266271684
+SMD,machine-1-1,44,score_x1,calibration_prediction,Flagged,29,0.5389230011380748,0.13746381661482046
+SMD,machine-1-1,44,score_x1,test_prediction,Unflagged,26138,0.008357555276382727,0.0013789133395705545
+SMD,machine-1-1,44,score_x1,test_prediction,Flagged,2341,1915.0756140601197,0.2182156983607732
+SMD,machine-1-1,44,score_x1,test_ground_truth,Normal,25785,0.07898960246599307,0.0014437116057540356
+SMD,machine-1-1,44,score_x1,test_ground_truth,Anomaly,2694,1663.4646308073382,0.03784628365299888
+SMD,machine-1-1,44,score_x1,test_ground_truth_and_prediction,True negative,24452,0.007597896732517639,0.001220892077763696
+SMD,machine-1-1,44,score_x1,test_ground_truth_and_prediction,False positive,1333,1.3885694888838034,0.1893485613821905
+SMD,machine-1-1,44,score_x1,test_ground_truth_and_prediction,False negative,1686,0.01937485700508326,0.007313799858095452
+SMD,machine-1-1,44,score_x1,test_ground_truth_and_prediction,True positive,1008,4445.774850581407,0.2852826718020751
+SMD,machine-1-1,44,score_x5,calibration_prediction,Unflagged,5667,0.000993793303394388,2.2961734442015276e-12
+SMD,machine-1-1,44,score_x5,calibration_prediction,Flagged,29,0.6085244121592751,0.36258705159152643
+SMD,machine-1-1,44,score_x5,test_prediction,Unflagged,27983,0.001539148141858694,1.234463923129203e-10
+SMD,machine-1-1,44,score_x5,test_prediction,Flagged,496,25347.031221467143,1.0245226544485497
+SMD,machine-1-1,44,score_x5,test_ground_truth,Normal,25785,0.09885065879904262,9.224590742155882e-11
+SMD,machine-1-1,44,score_x5,test_ground_truth,Anomaly,2694,4665.783849886052,4.834122895490308e-08
+SMD,machine-1-1,44,score_x5,test_ground_truth_and_prediction,True negative,25472,0.001178031608899632,7.656746703565367e-11
+SMD,machine-1-1,44,score_x5,test_ground_truth_and_prediction,False positive,313,8.0474677827202,0.7590542469417768
+SMD,machine-1-1,44,score_x5,test_ground_truth_and_prediction,False negative,2511,0.005202374078749667,1.1754851401174784e-08
+SMD,machine-1-1,44,score_x5,test_ground_truth_and_prediction,True positive,183,68686.38594771427,1.88873335630975
+SMD,machine-1-1,44,score_x10,calibration_prediction,Unflagged,5667,0.0008776754556695321,4.198258209118505e-23
+SMD,machine-1-1,44,score_x10,calibration_prediction,Flagged,29,0.4838051537300642,0.4180336029272945
+SMD,machine-1-1,44,score_x10,test_prediction,Unflagged,28137,0.0006717074945355044,1.9110711590958858e-20
+SMD,machine-1-1,44,score_x10,test_prediction,Flagged,342,69810.86182104643,1.3059041454047366
+SMD,machine-1-1,44,score_x10,test_ground_truth,Normal,25785,0.0798955675761716,1.269376673866414e-20
+SMD,machine-1-1,44,score_x10,test_ground_truth,Anomaly,2694,8861.645707283482,2.8412407331822086e-16
+SMD,machine-1-1,44,score_x10,test_ground_truth_and_prediction,True negative,25530,0.0005722686760701593,9.389285058687116e-21
+SMD,machine-1-1,44,score_x10,test_ground_truth_and_prediction,False positive,255,8.021557610398093,0.9818642984448457
+SMD,machine-1-1,44,score_x10,test_ground_truth_and_prediction,False negative,2607,0.0016454984555712762,7.291230513380765e-17
+SMD,machine-1-1,44,score_x10,test_ground_truth_and_prediction,True positive,87,274405.39362766925,2.956305948158882
+SMD,machine-1-1,44,score_x50,calibration_prediction,Unflagged,5667,0.0007770984722767951,1.7210311798540713e-109
+SMD,machine-1-1,44,score_x50,calibration_prediction,Flagged,29,0.466508170053336,0.38001570100297133
+SMD,machine-1-1,44,score_x50,test_prediction,Unflagged,28230,0.0003390748186067948,3.6285256600941207e-99
+SMD,machine-1-1,44,score_x50,test_prediction,Flagged,249,169009.8184809799,1.52350652217865
+SMD,machine-1-1,44,score_x50,test_ground_truth,Normal,25785,0.07855264823650643,4.778336958523204e-100
+SMD,machine-1-1,44,score_x50,test_ground_truth,Anomaly,2694,15620.426463924035,8.174289577410577e-83
+SMD,machine-1-1,44,score_x50,test_ground_truth_and_prediction,True negative,25575,0.0003602678471521733,1.3389144319907973e-100
+SMD,machine-1-1,44,score_x50,test_ground_truth_and_prediction,False positive,210,9.601267545654293,1.179803535396386
+SMD,machine-1-1,44,score_x50,test_ground_truth_and_prediction,False negative,2655,0.00013492728374877094,2.771361469264885e-84
+SMD,machine-1-1,44,score_x50,test_ground_truth_and_prediction,True positive,39,1079010.9880917799,7.932185546709969
+SMD,machine-1-1,44,score_x150,calibration_prediction,Unflagged,5667,0.0007574785823354727,0.0
+SMD,machine-1-1,44,score_x150,calibration_prediction,Flagged,29,0.4698236197964788,0.3803177727823828
+SMD,machine-1-1,44,score_x150,test_prediction,Unflagged,28243,0.00031253567424050237,3.1756531712420486e-296
+SMD,machine-1-1,44,score_x150,test_prediction,Flagged,236,181840.97699508158,1.582622230052948
+SMD,machine-1-1,44,score_x150,test_ground_truth,Normal,25785,0.07855332790181419,9.942118532922642e-299
+SMD,machine-1-1,44,score_x150,test_ground_truth,Anomaly,2694,15928.898997856104,2.8582185010567264e-250
+SMD,machine-1-1,44,score_x150,test_ground_truth_and_prediction,True negative,25580,0.0003374196139742466,3.56358287728413e-300
+SMD,machine-1-1,44,score_x150,test_ground_truth_and_prediction,False positive,205,9.838372518160089,1.1964311599731445
+SMD,machine-1-1,44,score_x150,test_ground_truth_and_prediction,False negative,2663,7.350781904366432e-05,5.77870167371908e-253
+SMD,machine-1-1,44,score_x150,test_ground_truth_and_prediction,True positive,31,1384272.7001442914,9.163235664367676
+SMD,machine-2-1,42,plain_mse,calibration_prediction,Unflagged,4715,0.12255924195051193,0.04980865865945816
+SMD,machine-2-1,42,plain_mse,calibration_prediction,Flagged,24,13.039093971252441,5.497215270996094
+SMD,machine-2-1,42,plain_mse,test_prediction,Unflagged,23446,0.17132631043039326,0.0696507425
+SMD,machine-2-1,42,plain_mse,test_prediction,Flagged,248,80.61053014919354,6.7659006999999995
+SMD,machine-2-1,42,plain_mse,test_ground_truth,Normal,22524,0.21030474295089682,0.068455875
+SMD,machine-2-1,42,plain_mse,test_ground_truth,Anomaly,1170,16.471302667628205,0.19155425999999998
+SMD,machine-2-1,42,plain_mse,test_ground_truth_and_prediction,True negative,22438,0.160468996315447,0.0681955175
+SMD,machine-2-1,42,plain_mse,test_ground_truth_and_prediction,False positive,86,13.212798731395347,6.01418975
+SMD,machine-2-1,42,plain_mse,test_ground_truth_and_prediction,False negative,1008,0.4130092609375,0.152161115
+SMD,machine-2-1,42,plain_mse,test_ground_truth_and_prediction,True positive,162,116.38957275370372,7.325217
+SMD,machine-2-1,42,minimax_mse,calibration_prediction,Unflagged,4715,0.3200844713353403,0.1604679822921753
+SMD,machine-2-1,42,minimax_mse,calibration_prediction,Flagged,24,16.398392498493195,8.00729513168335
+SMD,machine-2-1,42,minimax_mse,test_prediction,Unflagged,23449,0.4118863843299429,0.21417294442653656
+SMD,machine-2-1,42,minimax_mse,test_prediction,Flagged,245,85.60388887950353,9.056171417236328
+SMD,machine-2-1,42,minimax_mse,test_ground_truth,Normal,22524,0.4639354423333513,0.2100069373846054
+SMD,machine-2-1,42,minimax_mse,test_ground_truth,Anomaly,1170,17.249226238046827,0.46174225211143494
+SMD,machine-2-1,42,minimax_mse,test_ground_truth_and_prediction,True negative,22421,0.3958643728813257,0.208924800157547
+SMD,machine-2-1,42,minimax_mse,test_ground_truth_and_prediction,False positive,103,15.28161940528351,7.108544826507568
+SMD,machine-2-1,42,minimax_mse,test_ground_truth_and_prediction,False negative,1028,0.7613314414208443,0.40242040157318115
+SMD,machine-2-1,42,minimax_mse,test_ground_truth_and_prediction,True positive,142,136.61229561080395,10.390571594238281
+SMD,machine-2-1,42,D,calibration_prediction,Unflagged,4715,13.965605791097987,14.17158317565918
+SMD,machine-2-1,42,D,calibration_prediction,Flagged,24,6.75238851706187,6.959984540939331
+SMD,machine-2-1,42,D,test_prediction,Unflagged,23640,14.26098076163613,14.679970741271973
+SMD,machine-2-1,42,D,test_prediction,Flagged,54,7.018892102771336,7.149592161178589
+SMD,machine-2-1,42,D,test_ground_truth,Normal,22524,14.24684703102376,14.676280498504639
+SMD,machine-2-1,42,D,test_ground_truth,Anomaly,1170,14.19882295029795,14.677549839019775
+SMD,machine-2-1,42,D,test_ground_truth_and_prediction,True negative,22473,14.26324490818052,14.680060386657715
+SMD,machine-2-1,42,D,test_ground_truth_and_prediction,False positive,51,7.021170690947888,7.177421569824219
+SMD,machine-2-1,42,D,test_ground_truth_and_prediction,False negative,1167,14.217379934479256,14.67988109588623
+SMD,machine-2-1,42,D,test_ground_truth_and_prediction,True positive,3,6.9801561037699384,7.067920684814453
+SMD,machine-2-1,42,score_x1,calibration_prediction,Unflagged,4715,0.002379339463092468,0.00022056103521679365
+SMD,machine-2-1,42,score_x1,calibration_prediction,Flagged,24,1.8179484564080994,0.5256220798075418
+SMD,machine-2-1,42,score_x1,test_prediction,Unflagged,23481,0.0027261858508711148,0.0002287044258667895
+SMD,machine-2-1,42,score_x1,test_prediction,Flagged,213,5.363275689042754,0.29872138824646044
+SMD,machine-2-1,42,score_x1,test_ground_truth,Normal,22524,0.008499001489925394,0.00022080961573742026
+SMD,machine-2-1,42,score_x1,test_ground_truth,Anomaly,1170,0.8674869933088304,0.000813082534905639
+SMD,machine-2-1,42,score_x1,test_ground_truth_and_prediction,True negative,22351,0.0025631502475861327,0.0002156181878449789
+SMD,machine-2-1,42,score_x1,test_ground_truth_and_prediction,False positive,173,0.7753903952328435,0.27338160210158013
+SMD,machine-2-1,42,score_x1,test_ground_truth_and_prediction,False negative,1130,0.005950972372130082,0.0007141607128995081
+SMD,machine-2-1,42,score_x1,test_ground_truth_and_prediction,True positive,40,25.20587958477061,0.3861096473875555
+SMD,machine-2-1,42,score_x5,calibration_prediction,Unflagged,4715,0.0012092997483701918,9.353653691625327e-13
+SMD,machine-2-1,42,score_x5,calibration_prediction,Flagged,24,1.513302263307592,0.48414086986958205
+SMD,machine-2-1,42,score_x5,test_prediction,Unflagged,23533,0.0012220689575724185,1.4904170504496957e-13
+SMD,machine-2-1,42,score_x5,test_prediction,Flagged,161,6.9117055677830725,0.41731786723783004
+SMD,machine-2-1,42,score_x5,test_ground_truth,Normal,22524,0.009706985199170187,1.4752132562309214e-13
+SMD,machine-2-1,42,score_x5,test_ground_truth,Anomaly,1170,0.7888063338166814,1.6954552246731562e-12
+SMD,machine-2-1,42,score_x5,test_ground_truth_and_prediction,True negative,22390,0.0012422779148311205,1.3583284389183584e-13
+SMD,machine-2-1,42,score_x5,test_ground_truth_and_prediction,False positive,134,1.4240711351719448,0.40256168097312484
+SMD,machine-2-1,42,score_x5,test_ground_truth_and_prediction,False negative,1143,0.0008261997073341546,1.2680022921711222e-12
+SMD,machine-2-1,42,score_x5,test_ground_truth_and_prediction,True positive,27,34.14663201111239,0.8147429905656894
+SMD,machine-2-1,42,score_x10,calibration_prediction,Unflagged,4715,0.001003909617974682,6.0337709609476516e-24
+SMD,machine-2-1,42,score_x10,calibration_prediction,Flagged,24,1.5593847425974297,0.3391443613257856
+SMD,machine-2-1,42,score_x10,test_prediction,Unflagged,23537,0.0008965260042669371,1.414033155922374e-25
+SMD,machine-2-1,42,score_x10,test_prediction,Flagged,157,6.391901451029579,0.44612201099329896
+SMD,machine-2-1,42,score_x10,test_ground_truth,Normal,22524,0.010460379083266982,1.3872110934138859e-25
+SMD,machine-2-1,42,score_x10,test_ground_truth,Anomaly,1170,0.6743764802586062,9.650301769321725e-24
+SMD,machine-2-1,42,score_x10,test_ground_truth_and_prediction,True negative,22390,0.0009099502106702286,1.1612942623066876e-25
+SMD,machine-2-1,42,score_x10,test_ground_truth_and_prediction,False positive,134,1.606237263094023,0.4037164233922392
+SMD,machine-2-1,42,score_x10,test_ground_truth_and_prediction,False negative,1147,0.0006344789411721698,5.162124134738082e-24
+SMD,machine-2-1,42,score_x10,test_ground_truth_and_prediction,True positive,23,34.27359715465412,1.4434537622452586
+SMD,machine-2-1,42,score_x50,calibration_prediction,Unflagged,4715,0.0007617667871002757,9.949525039600137e-114
+SMD,machine-2-1,42,score_x50,calibration_prediction,Flagged,24,1.7070232796170124,0.3295197325600562
+SMD,machine-2-1,42,score_x50,test_prediction,Unflagged,23540,0.0006531566253675532,3.229611508857373e-122
+SMD,machine-2-1,42,score_x50,test_prediction,Flagged,154,4.558768484194161,0.41972877460726526
+SMD,machine-2-1,42,score_x50,test_ground_truth,Normal,22524,0.010969534537964128,3.6558776386682724e-122
+SMD,machine-2-1,42,score_x50,test_ground_truth,Anomaly,1170,0.4020067158922642,2.7120682507891965e-115
+SMD,machine-2-1,42,score_x50,test_ground_truth_and_prediction,True negative,22389,0.0006860975848805992,1.506497327202137e-122
+SMD,machine-2-1,42,score_x50,test_ground_truth_and_prediction,False positive,135,1.7164204230015725,0.3964114200360845
+SMD,machine-2-1,42,score_x50,test_ground_truth_and_prediction,False negative,1151,1.2396293015173583e-05,1.5770843961860914e-116
+SMD,machine-2-1,42,score_x50,test_ground_truth_and_prediction,True positive,19,24.754399445299406,1.4545142674371232
+SMD,machine-2-1,42,score_x150,calibration_prediction,Unflagged,4715,0.0007445605269406735,0.0
+SMD,machine-2-1,42,score_x150,calibration_prediction,Flagged,24,1.71538410238763,0.3355894684791565
+SMD,machine-2-1,42,score_x150,test_prediction,Unflagged,23543,0.0006054453501289882,0.0
+SMD,machine-2-1,42,score_x150,test_prediction,Flagged,151,4.099871383187147,0.4249448966655189
+SMD,machine-2-1,42,score_x150,test_ground_truth,Normal,22524,0.010895663612592187,0.0
+SMD,machine-2-1,42,score_x150,test_ground_truth,Anomaly,1170,0.33155611241822186,0.0
+SMD,machine-2-1,42,score_x150,test_ground_truth_and_prediction,True negative,22390,0.0006361921136236406,0.0
+SMD,machine-2-1,42,score_x150,test_ground_truth_and_prediction,False positive,134,1.7251461625820381,0.40325434505939484
+SMD,machine-2-1,42,score_x150,test_ground_truth_and_prediction,False negative,1153,8.376803168654652e-06,0.0
+SMD,machine-2-1,42,score_x150,test_ground_truth_and_prediction,True positive,17,22.818293710309774,1.453977346420288
+SMD,machine-2-1,43,plain_mse,calibration_prediction,Unflagged,4715,0.1302204132080078,0.056137725710868835
+SMD,machine-2-1,43,plain_mse,calibration_prediction,Flagged,24,13.392784118652344,5.415621280670166
+SMD,machine-2-1,43,plain_mse,test_prediction,Unflagged,23466,0.1858484236908719,0.0788088405
+SMD,machine-2-1,43,plain_mse,test_prediction,Flagged,228,87.89348309166664,7.2919427500000005
+SMD,machine-2-1,43,plain_mse,test_ground_truth,Normal,22524,0.22537170103858103,0.07741970000000001
+SMD,machine-2-1,43,plain_mse,test_ground_truth,Anomaly,1170,16.516718855587182,0.188959955
+SMD,machine-2-1,43,plain_mse,test_ground_truth_and_prediction,True negative,22445,0.17465626945390955,0.077228844
+SMD,machine-2-1,43,plain_mse,test_ground_truth_and_prediction,False positive,79,14.634331978481015,6.4253225
+SMD,machine-2-1,43,plain_mse,test_ground_truth_and_prediction,False negative,1021,0.43188946369931436,0.1530895
+SMD,machine-2-1,43,plain_mse,test_ground_truth_and_prediction,True positive,149,126.73558334630872,7.6829166
+SMD,machine-2-1,43,minimax_mse,calibration_prediction,Unflagged,4715,0.33667778409069377,0.16110582649707794
+SMD,machine-2-1,43,minimax_mse,calibration_prediction,Flagged,24,17.402313669522602,8.44148850440979
+SMD,machine-2-1,43,minimax_mse,test_prediction,Unflagged,23449,0.4505947671639695,0.2305150032043457
+SMD,machine-2-1,43,minimax_mse,test_prediction,Flagged,245,86.45254488769842,9.302031517028809
+SMD,machine-2-1,43,minimax_mse,test_ground_truth,Normal,22524,0.505987475628817,0.22544437646865845
+SMD,machine-2-1,43,minimax_mse,test_ground_truth,Anomaly,1170,17.393169480043216,0.5134908258914948
+SMD,machine-2-1,43,minimax_mse,test_ground_truth_and_prediction,True negative,22420,0.43402635850274834,0.22450316697359085
+SMD,machine-2-1,43,minimax_mse,test_ground_truth_and_prediction,False positive,104,16.019143686844753,7.48467493057251
+SMD,machine-2-1,43,minimax_mse,test_ground_truth_and_prediction,False negative,1029,0.8115896380916455,0.42762520909309387
+SMD,machine-2-1,43,minimax_mse,test_ground_truth_and_prediction,True positive,141,138.40342236917914,10.38728141784668
+SMD,machine-2-1,43,D,calibration_prediction,Unflagged,4715,13.82712537091964,13.984359741210938
+SMD,machine-2-1,43,D,calibration_prediction,Flagged,24,6.946393132209778,7.202169418334961
+SMD,machine-2-1,43,D,test_prediction,Unflagged,23593,14.154034829021475,14.56916332244873
+SMD,machine-2-1,43,D,test_prediction,Flagged,101,7.13532294849358,7.273169994354248
+SMD,machine-2-1,43,D,test_ground_truth,Normal,22524,14.115205594054167,14.547672748565674
+SMD,machine-2-1,43,D,test_ground_truth,Anomaly,1170,14.295658579850809,14.847999572753906
+SMD,machine-2-1,43,D,test_ground_truth_and_prediction,True negative,22433,14.143600872961288,14.557329177856445
+SMD,machine-2-1,43,D,test_ground_truth_and_prediction,False positive,91,7.115301289401212,7.243978023529053
+SMD,machine-2-1,43,D,test_ground_truth_and_prediction,False negative,1160,14.355814946519917,14.8602294921875
+SMD,machine-2-1,43,D,test_ground_truth_and_prediction,True positive,10,7.317520046234131,7.427059650421143
+SMD,machine-2-1,43,score_x1,calibration_prediction,Unflagged,4715,0.00236297892692542,0.00022117548699443422
+SMD,machine-2-1,43,score_x1,calibration_prediction,Flagged,24,2.046380432094064,0.3802894598898517
+SMD,machine-2-1,43,score_x1,test_prediction,Unflagged,23513,0.002981421864342964,0.0002325063223793571
+SMD,machine-2-1,43,score_x1,test_prediction,Flagged,181,1.8304777356438413,0.34272761674728824
+SMD,machine-2-1,43,score_x1,test_ground_truth,Normal,22524,0.008271178461077763,0.00022620409119452768
+SMD,machine-2-1,43,score_x1,test_ground_truth,Anomaly,1170,0.18386206734232127,0.0007028347174714143
+SMD,machine-2-1,43,score_x1,test_ground_truth_and_prediction,True negative,22384,0.0028079083595989054,0.00022207024071537644
+SMD,machine-2-1,43,score_x1,test_ground_truth_and_prediction,False positive,140,0.8817700209718115,0.31719727190426783
+SMD,machine-2-1,43,score_x1,test_ground_truth_and_prediction,False negative,1129,0.0064215691541489915,0.0006259430915901257
+SMD,machine-2-1,43,score_x1,test_ground_truth_and_prediction,True positive,41,5.0699674930605285,0.48319187270292824
+SMD,machine-2-1,43,score_x5,calibration_prediction,Unflagged,4715,0.001146483111098008,1.4537727897819748e-12
+SMD,machine-2-1,43,score_x5,calibration_prediction,Flagged,24,1.2883018847860386,0.36900349618376194
+SMD,machine-2-1,43,score_x5,test_prediction,Unflagged,23530,0.001115616930949995,8.386133688242142e-14
+SMD,machine-2-1,43,score_x5,test_prediction,Flagged,164,1.3240627877418443,0.4567735553797745
+SMD,machine-2-1,43,score_x5,test_ground_truth,Normal,22524,0.00911874601690177,8.659115501437041e-14
+SMD,machine-2-1,43,score_x5,test_ground_truth,Anomaly,1170,0.032483870333521674,1.5428962153190538e-12
+SMD,machine-2-1,43,score_x5,test_ground_truth_and_prediction,True negative,22379,0.0010936528539396116,7.843220699494647e-14
+SMD,machine-2-1,43,score_x5,test_ground_truth_and_prediction,False positive,145,1.2476950211474545,0.4183905903228361
+SMD,machine-2-1,43,score_x5,test_ground_truth_and_prediction,False negative,1151,0.00154266652210149,1.0576041634702098e-12
+SMD,machine-2-1,43,score_x5,test_ground_truth_and_prediction,True positive,19,1.906869427541134,0.9421786672175516
+SMD,machine-2-1,43,score_x10,calibration_prediction,Unflagged,4715,0.0009275428830530798,1.8623676626777072e-23
+SMD,machine-2-1,43,score_x10,calibration_prediction,Flagged,24,1.1102554874537416,0.2905433010531835
+SMD,machine-2-1,43,score_x10,test_prediction,Unflagged,23542,0.0009001253151967828,3.79536673498439e-26
+SMD,machine-2-1,43,score_x10,test_prediction,Flagged,152,1.3926163940504166,0.4960300903172
+SMD,machine-2-1,43,score_x10,test_ground_truth,Normal,22524,0.008931137867361801,3.939004907763029e-26
+SMD,machine-2-1,43,score_x10,test_ground_truth,Anomaly,1170,0.02709700234322116,7.535459206820461e-24
+SMD,machine-2-1,43,score_x10,test_ground_truth_and_prediction,True negative,22389,0.0009059489502454518,3.290503270311526e-26
+SMD,machine-2-1,43,score_x10,test_ground_truth_and_prediction,False positive,135,1.3398641353882355,0.4337393257782658
+SMD,machine-2-1,43,score_x10,test_ground_truth_and_prediction,False negative,1153,0.0007870417374824284,4.38726530313299e-24
+SMD,machine-2-1,43,score_x10,test_ground_truth_and_prediction,True positive,17,1.8115313893089127,0.9563861966308195
+SMD,machine-2-1,43,score_x50,calibration_prediction,Unflagged,4715,0.0007115618588960094,2.7795861726127624e-111
+SMD,machine-2-1,43,score_x50,calibration_prediction,Flagged,24,1.0139109045780257,0.28480213736958876
+SMD,machine-2-1,43,score_x50,test_prediction,Unflagged,23541,0.0005888445233457084,1.711133869211689e-125
+SMD,machine-2-1,43,score_x50,test_prediction,Flagged,153,1.4087495302596533,0.44248756766319236
+SMD,machine-2-1,43,score_x50,test_ground_truth,Normal,22524,0.008764488542575569,2.3459802945029639e-125
+SMD,machine-2-1,43,score_x50,test_ground_truth,Anomaly,1170,0.02734130523148392,1.4577854140231438e-115
+SMD,machine-2-1,43,score_x50,test_ground_truth_and_prediction,True negative,22386,0.0005985730393176159,9.617818287982805e-126
+SMD,machine-2-1,43,score_x50,test_ground_truth_and_prediction,False positive,138,1.3334179990928112,0.3923741280793529
+SMD,machine-2-1,43,score_x50,test_ground_truth_and_prediction,False negative,1155,0.00040028819559928324,2.2208613958926188e-116
+SMD,machine-2-1,43,score_x50,test_ground_truth_and_prediction,True positive,15,2.1017996169946005,1.0356724262237549
+SMD,machine-2-1,43,score_x150,calibration_prediction,Unflagged,4715,0.0006475454600051416,0.0
+SMD,machine-2-1,43,score_x150,calibration_prediction,Flagged,24,0.9957204080177435,0.2779878079891205
+SMD,machine-2-1,43,score_x150,test_prediction,Unflagged,23530,0.0004717228169269686,0.0
+SMD,machine-2-1,43,score_x150,test_prediction,Flagged,164,1.3115307420378333,0.38224107027053833
+SMD,machine-2-1,43,score_x150,test_ground_truth,Normal,22524,0.008617988859531151,0.0
+SMD,machine-2-1,43,score_x150,test_ground_truth,Anomaly,1170,0.02741803290975774,0.0
+SMD,machine-2-1,43,score_x150,test_ground_truth_and_prediction,True negative,22377,0.0004927858477047196,0.0
+SMD,machine-2-1,43,score_x150,test_ground_truth_and_prediction,False positive,147,1.245472871823069,0.3343619406219634
+SMD,machine-2-1,43,score_x150,test_ground_truth_and_prediction,False negative,1153,6.293926123422266e-05,0.0
+SMD,machine-2-1,43,score_x150,test_ground_truth_and_prediction,True positive,17,1.8827370315419705,0.956488847732544
+SMD,machine-2-1,44,plain_mse,calibration_prediction,Unflagged,4715,0.12922567129135132,0.0516805425286293
+SMD,machine-2-1,44,plain_mse,calibration_prediction,Flagged,24,13.717708587646484,5.528770923614502
+SMD,machine-2-1,44,plain_mse,test_prediction,Unflagged,23463,0.18130288719449772,0.0753468
+SMD,machine-2-1,44,plain_mse,test_prediction,Flagged,231,86.86930438571432,7.0519605
+SMD,machine-2-1,44,plain_mse,test_ground_truth,Normal,22524,0.222022615622203,0.07423586
+SMD,machine-2-1,44,plain_mse,test_ground_truth,Anomaly,1170,16.51271928296581,0.187118155
+SMD,machine-2-1,44,plain_mse,test_ground_truth_and_prediction,True negative,22444,0.17037004317744162,0.074024685
+SMD,machine-2-1,44,plain_mse,test_ground_truth_and_prediction,False positive,80,14.713151815,6.4431889
+SMD,machine-2-1,44,plain_mse,test_ground_truth_and_prediction,False negative,1019,0.42210440939156035,0.15058511
+SMD,machine-2-1,44,plain_mse,test_ground_truth_and_prediction,True positive,151,125.09772958874174,7.5754004
+SMD,machine-2-1,44,minimax_mse,calibration_prediction,Unflagged,4715,0.363989646071499,0.1860276162624359
+SMD,machine-2-1,44,minimax_mse,calibration_prediction,Flagged,24,17.082597474257152,7.952310562133789
+SMD,machine-2-1,44,minimax_mse,test_prediction,Unflagged,23465,0.4715552234227993,0.24973124265670776
+SMD,machine-2-1,44,minimax_mse,test_prediction,Flagged,229,91.43825619501838,9.438465118408203
+SMD,machine-2-1,44,minimax_mse,test_ground_truth,Normal,22524,0.5239463512574196,0.24566616863012314
+SMD,machine-2-1,44,minimax_mse,test_ground_truth,Anomaly,1170,17.267552453464166,0.48865802586078644
+SMD,machine-2-1,44,minimax_mse,test_ground_truth_and_prediction,True negative,22432,0.4567014936171073,0.2445281445980072
+SMD,machine-2-1,44,minimax_mse,test_ground_truth_and_prediction,False positive,92,16.919996857643127,8.088340282440186
+SMD,machine-2-1,44,minimax_mse,test_ground_truth_and_prediction,False negative,1033,0.7941097897357539,0.4231119155883789
+SMD,machine-2-1,44,minimax_mse,test_ground_truth_and_prediction,True positive,137,141.4797150201171,10.26606559753418
+SMD,machine-2-1,44,D,calibration_prediction,Unflagged,4715,14.273936660924367,14.67579460144043
+SMD,machine-2-1,44,D,calibration_prediction,Flagged,24,6.196548918883006,6.372208833694458
+SMD,machine-2-1,44,D,test_prediction,Unflagged,23616,14.26980890119625,14.7348051071167
+SMD,machine-2-1,44,D,test_prediction,Flagged,78,6.5186645312186995,6.623821496963501
+SMD,machine-2-1,44,D,test_ground_truth,Normal,22524,14.24796161793875,14.739314079284668
+SMD,machine-2-1,44,D,test_ground_truth,Anomaly,1170,14.173654155242138,14.540066242218018
+SMD,machine-2-1,44,D,test_ground_truth_and_prediction,True negative,22447,14.274500063109643,14.746912002563477
+SMD,machine-2-1,44,D,test_ground_truth_and_prediction,False positive,77,6.511487867925074,6.6132025718688965
+SMD,machine-2-1,44,D,test_ground_truth_and_prediction,False negative,1169,14.179729763925126,14.542638778686523
+SMD,machine-2-1,44,D,test_ground_truth_and_prediction,True positive,1,7.071267604827881,7.071267604827881
+SMD,machine-2-1,44,score_x1,calibration_prediction,Unflagged,4715,0.0028514881515325574,0.00012087455453211148
+SMD,machine-2-1,44,score_x1,calibration_prediction,Flagged,24,3.1005993407978436,0.6593649685900382
+SMD,machine-2-1,44,score_x1,test_prediction,Unflagged,23513,0.003321806804530775,0.00021353576531403038
+SMD,machine-2-1,44,score_x1,test_prediction,Flagged,181,2.8646431029064026,0.44733645726004306
+SMD,machine-2-1,44,score_x1,test_ground_truth,Normal,22524,0.012226066136744382,0.0002030232999081886
+SMD,machine-2-1,44,score_x1,test_ground_truth,Anomaly,1170,0.27455224902304315,0.0015686866029726155
+SMD,machine-2-1,44,score_x1,test_ground_truth_and_prediction,True negative,22377,0.0030483748999892042,0.000199013262066958
+SMD,machine-2-1,44,score_x1,test_ground_truth_and_prediction,False positive,147,1.4092954321562725,0.46480143862468565
+SMD,machine-2-1,44,score_x1,test_ground_truth_and_prediction,False negative,1136,0.008707885790381764,0.0014739711722868741
+SMD,machine-2-1,44,score_x1,test_ground_truth_and_prediction,True positive,34,9.156881561737848,0.3822177033096601
+SMD,machine-2-1,44,score_x5,calibration_prediction,Unflagged,4715,0.0014572506983342275,3.990786580536048e-14
+SMD,machine-2-1,44,score_x5,calibration_prediction,Flagged,24,3.233644421076542,0.7143800809776597
+SMD,machine-2-1,44,score_x5,test_prediction,Unflagged,23540,0.001332137339444436,7.75785413110988e-14
+SMD,machine-2-1,44,score_x5,test_prediction,Flagged,154,7.041589618630043,0.7166578568253374
+SMD,machine-2-1,44,score_x5,test_ground_truth,Normal,22524,0.01896618101200041,5.156225046830663e-14
+SMD,machine-2-1,44,score_x5,test_ground_truth,Anomaly,1170,0.5885205582267107,9.996017145829078e-11
+SMD,machine-2-1,44,score_x5,test_ground_truth_and_prediction,True negative,22384,0.001298475351631726,4.543263025596401e-14
+SMD,machine-2-1,44,score_x5,test_ground_truth_and_prediction,False positive,140,2.8437799203098044,0.684416271349762
+SMD,machine-2-1,44,score_x5,test_ground_truth_and_prediction,False negative,1156,0.0019839452418663225,8.138124437402493e-11
+SMD,machine-2-1,44,score_x5,test_ground_truth_and_prediction,True positive,14,49.01968660183242,2.196970055293639
+SMD,machine-2-1,44,score_x10,calibration_prediction,Unflagged,4715,0.0011399086366543785,1.5610032814474976e-26
+SMD,machine-2-1,44,score_x10,calibration_prediction,Flagged,24,3.2223669710301395,0.4614571491884518
+SMD,machine-2-1,44,score_x10,test_prediction,Unflagged,23522,0.000805395081207052,3.1143940108362324e-26
+SMD,machine-2-1,44,score_x10,test_prediction,Flagged,172,7.3184757657794295,0.6492364439445262
+SMD,machine-2-1,44,score_x10,test_ground_truth,Normal,22524,0.01922246012087762,1.5020800662629577e-26
+SMD,machine-2-1,44,score_x10,test_ground_truth,Anomaly,1170,0.7220133701295441,1.6358080399684314e-20
+SMD,machine-2-1,44,score_x10,test_ground_truth_and_prediction,True negative,22366,0.0008078218831121954,1.177140290314619e-26
+SMD,machine-2-1,44,score_x10,test_ground_truth_and_prediction,False positive,158,2.6259427058541784,0.6207944636546658
+SMD,machine-2-1,44,score_x10,test_ground_truth_and_prediction,False negative,1156,0.0007584419225475063,1.2414190103957265e-20
+SMD,machine-2-1,44,score_x10,test_ground_truth_and_prediction,True positive,14,60.27706315636441,2.2869785689697135
+SMD,machine-2-1,44,score_x50,calibration_prediction,Unflagged,4715,0.0008025330928377066,1.9403418842907666e-126
+SMD,machine-2-1,44,score_x50,calibration_prediction,Flagged,24,3.437331470040199,0.5609518551115361
+SMD,machine-2-1,44,score_x50,test_prediction,Unflagged,23523,0.0004927310911056742,3.7903576291504867e-126
+SMD,machine-2-1,44,score_x50,test_prediction,Flagged,171,7.7321043857724066,0.6527174711227416
+SMD,machine-2-1,44,score_x50,test_ground_truth,Normal,22524,0.01909350185458424,1.0335572102633422e-127
+SMD,machine-2-1,44,score_x50,test_ground_truth,Anomaly,1170,0.7724088270517137,1.0012058855934789e-98
+SMD,machine-2-1,44,score_x50,test_ground_truth_and_prediction,True negative,22366,0.0004951326640429619,3.729090580986393e-128
+SMD,machine-2-1,44,score_x50,test_ground_truth_and_prediction,False positive,158,2.6518221430928515,0.5544339761036226
+SMD,machine-2-1,44,score_x50,test_ground_truth_and_prediction,False negative,1157,0.00044630621615720676,1.9145890442790817e-99
+SMD,machine-2-1,44,score_x50,test_ground_truth_and_prediction,True positive,13,69.47707318141623,2.2861437797546387
+SMD,machine-2-1,44,score_x150,calibration_prediction,Unflagged,4715,0.0007535851651558851,0.0
+SMD,machine-2-1,44,score_x150,calibration_prediction,Flagged,24,3.470789122875761,0.5609609782695668
+SMD,machine-2-1,44,score_x150,test_prediction,Unflagged,23526,0.0004299752428231784,0.0
+SMD,machine-2-1,44,score_x150,test_prediction,Flagged,168,7.885754934084126,0.65695521235466
+SMD,machine-2-1,44,score_x150,test_ground_truth,Normal,22524,0.019141295096720308,0.0
+SMD,machine-2-1,44,score_x150,test_ground_truth,Anomaly,1170,0.7724648681455241,5.518924492220122e-295
+SMD,machine-2-1,44,score_x150,test_ground_truth_and_prediction,True negative,22369,0.00042959210337347104,0.0
+SMD,machine-2-1,44,score_x150,test_ground_truth_and_prediction,False positive,155,2.719541838697852,0.5810685157775879
+SMD,machine-2-1,44,score_x150,test_ground_truth_and_prediction,False negative,1157,0.00043738271590053617,1.0098100213821984e-295
+SMD,machine-2-1,44,score_x150,test_ground_truth_and_prediction,True positive,13,69.482911071382,2.2861437797546387
+SMD,machine-3-1,42,plain_mse,calibration_prediction,Unflagged,5711,0.03290371596813202,0.02393369749188423
+SMD,machine-3-1,42,plain_mse,calibration_prediction,Flagged,29,1.6933610439300537,0.7666352987289429
+SMD,machine-3-1,42,plain_mse,test_prediction,Unflagged,19342,0.13175179060511322,0.07632305
+SMD,machine-3-1,42,plain_mse,test_prediction,Flagged,9358,2068.2247536971263,1.9240251499999999
+SMD,machine-3-1,42,plain_mse,test_ground_truth,Normal,28392,1.4139361590834425,0.20274947
+SMD,machine-3-1,42,plain_mse,test_ground_truth,Anomaly,308,62717.04906754187,24.4065525
+SMD,machine-3-1,42,plain_mse,test_ground_truth_and_prediction,True negative,19290,0.13136737288735614,0.075947925
+SMD,machine-3-1,42,plain_mse,test_ground_truth_and_prediction,False positive,9102,4.132102703328939,1.89432605
+SMD,machine-3-1,42,plain_mse,test_ground_truth_and_prediction,False negative,52,0.27435597859615385,0.292563035
+SMD,machine-3-1,42,plain_mse,test_ground_truth_and_prediction,True positive,256,75456.39393082817,42.365958500000005
+SMD,machine-3-1,42,minimax_mse,calibration_prediction,Unflagged,5711,0.15363292096059092,0.11059638112783432
+SMD,machine-3-1,42,minimax_mse,calibration_prediction,Flagged,29,3.5791062897649306,2.4940571784973145
+SMD,machine-3-1,42,minimax_mse,test_prediction,Unflagged,22104,0.39378481405917615,0.28036342561244965
+SMD,machine-3-1,42,minimax_mse,test_prediction,Flagged,6596,2936.1341497720623,2.6660261154174805
+SMD,machine-3-1,42,minimax_mse,test_ground_truth,Normal,28392,1.5839209810828816,0.3822842389345169
+SMD,machine-3-1,42,minimax_mse,test_ground_truth,Anomaly,308,62761.2804770506,27.773500442504883
+SMD,machine-3-1,42,minimax_mse,test_ground_truth_and_prediction,True negative,22040,0.39342522197343854,0.2799464464187622
+SMD,machine-3-1,42,minimax_mse,test_ground_truth_and_prediction,False positive,6352,5.7146713795041855,2.6010760068893433
+SMD,machine-3-1,42,minimax_mse,test_ground_truth_and_prediction,False negative,64,0.5176193385850638,0.5441420674324036
+SMD,machine-3-1,42,minimax_mse,test_ground_truth_and_prediction,True positive,244,79223.11991513899,51.47187614440918
+SMD,machine-3-1,42,D,calibration_prediction,Unflagged,5711,15.343395670415056,16.1163387298584
+SMD,machine-3-1,42,D,calibration_prediction,Flagged,29,7.0659409062615754,7.111020565032959
+SMD,machine-3-1,42,D,test_prediction,Unflagged,28395,15.254757603626684,16.126218795776367
+SMD,machine-3-1,42,D,test_prediction,Flagged,305,6.873430979056437,7.025629997253418
+SMD,machine-3-1,42,D,test_ground_truth,Normal,28392,15.189058250828708,16.12502098083496
+SMD,machine-3-1,42,D,test_ground_truth,Anomaly,308,13.011353071633872,11.77171516418457
+SMD,machine-3-1,42,D,test_ground_truth_and_prediction,True negative,28087,15.27935861462301,16.13047218322754
+SMD,machine-3-1,42,D,test_ground_truth_and_prediction,False positive,305,6.873430979056437,7.025629997253418
+SMD,machine-3-1,42,D,test_ground_truth_and_prediction,False negative,308,13.011353071633872,11.77171516418457
+SMD,machine-3-1,42,D,test_ground_truth_and_prediction,True positive,0,,
+SMD,machine-3-1,42,score_x1,calibration_prediction,Unflagged,5711,0.0019236084178657635,1.1830238105845841e-05
+SMD,machine-3-1,42,score_x1,calibration_prediction,Flagged,29,0.3524831200509677,0.2543720549722876
+SMD,machine-3-1,42,score_x1,test_prediction,Unflagged,27959,0.0030595286586311654,3.573710544677346e-05
+SMD,machine-3-1,42,score_x1,test_prediction,Flagged,741,164.59318960886327,0.40848587281648463
+SMD,machine-3-1,42,score_x1,test_ground_truth,Normal,28392,0.024995397376242335,3.748446271276005e-05
+SMD,machine-3-1,42,score_x1,test_ground_truth,Anomaly,308,393.9591738299612,0.17114539893701847
+SMD,machine-3-1,42,score_x1,test_ground_truth_and_prediction,True negative,27809,0.0030165843002702966,3.5247246792926606e-05
+SMD,machine-3-1,42,score_x1,test_ground_truth_and_prediction,False positive,583,1.0733810111493238,0.35301687030451473
+SMD,machine-3-1,42,score_x1,test_ground_truth_and_prediction,False negative,150,0.011021126403013861,0.0008120120198482955
+SMD,machine-3-1,42,score_x1,test_ground_truth_and_prediction,True positive,158,767.9605846244787,57.18734308058053
+SMD,machine-3-1,42,score_x5,calibration_prediction,Unflagged,5711,0.001307033471653771,7.201541186731062e-20
+SMD,machine-3-1,42,score_x5,calibration_prediction,Flagged,29,0.5635169327039603,0.40492038249787876
+SMD,machine-3-1,42,score_x5,test_prediction,Unflagged,28333,0.001673016602180014,2.029585974589577e-19
+SMD,machine-3-1,42,score_x5,test_prediction,Flagged,367,5.962757348643745,1.125824100176333
+SMD,machine-3-1,42,score_x5,test_ground_truth,Normal,28392,0.021180082055040367,2.134379062923936e-19
+SMD,machine-3-1,42,score_x5,test_ground_truth,Anomaly,308,5.30645661245167,0.0002286071539084232
+SMD,machine-3-1,42,score_x5,test_ground_truth_and_prediction,True negative,28101,0.0015898474373568707,1.887415682037958e-19
+SMD,machine-3-1,42,score_x5,test_ground_truth_and_prediction,False positive,291,1.9129504703420643,0.8966544220589485
+SMD,machine-3-1,42,score_x5,test_ground_truth_and_prediction,False negative,232,0.011746881691383226,2.537129219643493e-12
+SMD,machine-3-1,42,score_x5,test_ground_truth_and_prediction,True positive,76,21.469254737930438,7.584922460900863
+SMD,machine-3-1,42,score_x10,calibration_prediction,Unflagged,5711,0.0011132163993882464,7.298272228353646e-38
+SMD,machine-3-1,42,score_x10,calibration_prediction,Flagged,29,0.630763603950265,0.42519527053191125
+SMD,machine-3-1,42,score_x10,test_prediction,Unflagged,28440,0.0011685362712817466,1.600260396387939e-37
+SMD,machine-3-1,42,score_x10,test_prediction,Flagged,260,2.3839769775796893,1.0126097059381323
+SMD,machine-3-1,42,score_x10,test_ground_truth,Normal,28392,0.02041923611763327,1.5989934383353496e-37
+SMD,machine-3-1,42,score_x10,test_ground_truth,Anomaly,308,0.23806569439652053,4.342922567696353e-08
+SMD,machine-3-1,42,score_x10,test_ground_truth_and_prediction,True negative,28141,0.001128741371248205,1.3496676758083124e-37
+SMD,machine-3-1,42,score_x10,test_ground_truth_and_prediction,False positive,251,2.1831834299742945,1.0186299426324545
+SMD,machine-3-1,42,score_x10,test_ground_truth_and_prediction,False negative,299,0.004913915140324883,2.771085403493322e-10
+SMD,machine-3-1,42,score_x10,test_ground_truth_and_prediction,True positive,9,7.983885916352354,0.6533848117052344
+SMD,machine-3-1,42,score_x50,calibration_prediction,Unflagged,5711,0.0009211887335087837,5.1476209455016584e-182
+SMD,machine-3-1,42,score_x50,calibration_prediction,Flagged,29,0.6740231198368124,0.4629444777965491
+SMD,machine-3-1,42,score_x50,test_prediction,Unflagged,28477,0.0006583975340593035,3.240107019635145e-182
+SMD,machine-3-1,42,score_x50,test_prediction,Flagged,223,2.7856748331796486,1.1836594342963003
+SMD,machine-3-1,42,score_x50,test_ground_truth,Normal,28392,0.020115872557433044,2.7383681293510845e-182
+SMD,machine-3-1,42,score_x50,test_ground_truth,Anomaly,308,0.22345721014879683,1.2698705416380963e-48
+SMD,machine-3-1,42,score_x50,test_ground_truth_and_prediction,True negative,28172,0.0006554091015836395,1.3516082380509968e-182
+SMD,machine-3-1,42,score_x50,test_ground_truth_and_prediction,False positive,220,2.512116674731021,1.180039991960097
+SMD,machine-3-1,42,score_x50,test_ground_truth_and_prediction,False negative,305,0.0009344307134180104,1.2148408174662746e-50
+SMD,machine-3-1,42,score_x50,test_ground_truth_and_prediction,True positive,3,22.846606452745643,6.088783142268145
+SMD,machine-3-1,42,score_x150,calibration_prediction,Unflagged,5711,0.0008654774548441788,0.0
+SMD,machine-3-1,42,score_x150,calibration_prediction,Flagged,29,0.666795253853456,0.46294447779655457
+SMD,machine-3-1,42,score_x150,test_prediction,Unflagged,28485,0.0005715412896762919,0.0
+SMD,machine-3-1,42,score_x150,test_prediction,Flagged,215,2.8726617024113597,1.1836594343185425
+SMD,machine-3-1,42,score_x150,test_ground_truth,Normal,28392,0.02009231607467644,0.0
+SMD,machine-3-1,42,score_x150,test_ground_truth,Anomaly,308,0.20597916124239612,1.8639317439293355e-152
+SMD,machine-3-1,42,score_x150,test_ground_truth_and_prediction,True negative,28180,0.0005673418726260833,0.0
+SMD,machine-3-1,42,score_x150,test_ground_truth_and_prediction,False positive,212,2.6154403019887287,1.2203959822561803
+SMD,machine-3-1,42,score_x150,test_ground_truth_and_prediction,False negative,305,0.0009595398879545817,1.718599322366212e-153
+SMD,machine-3-1,42,score_x150,test_ground_truth_and_prediction,True positive,3,21.049640665610617,0.6978704338073313
+SMD,machine-3-1,43,plain_mse,calibration_prediction,Unflagged,5711,0.04034340754151344,0.02935658022761345
+SMD,machine-3-1,43,plain_mse,calibration_prediction,Flagged,29,1.854353427886963,0.9382691979408264
+SMD,machine-3-1,43,plain_mse,test_prediction,Unflagged,19266,0.1466488976897903,0.089898655
+SMD,machine-3-1,43,plain_mse,test_prediction,Flagged,9434,2052.599092223146,2.14455025
+SMD,machine-3-1,43,plain_mse,test_ground_truth,Normal,28392,1.5049578162865067,0.21493916000000002
+SMD,machine-3-1,43,plain_mse,test_ground_truth,Anomaly,308,62741.28704992223,24.835409
+SMD,machine-3-1,43,plain_mse,test_ground_truth_and_prediction,True negative,19211,0.14618429413390766,0.08943572
+SMD,machine-3-1,43,plain_mse,test_ground_truth_and_prediction,False positive,9181,4.3481555217732275,2.1146727
+SMD,machine-3-1,43,plain_mse,test_ground_truth_and_prediction,False negative,55,0.308930696090909,0.2976018
+SMD,machine-3-1,43,plain_mse,test_ground_truth_and_prediction,True positive,253,76380.6301193192,44.423832
+SMD,machine-3-1,43,minimax_mse,calibration_prediction,Unflagged,5711,0.15720830043812722,0.11791012436151505
+SMD,machine-3-1,43,minimax_mse,calibration_prediction,Flagged,29,3.5942849989595085,2.466989755630493
+SMD,machine-3-1,43,minimax_mse,test_prediction,Unflagged,21812,0.3543816539926897,0.24968581646680832
+SMD,machine-3-1,43,minimax_mse,test_prediction,Flagged,6888,2812.910846058656,2.521820545196533
+SMD,machine-3-1,43,minimax_mse,test_ground_truth,Normal,28392,1.5445809721857888,0.34201791882514954
+SMD,machine-3-1,43,minimax_mse,test_ground_truth,Anomaly,308,62789.62966664484,26.426745414733887
+SMD,machine-3-1,43,minimax_mse,test_ground_truth_and_prediction,True negative,21748,0.3539337470197558,0.24874375015497208
+SMD,machine-3-1,43,minimax_mse,test_ground_truth_and_prediction,False positive,6644,5.441961443725657,2.4745163917541504
+SMD,machine-3-1,43,minimax_mse,test_ground_truth_and_prediction,False negative,64,0.5065860422328115,0.45775552093982697
+SMD,machine-3-1,43,minimax_mse,test_ground_truth_and_prediction,True positive,244,79258.90785172093,52.15356636047363
+SMD,machine-3-1,43,D,calibration_prediction,Unflagged,5711,15.263482002635028,15.990507125854492
+SMD,machine-3-1,43,D,calibration_prediction,Flagged,29,7.555890165526291,7.6586127281188965
+SMD,machine-3-1,43,D,test_prediction,Unflagged,28375,15.252520426174618,15.991067886352539
+SMD,machine-3-1,43,D,test_prediction,Flagged,325,7.349683322906494,7.487520217895508
+SMD,machine-3-1,43,D,test_ground_truth,Normal,28392,15.190435189819901,15.98830509185791
+SMD,machine-3-1,43,D,test_ground_truth,Anomaly,308,12.63661773793109,12.422616481781006
+SMD,machine-3-1,43,D,test_ground_truth_and_prediction,True negative,28069,15.280674921782085,15.997236251831055
+SMD,machine-3-1,43,D,test_ground_truth_and_prediction,False positive,323,7.348518668313513,7.487520217895508
+SMD,machine-3-1,43,D,test_ground_truth_and_prediction,False negative,306,12.669943507200752,12.494959831237793
+SMD,machine-3-1,43,D,test_ground_truth_and_prediction,True positive,2,7.537775039672852,7.537775039672852
+SMD,machine-3-1,43,score_x1,calibration_prediction,Unflagged,5711,0.0018774488882476422,1.9306425154418674e-05
+SMD,machine-3-1,43,score_x1,calibration_prediction,Flagged,29,0.2560125510201876,0.19311321589798927
+SMD,machine-3-1,43,score_x1,test_prediction,Unflagged,27888,0.002315924840269352,5.579472439443684e-05
+SMD,machine-3-1,43,score_x1,test_prediction,Flagged,812,459.1719954352716,0.357107039864101
+SMD,machine-3-1,43,score_x1,test_ground_truth,Normal,28392,0.04091353232164677,5.869589270886338e-05
+SMD,machine-3-1,43,score_x1,test_ground_truth,Anomaly,308,1206.9825642717847,0.03977364764770695
+SMD,machine-3-1,43,score_x1,test_ground_truth_and_prediction,True negative,27723,0.0022659148661963754,5.514768932520797e-05
+SMD,machine-3-1,43,score_x1,test_ground_truth_and_prediction,False positive,669,1.6424500027513196,0.28968808887014624
+SMD,machine-3-1,43,score_x1,test_ground_truth_and_prediction,False negative,165,0.010718509756785352,0.0022164875175857
+SMD,machine-3-1,43,score_x1,test_ground_truth_and_prediction,True positive,143,2599.6423863048944,289.24235466344055
+SMD,machine-3-1,43,score_x5,calibration_prediction,Unflagged,5711,0.0013117072637112567,3.7391030143724106e-18
+SMD,machine-3-1,43,score_x5,calibration_prediction,Flagged,29,0.3339082181981852,0.2403451376490824
+SMD,machine-3-1,43,score_x5,test_prediction,Unflagged,28274,0.0009531368321302303,2.0027567184178606e-18
+SMD,machine-3-1,43,score_x5,test_prediction,Flagged,426,122.6896962985779,0.7949462874821067
+SMD,machine-3-1,43,score_x5,test_ground_truth,Normal,28392,0.025553643108944125,2.1075067848976233e-18
+SMD,machine-3-1,43,score_x5,test_ground_truth,Anomaly,308,167.4261057754438,4.634021440911672e-06
+SMD,machine-3-1,43,score_x5,test_ground_truth_and_prediction,True negative,28063,0.0008978199819107386,1.914527306770828e-18
+SMD,machine-3-1,43,score_x5,test_ground_truth_and_prediction,False positive,329,2.1286428966467494,0.6345725517163053
+SMD,machine-3-1,43,score_x5,test_ground_truth_and_prediction,False negative,211,0.008310277911322645,2.0425164939555582e-09
+SMD,machine-3-1,43,score_x5,test_ground_truth_and_prediction,True positive,97,531.6029598989423,29.400619947694246
+SMD,machine-3-1,43,score_x10,calibration_prediction,Unflagged,5711,0.001109565931979292,1.9210041743096094e-34
+SMD,machine-3-1,43,score_x10,calibration_prediction,Flagged,29,0.3581646101796995,0.2556285428426727
+SMD,machine-3-1,43,score_x10,test_prediction,Unflagged,28376,0.0005669171463159641,1.5723484463472285e-35
+SMD,machine-3-1,43,score_x10,test_prediction,Flagged,324,109.3356253588425,0.7334962356798174
+SMD,machine-3-1,43,score_x10,test_ground_truth,Normal,28392,0.02816177155507296,1.663633002444114e-35
+SMD,machine-3-1,43,score_x10,test_ground_truth,Anomaly,308,112.47162480265327,1.9195096688670875e-11
+SMD,machine-3-1,43,score_x10,test_ground_truth_and_prediction,True negative,28107,0.0005248387803518141,1.3789296291609208e-35
+SMD,machine-3-1,43,score_x10,test_ground_truth_and_prediction,False positive,285,2.7537451733062563,0.6696406426478259
+SMD,machine-3-1,43,score_x10,test_ground_truth_and_prediction,False negative,269,0.004963558901536643,1.6552583773361896e-15
+SMD,machine-3-1,43,score_x10,test_ground_truth_and_prediction,True positive,39,888.2032113300692,7.60152753627034
+SMD,machine-3-1,43,score_x50,calibration_prediction,Unflagged,5711,0.0008026747770301305,2.646817643410021e-165
+SMD,machine-3-1,43,score_x50,calibration_prediction,Flagged,29,0.3991579983578622,0.3455735146999359
+SMD,machine-3-1,43,score_x50,test_prediction,Unflagged,28448,0.0002756132373885485,1.3927607811664086e-172
+SMD,machine-3-1,43,score_x50,test_prediction,Flagged,252,100.7891666982099,0.7888892181418152
+SMD,machine-3-1,43,score_x50,test_ground_truth,Normal,28392,0.03421443934249638,1.4355766650888592e-172
+SMD,machine-3-1,43,score_x50,test_ground_truth,Anomaly,308,79.33537107634405,1.5213964109090247e-59
+SMD,machine-3-1,43,score_x50,test_ground_truth_and_prediction,True negative,28146,0.0002731817807730517,7.017747438682465e-173
+SMD,machine-3-1,43,score_x50,test_ground_truth_and_prediction,False positive,246,3.917591005733817,0.7819656645059833
+SMD,machine-3-1,43,score_x50,test_ground_truth_and_prediction,False negative,302,0.0005022217734805138,9.892878762946094e-66
+SMD,machine-3-1,43,score_x50,test_ground_truth_and_prediction,True positive,6,4072.523770089729,5.084072780992687
+SMD,machine-3-1,43,score_x150,calibration_prediction,Unflagged,5711,0.0007675483051220942,0.0
+SMD,machine-3-1,43,score_x150,calibration_prediction,Flagged,29,0.4071723421723177,0.3455735146999359
+SMD,machine-3-1,43,score_x150,test_prediction,Unflagged,28452,0.00021990639918534495,0.0
+SMD,machine-3-1,43,score_x150,test_prediction,Flagged,248,102.43717349483015,0.8323668837547302
+SMD,machine-3-1,43,score_x150,test_ground_truth,Normal,28392,0.03436640249314257,0.0
+SMD,machine-3-1,43,score_x150,test_ground_truth,Anomaly,308,79.33423670130583,1.1863008531861867e-177
+SMD,machine-3-1,43,score_x150,test_ground_truth_and_prediction,True negative,28149,0.00022227349873253725,0.0
+SMD,machine-3-1,43,score_x150,test_ground_truth_and_prediction,False positive,243,3.9896054439073323,0.7948906421661377
+SMD,machine-3-1,43,score_x150,test_ground_truth_and_prediction,False negative,303,5.07588260296384e-10,1.5522186080905554e-197
+SMD,machine-3-1,43,score_x150,test_ground_truth_and_prediction,True positive,5,4886.98898076968,9.284684181213379
+SMD,machine-3-1,44,plain_mse,calibration_prediction,Unflagged,5711,0.035120029002428055,0.025248857215046883
+SMD,machine-3-1,44,plain_mse,calibration_prediction,Flagged,29,1.879699945449829,0.9341163635253906
+SMD,machine-3-1,44,plain_mse,test_prediction,Unflagged,19601,0.1347017873180552,0.076921605
+SMD,machine-3-1,44,plain_mse,test_prediction,Flagged,9099,2127.4532940860336,2.0654697
+SMD,machine-3-1,44,plain_mse,test_ground_truth,Normal,28392,1.439648165180727,0.193280075
+SMD,machine-3-1,44,plain_mse,test_ground_truth,Anomaly,308,62725.53026596179,24.0100155
+SMD,machine-3-1,44,plain_mse,test_ground_truth_and_prediction,True negative,19545,0.1343854167357994,0.0764985
+SMD,machine-3-1,44,plain_mse,test_ground_truth_and_prediction,False positive,8847,4.323265257794732,2.0351355
+SMD,machine-3-1,44,plain_mse,test_ground_truth_and_prediction,False negative,56,0.24512077,0.231557555
+SMD,machine-3-1,44,plain_mse,test_ground_truth_and_prediction,True positive,252,76664.48252044886,43.921827500000006
+SMD,machine-3-1,44,minimax_mse,calibration_prediction,Unflagged,5711,0.13380780581543406,0.10309561342000961
+SMD,machine-3-1,44,minimax_mse,calibration_prediction,Flagged,29,3.338852586417363,2.281977415084839
+SMD,machine-3-1,44,minimax_mse,test_prediction,Unflagged,21775,0.3441848753940156,0.24303805828094482
+SMD,machine-3-1,44,minimax_mse,test_prediction,Flagged,6925,2797.098242925272,2.468920946121216
+SMD,machine-3-1,44,minimax_mse,test_ground_truth,Normal,28392,1.5294264786266354,0.33442172408103943
+SMD,machine-3-1,44,minimax_mse,test_ground_truth,Anomaly,308,62772.650913435216,26.09413719177246
+SMD,machine-3-1,44,minimax_mse,test_ground_truth_and_prediction,True negative,21712,0.34385433653386704,0.24257540702819824
+SMD,machine-3-1,44,minimax_mse,test_ground_truth_and_prediction,False positive,6680,5.382890902147322,2.416737675666809
+SMD,machine-3-1,44,minimax_mse,test_ground_truth_and_prediction,False negative,63,0.45810010922806604,0.4071582555770874
+SMD,machine-3-1,44,minimax_mse,test_ground_truth_and_prediction,True positive,245,78914.07192257619,50.48886489868164
+SMD,machine-3-1,44,D,calibration_prediction,Unflagged,5711,15.278712812018592,16.00943946838379
+SMD,machine-3-1,44,D,calibration_prediction,Flagged,29,7.054371455620075,7.242154121398926
+SMD,machine-3-1,44,D,test_prediction,Unflagged,28448,15.277169795235444,16.033347129821777
+SMD,machine-3-1,44,D,test_prediction,Flagged,252,6.834409042010232,6.983555316925049
+SMD,machine-3-1,44,D,test_ground_truth,Normal,28392,15.219588830525455,16.033245086669922
+SMD,machine-3-1,44,D,test_ground_truth,Anomaly,308,13.677374471317638,13.393356800079346
+SMD,machine-3-1,44,D,test_ground_truth_and_prediction,True negative,28140,15.294679992810664,16.038554191589355
+SMD,machine-3-1,44,D,test_ground_truth_and_prediction,False positive,252,6.834409042010232,6.983555316925049
+SMD,machine-3-1,44,D,test_ground_truth_and_prediction,False negative,308,13.677374471317638,13.393356800079346
+SMD,machine-3-1,44,D,test_ground_truth_and_prediction,True positive,0,,
+SMD,machine-3-1,44,score_x1,calibration_prediction,Unflagged,5711,0.001792135382910019,1.4035643906247707e-05
+SMD,machine-3-1,44,score_x1,calibration_prediction,Flagged,29,0.3858720060048198,0.22375334368191366
+SMD,machine-3-1,44,score_x1,test_prediction,Unflagged,28058,0.002849192165075688,4.3828220984951144e-05
+SMD,machine-3-1,44,score_x1,test_prediction,Flagged,642,203.91077706392943,0.5401191853206342
+SMD,machine-3-1,44,score_x1,test_ground_truth,Normal,28392,0.026124335402590338,4.538818019551184e-05
+SMD,machine-3-1,44,score_x1,test_ground_truth,Anomaly,308,422.88616681188336,0.05898409888467346
+SMD,machine-3-1,44,score_x1,test_ground_truth_and_prediction,True negative,27881,0.0027326016992862247,4.3277250489161096e-05
+SMD,machine-3-1,44,score_x1,test_ground_truth_and_prediction,False positive,511,1.3024157784198542,0.41819665876811696
+SMD,machine-3-1,44,score_x1,test_ground_truth_and_prediction,False negative,177,0.021214495988103984,0.0026405536007276034
+SMD,machine-3-1,44,score_x1,test_ground_truth_and_prediction,True positive,131,994.238048948627,290.1927555955394
+SMD,machine-3-1,44,score_x5,calibration_prediction,Unflagged,5711,0.0012132064491422391,3.4399845283028834e-19
+SMD,machine-3-1,44,score_x5,calibration_prediction,Flagged,29,0.6285951674040711,0.34560553119509546
+SMD,machine-3-1,44,score_x5,test_prediction,Unflagged,28338,0.0010002929133485876,4.231253789114841e-19
+SMD,machine-3-1,44,score_x5,test_prediction,Flagged,362,13.160831892609202,1.070272175308824
+SMD,machine-3-1,44,score_x5,test_ground_truth,Normal,28392,0.023287395733985115,4.390725213149259e-19
+SMD,machine-3-1,44,score_x5,test_ground_truth,Anomaly,308,13.413609435141874,1.3035683173073183e-07
+SMD,machine-3-1,44,score_x5,test_ground_truth_and_prediction,True negative,28114,0.000932434185679568,3.8717209588522157e-19
+SMD,machine-3-1,44,score_x5,test_ground_truth_and_prediction,False positive,278,2.2840333992198203,0.95708294447361
+SMD,machine-3-1,44,score_x5,test_ground_truth_and_prediction,False negative,224,0.009517169117307595,5.798874004089753e-12
+SMD,machine-3-1,44,score_x5,test_ground_truth_and_prediction,True positive,84,49.15785547787406,1.4359408403071825
+SMD,machine-3-1,44,score_x10,calibration_prediction,Unflagged,5711,0.0010189743852610325,1.6027828539889123e-36
+SMD,machine-3-1,44,score_x10,calibration_prediction,Flagged,29,0.6980617841787949,0.3806930523089838
+SMD,machine-3-1,44,score_x10,test_prediction,Unflagged,28428,0.000551827631856476,8.215012971722878e-37
+SMD,machine-3-1,44,score_x10,test_prediction,Flagged,272,5.762081020941975,1.1025779098890882
+SMD,machine-3-1,44,score_x10,test_ground_truth,Normal,28392,0.02337161259017097,8.215012971722878e-37
+SMD,machine-3-1,44,score_x10,test_ground_truth,Anomaly,308,2.985086262839282,1.2419636341929455e-15
+SMD,machine-3-1,44,score_x10,test_ground_truth_and_prediction,True negative,28134,0.0005396615081964273,6.276221485465415e-37
+SMD,machine-3-1,44,score_x10,test_ground_truth_and_prediction,False positive,258,2.5131162317385107,1.1025779098890882
+SMD,machine-3-1,44,score_x10,test_ground_truth_and_prediction,False negative,294,0.0017160511796517407,2.798038341753978e-16
+SMD,machine-3-1,44,score_x10,test_ground_truth_and_prediction,True positive,14,65.63586070769152,2.1626976150676085
+SMD,machine-3-1,44,score_x50,calibration_prediction,Unflagged,5711,0.0008887582750096794,2.1211158080128558e-175
+SMD,machine-3-1,44,score_x50,calibration_prediction,Flagged,29,0.7239701816969163,0.3956887919038472
+SMD,machine-3-1,44,score_x50,test_prediction,Unflagged,28453,0.00033495919598309934,6.96773730773553e-179
+SMD,machine-3-1,44,score_x50,test_prediction,Flagged,247,3.1073539996899586,1.379400372505188
+SMD,machine-3-1,44,score_x50,test_ground_truth,Normal,28392,0.023734956712629634,5.8499828948431905e-179
+SMD,machine-3-1,44,score_x50,test_ground_truth,Anomaly,308,0.3349485095511243,5.014683966723928e-80
+SMD,machine-3-1,44,score_x50,test_ground_truth_and_prediction,True negative,28152,0.0003385072778544884,1.9648837738423413e-179
+SMD,machine-3-1,44,score_x50,test_ground_truth_and_prediction,False positive,240,2.768138475411754,1.3673150534216498
+SMD,machine-3-1,44,score_x50,test_ground_truth_and_prediction,False negative,301,3.1133460052152207e-06,4.955791950751244e-81
+SMD,machine-3-1,44,score_x50,test_ground_truth_and_prediction,True positive,7,14.737600546371246,4.483940176321477
+SMD,machine-3-1,44,score_x150,calibration_prediction,Unflagged,5711,0.0008734691504338419,0.0
+SMD,machine-3-1,44,score_x150,calibration_prediction,Flagged,29,0.7248610828962596,0.397245317697525
+SMD,machine-3-1,44,score_x150,test_prediction,Unflagged,28459,0.00030897172801465546,0.0
+SMD,machine-3-1,44,score_x150,test_prediction,Flagged,241,3.147009943765097,1.381500482559204
+SMD,machine-3-1,44,score_x150,test_ground_truth,Normal,28392,0.023707005261378315,0.0
+SMD,machine-3-1,44,score_x150,test_ground_truth,Anomaly,308,0.3056270437464428,1.867903629408703e-241
+SMD,machine-3-1,44,score_x150,test_ground_truth_and_prediction,True negative,28155,0.00030891310983535936,0.0
+SMD,machine-3-1,44,score_x150,test_ground_truth_and_prediction,False positive,237,2.8033411171883484,1.381500482559204
+SMD,machine-3-1,44,score_x150,test_ground_truth_and_prediction,False negative,304,0.0003144006584030839,1.0470965139382916e-242
+SMD,machine-3-1,44,score_x150,test_ground_truth_and_prediction,True positive,4,23.50938791843746,20.65198375408836

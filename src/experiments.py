@@ -8,10 +8,15 @@ import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
-from .dataset import load_smd, windows
+from .dataset import load_benchmark, load_smd, windows
 from .evaluation import score, evaluate, plot_results
 from .losses import minimax_loss
 from .model import AnomalyTransformer
+
+
+# The paper specifies dataset-dependent alert rates on validation scores.
+CALIBRATION_QUANTILES = {"SMD": 0.995, "MSL": 0.99, "SMAP": 0.99,
+                         "PSM": 0.99, "SWaT": 0.999}
 
 
 def fit_model(train, method, seed, folder, device, smoke=False, batch_size=32):
@@ -65,7 +70,8 @@ def fit_model(train, method, seed, folder, device, smoke=False, batch_size=32):
     return model
 
 
-def run(mode="single", output="results", data="data", batch_size=32, device="auto"):
+def run(mode="single", output="results", data="data", batch_size=32, device="auto",
+        dataset="SMD"):
     if batch_size < 1:
         raise ValueError("batch_size must be positive")
     if mode not in ("smoke", "single", "full"):
@@ -74,15 +80,23 @@ def run(mode="single", output="results", data="data", batch_size=32, device="aut
         device = "cuda" if torch.cuda.is_available() else "cpu"
     if device == "cpu":
         torch.set_num_threads(min(4, torch.get_num_threads()))
-    print("Device:", device, "Mode:", mode, flush=True)
-    root = Path(output) / mode
+    print("Dataset:", dataset, "Device:", device, "Mode:", mode, flush=True)
+    quantile = CALIBRATION_QUANTILES[dataset]
+    output = Path(output)
+    if dataset == "SMD":
+        series_names = (["machine-1-1", "machine-2-1", "machine-3-1"]
+                        if mode == "full" else ["machine-1-1"])
+    else:
+        output = output / dataset
+        series_names = [dataset]
+        benchmark = load_benchmark(dataset, data)
+    root = output / mode
     root.mkdir(exist_ok=True, parents=True)
-    machines = ["machine-1-1", "machine-2-1", "machine-3-1"] if mode == "full" else ["machine-1-1"]
     seeds = [42, 43, 44] if mode == "full" else [42]
     tables = []
     for seed in seeds:
-        for machine in machines:
-            train, cal, test, y = load_smd(machine, data)
+        for machine in series_names:
+            train, cal, test, y = load_smd(machine, data) if dataset == "SMD" else benchmark
             print(machine, seed, flush=True)
             folder = root / f"{machine}_seed{seed}"
             folder.mkdir(exist_ok=True)
@@ -93,10 +107,10 @@ def run(mode="single", output="results", data="data", batch_size=32, device="aut
                 test_scores.append(score(model, test, method, batch_size))
                 del model
             ref, z = pd.concat(cal_scores, axis=1), pd.concat(test_scores, axis=1)
-            table = evaluate(ref, z, y).assign(machine=machine, seed=seed)
+            table = evaluate(ref, z, y, quantile=quantile).assign(machine=machine, seed=seed)
             z.assign(label=y).to_csv(folder / "scores.csv", index=False)
             table.to_csv(folder / "metrics.csv", index=False)
-            plot_results(folder, table, z, y, machine, seed)
+            plot_results(folder, table, z, y, machine, seed, dataset=dataset)
             tables.append(table)
             results = pd.concat(tables, ignore_index=True)
             results.to_csv(root / "metrics.csv", index=False)
@@ -109,7 +123,7 @@ def run(mode="single", output="results", data="data", batch_size=32, device="aut
     ap["training_gain"] = ap["minimax_mse"] - ap["plain_mse"]
     ap["scoring_gain"] = ap["score_x1"] - ap["minimax_mse"]
     ap.to_csv(root / "paired_ap.csv")
-    archive = root.parent / f"SMD_{mode}.zip"
+    archive = output / f"{dataset}_{mode}.zip"
     with ZipFile(archive, "w", ZIP_DEFLATED) as z:
         for path in sorted(root.rglob("*")):
             if path.suffix in (".csv", ".png"):
@@ -120,6 +134,7 @@ def run(mode="single", output="results", data="data", batch_size=32, device="aut
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dataset", choices=CALIBRATION_QUANTILES, default="SMD")
     parser.add_argument("--mode", choices=["smoke", "single", "full"], default="single")
     parser.add_argument("--output", default="results")
     parser.add_argument("--data", default="data")
