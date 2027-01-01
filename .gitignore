@@ -11,4 +11,4 @@ checkpoints/
 .env
 notebook_paper_verification.md
 times series paper.pdf
-
+/slurm*
